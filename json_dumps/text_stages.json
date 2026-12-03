@@ -645,468 +645,6 @@
         "order": "1.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1259,
-        "value": "hdr_facs_id__1259",
-        "order": "1259.00000000000000000000"
-      },
-      {
-        "id": 1260,
-        "value": "hdr_facs_id__1260",
-        "order": "1259.00000000000000000000"
-      },
-      {
-        "id": 1261,
-        "value": "hdr_facs_id__1261",
-        "order": "1260.00000000000000000000"
-      },
-      {
-        "id": 1262,
-        "value": "hdr_facs_id__1262",
-        "order": "1261.00000000000000000000"
-      },
-      {
-        "id": 1263,
-        "value": "hdr_facs_id__1263",
-        "order": "1262.00000000000000000000"
-      },
-      {
-        "id": 1264,
-        "value": "hdr_facs_id__1264",
-        "order": "1263.00000000000000000000"
-      },
-      {
-        "id": 1265,
-        "value": "hdr_facs_id__1265",
-        "order": "1264.00000000000000000000"
-      },
-      {
-        "id": 1266,
-        "value": "hdr_facs_id__1266",
-        "order": "1265.00000000000000000000"
-      },
-      {
-        "id": 1267,
-        "value": "hdr_facs_id__1267",
-        "order": "1266.00000000000000000000"
-      },
-      {
-        "id": 1268,
-        "value": "hdr_facs_id__1268",
-        "order": "1267.00000000000000000000"
-      },
-      {
-        "id": 1269,
-        "value": "hdr_facs_id__1269",
-        "order": "1268.00000000000000000000"
-      },
-      {
-        "id": 1270,
-        "value": "hdr_facs_id__1270",
-        "order": "1269.00000000000000000000"
-      },
-      {
-        "id": 1271,
-        "value": "hdr_facs_id__1271",
-        "order": "1270.00000000000000000000"
-      },
-      {
-        "id": 1272,
-        "value": "hdr_facs_id__1272",
-        "order": "1271.00000000000000000000"
-      },
-      {
-        "id": 1273,
-        "value": "hdr_facs_id__1273",
-        "order": "1272.00000000000000000000"
-      },
-      {
-        "id": 1274,
-        "value": "hdr_facs_id__1274",
-        "order": "1273.00000000000000000000"
-      },
-      {
-        "id": 1275,
-        "value": "hdr_facs_id__1275",
-        "order": "1274.00000000000000000000"
-      },
-      {
-        "id": 1276,
-        "value": "hdr_facs_id__1276",
-        "order": "1275.00000000000000000000"
-      },
-      {
-        "id": 1277,
-        "value": "hdr_facs_id__1277",
-        "order": "1276.00000000000000000000"
-      },
-      {
-        "id": 1278,
-        "value": "hdr_facs_id__1278",
-        "order": "1277.00000000000000000000"
-      },
-      {
-        "id": 1279,
-        "value": "hdr_facs_id__1279",
-        "order": "1278.00000000000000000000"
-      },
-      {
-        "id": 1280,
-        "value": "hdr_facs_id__1280",
-        "order": "1279.00000000000000000000"
-      },
-      {
-        "id": 1281,
-        "value": "hdr_facs_id__1281",
-        "order": "1280.00000000000000000000"
-      },
-      {
-        "id": 1282,
-        "value": "hdr_facs_id__1282",
-        "order": "1281.00000000000000000000"
-      },
-      {
-        "id": 1283,
-        "value": "hdr_facs_id__1283",
-        "order": "1282.00000000000000000000"
-      },
-      {
-        "id": 1284,
-        "value": "hdr_facs_id__1284",
-        "order": "1283.00000000000000000000"
-      },
-      {
-        "id": 1285,
-        "value": "hdr_facs_id__1285",
-        "order": "1284.00000000000000000000"
-      },
-      {
-        "id": 1286,
-        "value": "hdr_facs_id__1286",
-        "order": "1285.00000000000000000000"
-      },
-      {
-        "id": 1287,
-        "value": "hdr_facs_id__1287",
-        "order": "1286.00000000000000000000"
-      },
-      {
-        "id": 1288,
-        "value": "hdr_facs_id__1288",
-        "order": "1287.00000000000000000000"
-      },
-      {
-        "id": 1289,
-        "value": "hdr_facs_id__1289",
-        "order": "1288.00000000000000000000"
-      },
-      {
-        "id": 1290,
-        "value": "hdr_facs_id__1290",
-        "order": "1289.00000000000000000000"
-      },
-      {
-        "id": 1291,
-        "value": "hdr_facs_id__1291",
-        "order": "1290.00000000000000000000"
-      },
-      {
-        "id": 1292,
-        "value": "hdr_facs_id__1292",
-        "order": "1291.00000000000000000000"
-      },
-      {
-        "id": 1293,
-        "value": "hdr_facs_id__1293",
-        "order": "1292.00000000000000000000"
-      },
-      {
-        "id": 1294,
-        "value": "hdr_facs_id__1294",
-        "order": "1293.00000000000000000000"
-      },
-      {
-        "id": 1295,
-        "value": "hdr_facs_id__1295",
-        "order": "1294.00000000000000000000"
-      },
-      {
-        "id": 1296,
-        "value": "hdr_facs_id__1296",
-        "order": "1295.00000000000000000000"
-      },
-      {
-        "id": 1297,
-        "value": "hdr_facs_id__1297",
-        "order": "1296.00000000000000000000"
-      },
-      {
-        "id": 1298,
-        "value": "hdr_facs_id__1298",
-        "order": "1297.00000000000000000000"
-      },
-      {
-        "id": 1299,
-        "value": "hdr_facs_id__1299",
-        "order": "1298.00000000000000000000"
-      },
-      {
-        "id": 1300,
-        "value": "hdr_facs_id__1300",
-        "order": "1299.00000000000000000000"
-      },
-      {
-        "id": 1301,
-        "value": "hdr_facs_id__1301",
-        "order": "1300.00000000000000000000"
-      },
-      {
-        "id": 1302,
-        "value": "hdr_facs_id__1302",
-        "order": "1301.00000000000000000000"
-      },
-      {
-        "id": 1303,
-        "value": "hdr_facs_id__1303",
-        "order": "1302.00000000000000000000"
-      },
-      {
-        "id": 1304,
-        "value": "hdr_facs_id__1304",
-        "order": "1303.00000000000000000000"
-      },
-      {
-        "id": 1305,
-        "value": "hdr_facs_id__1305",
-        "order": "1304.00000000000000000000"
-      },
-      {
-        "id": 1306,
-        "value": "hdr_facs_id__1306",
-        "order": "1305.00000000000000000000"
-      },
-      {
-        "id": 1307,
-        "value": "hdr_facs_id__1307",
-        "order": "1306.00000000000000000000"
-      },
-      {
-        "id": 1308,
-        "value": "hdr_facs_id__1308",
-        "order": "1307.00000000000000000000"
-      },
-      {
-        "id": 1309,
-        "value": "hdr_facs_id__1309",
-        "order": "1308.00000000000000000000"
-      },
-      {
-        "id": 1310,
-        "value": "hdr_facs_id__1310",
-        "order": "1309.00000000000000000000"
-      },
-      {
-        "id": 1311,
-        "value": "hdr_facs_id__1311",
-        "order": "1310.00000000000000000000"
-      },
-      {
-        "id": 1312,
-        "value": "hdr_facs_id__1312",
-        "order": "1311.00000000000000000000"
-      },
-      {
-        "id": 1313,
-        "value": "hdr_facs_id__1313",
-        "order": "1312.00000000000000000000"
-      },
-      {
-        "id": 1314,
-        "value": "hdr_facs_id__1314",
-        "order": "1313.00000000000000000000"
-      },
-      {
-        "id": 1315,
-        "value": "hdr_facs_id__1315",
-        "order": "1314.00000000000000000000"
-      },
-      {
-        "id": 1316,
-        "value": "hdr_facs_id__1316",
-        "order": "1315.00000000000000000000"
-      },
-      {
-        "id": 1317,
-        "value": "hdr_facs_id__1317",
-        "order": "1316.00000000000000000000"
-      },
-      {
-        "id": 1318,
-        "value": "hdr_facs_id__1318",
-        "order": "1317.00000000000000000000"
-      },
-      {
-        "id": 1319,
-        "value": "hdr_facs_id__1319",
-        "order": "1318.00000000000000000000"
-      },
-      {
-        "id": 1320,
-        "value": "hdr_facs_id__1320",
-        "order": "1319.00000000000000000000"
-      },
-      {
-        "id": 1321,
-        "value": "hdr_facs_id__1321",
-        "order": "1320.00000000000000000000"
-      },
-      {
-        "id": 1322,
-        "value": "hdr_facs_id__1322",
-        "order": "1321.00000000000000000000"
-      },
-      {
-        "id": 1323,
-        "value": "hdr_facs_id__1323",
-        "order": "1322.00000000000000000000"
-      },
-      {
-        "id": 1324,
-        "value": "hdr_facs_id__1324",
-        "order": "1323.00000000000000000000"
-      },
-      {
-        "id": 1325,
-        "value": "hdr_facs_id__1325",
-        "order": "1324.00000000000000000000"
-      },
-      {
-        "id": 1326,
-        "value": "hdr_facs_id__1326",
-        "order": "1325.00000000000000000000"
-      },
-      {
-        "id": 1327,
-        "value": "hdr_facs_id__1327",
-        "order": "1326.00000000000000000000"
-      },
-      {
-        "id": 1328,
-        "value": "hdr_facs_id__1328",
-        "order": "1327.00000000000000000000"
-      },
-      {
-        "id": 1329,
-        "value": "hdr_facs_id__1329",
-        "order": "1328.00000000000000000000"
-      },
-      {
-        "id": 1330,
-        "value": "hdr_facs_id__1330",
-        "order": "1329.00000000000000000000"
-      },
-      {
-        "id": 1331,
-        "value": "hdr_facs_id__1331",
-        "order": "1330.00000000000000000000"
-      },
-      {
-        "id": 1332,
-        "value": "hdr_facs_id__1332",
-        "order": "1331.00000000000000000000"
-      },
-      {
-        "id": 1333,
-        "value": "hdr_facs_id__1333",
-        "order": "1332.00000000000000000000"
-      },
-      {
-        "id": 1334,
-        "value": "hdr_facs_id__1334",
-        "order": "1333.00000000000000000000"
-      },
-      {
-        "id": 1335,
-        "value": "hdr_facs_id__1335",
-        "order": "1334.00000000000000000000"
-      },
-      {
-        "id": 1336,
-        "value": "hdr_facs_id__1336",
-        "order": "1335.00000000000000000000"
-      },
-      {
-        "id": 1337,
-        "value": "hdr_facs_id__1337",
-        "order": "1336.00000000000000000000"
-      },
-      {
-        "id": 1338,
-        "value": "hdr_facs_id__1338",
-        "order": "1337.00000000000000000000"
-      },
-      {
-        "id": 1339,
-        "value": "hdr_facs_id__1339",
-        "order": "1338.00000000000000000000"
-      },
-      {
-        "id": 1340,
-        "value": "hdr_facs_id__1340",
-        "order": "1339.00000000000000000000"
-      },
-      {
-        "id": 1341,
-        "value": "hdr_facs_id__1341",
-        "order": "1340.00000000000000000000"
-      },
-      {
-        "id": 1342,
-        "value": "hdr_facs_id__1342",
-        "order": "1341.00000000000000000000"
-      },
-      {
-        "id": 1343,
-        "value": "hdr_facs_id__1343",
-        "order": "1342.00000000000000000000"
-      },
-      {
-        "id": 1344,
-        "value": "hdr_facs_id__1344",
-        "order": "1343.00000000000000000000"
-      },
-      {
-        "id": 1345,
-        "value": "hdr_facs_id__1345",
-        "order": "1344.00000000000000000000"
-      },
-      {
-        "id": 1346,
-        "value": "hdr_facs_id__1346",
-        "order": "1345.00000000000000000000"
-      },
-      {
-        "id": 1347,
-        "value": "hdr_facs_id__1347",
-        "order": "1346.00000000000000000000"
-      },
-      {
-        "id": 1348,
-        "value": "hdr_facs_id__1348",
-        "order": "1347.00000000000000000000"
-      },
-      {
-        "id": 1349,
-        "value": "hdr_facs_id__1349",
-        "order": "1348.00000000000000000000"
-      },
-      {
-        "id": 1350,
-        "value": "hdr_facs_id__1350",
-        "order": "1349.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": null
   },
   "2": {
@@ -1124,7 +662,6 @@
         "order": "1.00000000000000000000"
       }
     ],
-    "facs": [],
     "stage_bibl_info": null
   },
   "3": {
@@ -1151,13 +688,6 @@
         "id": 2,
         "value": "hdr_work_id__0002",
         "order": "2.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1351,
-        "value": "hdr_facs_id__1351",
-        "order": "1350.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Ein Schreiben des Bundeskanzlers an Polizeipräsident Schober. In: Neue Freie Presse. Morgenblatt. Wien, 21.08.1927, S. 7."
@@ -1193,23 +723,6 @@
         "order": "3.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1352,
-        "value": "hdr_facs_id__1352",
-        "order": "1258.50000000000000000000"
-      },
-      {
-        "id": 1353,
-        "value": "hdr_facs_id__1353",
-        "order": "1258.66666666666674245789"
-      },
-      {
-        "id": 1354,
-        "value": "hdr_facs_id__1354",
-        "order": "1351.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Die Debatte über die Bluttage im Nationalrat. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 27.07.1927, S. 5-7."
   },
   "5": {
@@ -1231,18 +744,6 @@
         "id": 4,
         "value": "hdr_work_id__0004",
         "order": "4.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1355,
-        "value": "hdr_facs_id__1355",
-        "order": "1352.00000000000000000000"
-      },
-      {
-        "id": 1356,
-        "value": "hdr_facs_id__1356",
-        "order": "1353.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Die große Sitzung des Nationalrates. Der Bundeskanzler über die Unruhen und über die Gemeindeschutzwache. In: Neue Freie Presse. Abendblatt. Wien, 26.07.1927, S. 1f."
@@ -1271,33 +772,6 @@
         "id": 5,
         "value": "hdr_work_id__0005",
         "order": "5.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1352,
-        "value": "hdr_facs_id__1352",
-        "order": "1258.50000000000000000000"
-      },
-      {
-        "id": 1357,
-        "value": "hdr_facs_id__1357",
-        "order": "1354.00000000000000000000"
-      },
-      {
-        "id": 1358,
-        "value": "hdr_facs_id__1358",
-        "order": "1355.00000000000000000000"
-      },
-      {
-        "id": 1359,
-        "value": "hdr_facs_id__1359",
-        "order": "1356.00000000000000000000"
-      },
-      {
-        "id": 1360,
-        "value": "hdr_facs_id__1360",
-        "order": "1357.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Klage und Anklage. Bauers Rede über die Bluttage im Nationalrat. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 27.07.1927, S. 1-5."
@@ -1333,18 +807,6 @@
         "order": "6.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1361,
-        "value": "hdr_facs_id__1361",
-        "order": "1358.00000000000000000000"
-      },
-      {
-        "id": 1362,
-        "value": "hdr_facs_id__1362",
-        "order": "1359.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Es ist ruhig beraten worden. Reden des Bundeskanzlers, des Vizekanzlers Hartleb und Dr. Otto Bauers. In: Neue Freie Presse. Morgenblatt. Wien, 27.07.1927, S. 1f."
   },
   "8": {
@@ -1371,43 +833,6 @@
         "id": 7,
         "value": "hdr_work_id__0007",
         "order": "7.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1363,
-        "value": "hdr_facs_id__1363",
-        "order": "1360.00000000000000000000"
-      },
-      {
-        "id": 1364,
-        "value": "hdr_facs_id__1364",
-        "order": "1361.00000000000000000000"
-      },
-      {
-        "id": 1365,
-        "value": "hdr_facs_id__1365",
-        "order": "1362.00000000000000000000"
-      },
-      {
-        "id": 1366,
-        "value": "hdr_facs_id__1366",
-        "order": "1363.00000000000000000000"
-      },
-      {
-        "id": 1367,
-        "value": "hdr_facs_id__1367",
-        "order": "1364.00000000000000000000"
-      },
-      {
-        "id": 1368,
-        "value": "hdr_facs_id__1368",
-        "order": "1365.00000000000000000000"
-      },
-      {
-        "id": 1369,
-        "value": "hdr_facs_id__1369",
-        "order": "1366.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Die große Debatte im Nationalrat. Fortsetzung der Debatte am heutigen Vormittag. (Die Opfer der Unruhen). In: Neue Freie Presse. Morgenblatt. Wien, 27.07.1927, S. 3-9."
@@ -1456,23 +881,6 @@
         "id": 8,
         "value": "hdr_work_id__0008",
         "order": "8.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1370,
-        "value": "hdr_facs_id__1370",
-        "order": "1367.00000000000000000000"
-      },
-      {
-        "id": 1371,
-        "value": "hdr_facs_id__1371",
-        "order": "1368.00000000000000000000"
-      },
-      {
-        "id": 1372,
-        "value": "hdr_facs_id__1372",
-        "order": "1369.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Der Verlauf der Schreckenstage. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Mittagsblatt. Wien, 18.07.1927, S. 3-5."
@@ -1533,23 +941,6 @@
         "order": "9.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1373,
-        "value": "hdr_facs_id__1373",
-        "order": "1370.00000000000000000000"
-      },
-      {
-        "id": 1374,
-        "value": "hdr_facs_id__1374",
-        "order": "1371.00000000000000000000"
-      },
-      {
-        "id": 1375,
-        "value": "hdr_facs_id__1375",
-        "order": "1372.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Was wir gesehen haben! In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 19.07.1927, S. 5-7."
   },
   "11": {
@@ -1571,23 +962,6 @@
         "id": 10,
         "value": "hdr_work_id__0010",
         "order": "10.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1376,
-        "value": "hdr_facs_id__1376",
-        "order": "1373.00000000000000000000"
-      },
-      {
-        "id": 1377,
-        "value": "hdr_facs_id__1377",
-        "order": "1374.00000000000000000000"
-      },
-      {
-        "id": 1378,
-        "value": "hdr_facs_id__1378",
-        "order": "1375.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Tagesneuigkeiten. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 27.09.1927, S. 3-5."
@@ -1613,18 +987,6 @@
         "order": "11.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1379,
-        "value": "hdr_facs_id__1379",
-        "order": "1376.00000000000000000000"
-      },
-      {
-        "id": 1380,
-        "value": "hdr_facs_id__1380",
-        "order": "1377.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Der Tag der Toten. Gegen das Evangelium des Hasses. In: Neue Freie Presse. Abendblatt. Wien, 20.07.1927, S. 1f."
   },
   "13": {
@@ -1646,18 +1008,6 @@
         "id": 12,
         "value": "hdr_work_id__0012",
         "order": "12.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1381,
-        "value": "hdr_facs_id__1381",
-        "order": "1378.00000000000000000000"
-      },
-      {
-        "id": 1382,
-        "value": "hdr_facs_id__1382",
-        "order": "1379.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Wengraf, Edmund: Im Kampf gegen den Umsturz. In: Neues Wiener Journal. Unparteiisches Tagblatt. Wien, 11.09.1927, S. 1f."
@@ -1683,13 +1033,6 @@
         "order": "13.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1383,
-        "value": "hdr_facs_id__1383",
-        "order": "1380.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Wie Sacco und Vanzetti starben. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 24.08.1927, S. 1."
   },
   "15": {
@@ -1711,13 +1054,6 @@
         "id": 14,
         "value": "hdr_work_id__0014",
         "order": "14.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1384,
-        "value": "hdr_facs_id__1384",
-        "order": "1381.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Deutschösterreich. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 14.08.1927, S. 5."
@@ -1743,13 +1079,6 @@
         "order": "15.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1385,
-        "value": "hdr_facs_id__1385",
-        "order": "1382.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Anhaltung privater Automobile durch Demonstranten. In: Neue Freie Presse. Abendblatt. Wien, 18.07.1927, S. 9."
   },
   "17": {
@@ -1771,18 +1100,6 @@
         "id": 16,
         "value": "hdr_work_id__0016",
         "order": "16.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1386,
-        "value": "hdr_facs_id__1386",
-        "order": "1383.00000000000000000000"
-      },
-      {
-        "id": 1387,
-        "value": "hdr_facs_id__1387",
-        "order": "1384.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Was das Ausland wirklich sagt. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 20.07.1927, S. 4f."
@@ -1808,13 +1125,6 @@
         "order": "17.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1388,
-        "value": "hdr_facs_id__1388",
-        "order": "1385.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Der Tagesbefehl des Präsidenten Schober. In: Reichspost. Unabhängiges Tagblatt für das chsritliche Volk. Wien, 21.07.1927, S. 7."
   },
   "19": {
@@ -1836,18 +1146,6 @@
         "id": 18,
         "value": "hdr_work_id__0018",
         "order": "18.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1389,
-        "value": "hdr_facs_id__1389",
-        "order": "1386.00000000000000000000"
-      },
-      {
-        "id": 1481,
-        "value": "hdr_facs_id__1481",
-        "order": "1478.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Tabarin [Werbung]. In: Wiener Mittags-Zeitung. Wien, 20.07.1927, S. [1]."
@@ -1873,13 +1171,6 @@
         "order": "19.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1390,
-        "value": "hdr_facs_id__1390",
-        "order": "1387.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Der Fremdenverkehr. Mitteilungen der Wiener Fremdenverkehrskomission. In: vermutlich: Neue Freie Presse. Morgenblatt. Wien, 20.07.1927, S. 4."
   },
   "21": {
@@ -1901,18 +1192,6 @@
         "id": 20,
         "value": "hdr_work_id__0020",
         "order": "20.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1391,
-        "value": "hdr_facs_id__1391",
-        "order": "1388.00000000000000000000"
-      },
-      {
-        "id": 1392,
-        "value": "hdr_facs_id__1392",
-        "order": "1389.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Kleine Chronik. In: Neue Freie Presse. Morgenblatt. Wien, 19.07.1927, S. 10f."
@@ -1938,13 +1217,6 @@
         "order": "21.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1393,
-        "value": "hdr_facs_id__1393",
-        "order": "1390.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Die holländischen Gäste in Wien. In: Neue Freie Presse. Morgenblatt. Wien, 27.07.1927, S. 12."
   },
   "23": {
@@ -1966,13 +1238,6 @@
         "id": 22,
         "value": "hdr_work_id__0022",
         "order": "22.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1394,
-        "value": "hdr_facs_id__1394",
-        "order": "1391.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Dank und Anerkennung der Polizei! In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 24.08.1927, S. 8."
@@ -2008,18 +1273,6 @@
         "order": "23.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1395,
-        "value": "hdr_facs_id__1395",
-        "order": "1392.00000000000000000000"
-      },
-      {
-        "id": 1396,
-        "value": "hdr_facs_id__1396",
-        "order": "1393.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Was wir gesehen haben. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 20.07.1927, S. 7f."
   },
   "25": {
@@ -2041,13 +1294,6 @@
         "id": 24,
         "value": "hdr_work_id__0024",
         "order": "24.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1397,
-        "value": "hdr_facs_id__1397",
-        "order": "1394.00000000000000000000"
       }
     ],
     "stage_bibl_info": "eventuell: Friedrich Funder: Die Revolte in Wien abgewehrt. [oder: Wir bleiben fest?]. In: Reichspost. Unabhängiges Tagblatt für das christliche Volk. Wien, 18.07.1927, S. 1."
@@ -2083,18 +1329,6 @@
         "order": "25.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1398,
-        "value": "hdr_facs_id__1398",
-        "order": "1395.00000000000000000000"
-      },
-      {
-        "id": 1399,
-        "value": "hdr_facs_id__1399",
-        "order": "1396.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Was wir gesehen haben. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 21.07.1927, S. 7f."
   },
   "27": {
@@ -2118,13 +1352,6 @@
         "order": "26.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1400,
-        "value": "hdr_facs_id__1400",
-        "order": "1397.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Ein Ausländer über die Wiener Sicherheitswache. In: Neue Freie Presse. Abendblatt. Wien, 28.07.1927, S. 3."
   },
   "28": {
@@ -2146,23 +1373,6 @@
         "id": 27,
         "value": "hdr_work_id__0027",
         "order": "27.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1401,
-        "value": "hdr_facs_id__1401",
-        "order": "1398.00000000000000000000"
-      },
-      {
-        "id": 1402,
-        "value": "hdr_facs_id__1402",
-        "order": "1399.00000000000000000000"
-      },
-      {
-        "id": 1403,
-        "value": "hdr_facs_id__1403",
-        "order": "1400.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Feuilleton. Der Aufruhr in Wien. Schilderung eines Reichsdeutschen. In: Neue Freie Presse. Morgenblatt. Wien, 19.07.1927, S. 1-3."
@@ -2193,18 +1403,6 @@
         "order": "28.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1404,
-        "value": "hdr_facs_id__1404",
-        "order": "1401.00000000000000000000"
-      },
-      {
-        "id": 1405,
-        "value": "hdr_facs_id__1405",
-        "order": "1402.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Was wir gesehen haben. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 22.07.1927, S. 7f."
   },
   "30": {
@@ -2226,13 +1424,6 @@
         "id": 29,
         "value": "hdr_work_id__0029",
         "order": "29.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1406,
-        "value": "hdr_facs_id__1406",
-        "order": "1403.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Der Wiederaufbaufondes der \"Reichspost\". In: Reichspost. Unabhängiges Tagblatt für das christliche Volk. Wien, 22.07.1927, S. 7."
@@ -2263,18 +1454,6 @@
         "order": "30.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1407,
-        "value": "hdr_facs_id__1407",
-        "order": "1404.00000000000000000000"
-      },
-      {
-        "id": 1408,
-        "value": "hdr_facs_id__1408",
-        "order": "1405.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Deutschösterreich. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 29.07.1927, S. 4f."
   },
   "32": {
@@ -2296,13 +1475,6 @@
         "id": 31,
         "value": "hdr_work_id__0031",
         "order": "31.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1409,
-        "value": "hdr_facs_id__1409",
-        "order": "1406.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Herr Schober sammelt Ausreden. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 26.07.1927, S. 5."
@@ -2328,13 +1500,6 @@
         "order": "32.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1410,
-        "value": "hdr_facs_id__1410",
-        "order": "1407.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Verbrecherische Leichtfertigkeit. In: Neue Freie Presse. Morgenblatt. Wien, 23.07.1927, S. 3."
   },
   "34": {
@@ -2356,13 +1521,6 @@
         "id": 33,
         "value": "hdr_work_id__0033",
         "order": "33.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1411,
-        "value": "hdr_facs_id__1411",
-        "order": "1408.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Deutschösterreich. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 18.09.1927, S. 5."
@@ -2388,13 +1546,6 @@
         "order": "34.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1412,
-        "value": "hdr_facs_id__1412",
-        "order": "1409.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Noch ein unbefangenes Urteil über den 15. Juli. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 16.09.1927, S. 4."
   },
   "36": {
@@ -2416,13 +1567,6 @@
         "id": 35,
         "value": "hdr_work_id__0035",
         "order": "35.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1413,
-        "value": "hdr_facs_id__1413",
-        "order": "1410.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Wieder eine Schober-Lüge entlarvt. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 23.09.1927, S. 4."
@@ -2448,13 +1592,6 @@
         "order": "36.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1414,
-        "value": "hdr_facs_id__1414",
-        "order": "1411.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Ein Schreiben des österreichischen Gesandten in London. In: Neue Freie Presse. Morgenblatt. Wien, 22.07.1927, S. 6."
   },
   "38": {
@@ -2476,13 +1613,6 @@
         "id": 37,
         "value": "hdr_work_id__0037",
         "order": "37.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1414,
-        "value": "hdr_facs_id__1414",
-        "order": "1411.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Amerika und die Unruhen in Wien. In: Neue Freie Presse. Morgenblatt. Wien, 22.07.1927, S. 6."
@@ -2508,13 +1638,6 @@
         "order": "38.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1414,
-        "value": "hdr_facs_id__1414",
-        "order": "1411.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Das friedliche Wien. Aufrufe an die Ausländer. In: Neue Freie Presse. Morgenblatt. Wien, 22.07.1927, S. 6."
   },
   "40": {
@@ -2536,13 +1659,6 @@
         "id": 39,
         "value": "hdr_work_id__0039",
         "order": "39.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1415,
-        "value": "hdr_facs_id__1415",
-        "order": "1412.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Die Wiener Alarmnachrichten in den Sommerfrischen. In: Neue Freie Presse. Abendblatt. Wien, 21.07.1927, S. 2."
@@ -2573,18 +1689,6 @@
         "order": "40.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1416,
-        "value": "hdr_facs_id__1416",
-        "order": "1413.00000000000000000000"
-      },
-      {
-        "id": 1417,
-        "value": "hdr_facs_id__1417",
-        "order": "1414.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Was wir gesehen haben. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 23.07.1927, S. 7f."
   },
   "42": {
@@ -2606,13 +1710,6 @@
         "id": 41,
         "value": "hdr_work_id__0041",
         "order": "41.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1418,
-        "value": "hdr_facs_id__1418",
-        "order": "1415.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Im brennenden Hause belagert. Die Erzählung eines Polizeioffiziers. In: Reichspost. Unabhängiges Tagblatt für das christliche Volk. Wien, 21.07.1927, S. 5."
@@ -2638,13 +1735,6 @@
         "order": "42.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1419,
-        "value": "hdr_facs_id__1419",
-        "order": "1416.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Wie auf die Wiener Jagd gemacht wurde. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 29.07.1927, S. 6."
   },
   "44": {
@@ -2666,13 +1756,6 @@
         "id": 43,
         "value": "hdr_work_id__0043",
         "order": "43.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1420,
-        "value": "hdr_facs_id__1420",
-        "order": "1417.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Ungewöhnliche Roheit. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 25.08.1927, S. 4."
@@ -2698,18 +1781,6 @@
         "order": "44.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1421,
-        "value": "hdr_facs_id__1421",
-        "order": "1418.00000000000000000000"
-      },
-      {
-        "id": 1422,
-        "value": "hdr_facs_id__1422",
-        "order": "1419.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Die Begnadigung Saccos und Vanzettis abgelehnt. Die Gefahr eines Justizmordes. In: Neue Freie Presse. Abendblatt. Wien, 04.08.1927, S. 1f."
   },
   "46": {
@@ -2731,18 +1802,6 @@
         "id": 45,
         "value": "hdr_work_id__0045",
         "order": "45.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1423,
-        "value": "hdr_facs_id__1423",
-        "order": "1420.00000000000000000000"
-      },
-      {
-        "id": 1424,
-        "value": "hdr_facs_id__1424",
-        "order": "1421.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Sacco und Vanzetti hingerichtet. Die Entscheidung gegen das Weltgewissen. In: Neue Freie Presse. Abendblatt. Wien, 23.08.1927, S. 1f."
@@ -2768,18 +1827,6 @@
         "order": "46.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1425,
-        "value": "hdr_facs_id__1425",
-        "order": "1422.00000000000000000000"
-      },
-      {
-        "id": 1426,
-        "value": "hdr_facs_id__1426",
-        "order": "1423.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Strafaufschub für Sacco und Vanzetti. In: Neue Freie Presse. Abendblatt. Wien, 11.08.1927, S. 1f."
   },
   "48": {
@@ -2801,18 +1848,6 @@
         "id": 47,
         "value": "hdr_work_id__0047",
         "order": "47.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1427,
-        "value": "hdr_facs_id__1427",
-        "order": "1424.00000000000000000000"
-      },
-      {
-        "id": 1428,
-        "value": "hdr_facs_id__1428",
-        "order": "1425.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Prestigejustiz. Sacco und Vanzetti vor der Hinrichtung. In: Neue Freie Presse. Abendblatt. Wien, 22.08.1927, S. 1f."
@@ -2838,13 +1873,6 @@
         "order": "48.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1429,
-        "value": "hdr_facs_id__1429",
-        "order": "1426.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Lokalbericht. In: Neue Freie Presse. Morgenblatt. Wien, 06.08.1927, S. 7."
   },
   "50": {
@@ -2866,38 +1894,6 @@
         "id": 49,
         "value": "hdr_work_id__0049",
         "order": "49.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1430,
-        "value": "hdr_facs_id__1430",
-        "order": "1427.00000000000000000000"
-      },
-      {
-        "id": 1431,
-        "value": "hdr_facs_id__1431",
-        "order": "1428.00000000000000000000"
-      },
-      {
-        "id": 1432,
-        "value": "hdr_facs_id__1432",
-        "order": "1429.00000000000000000000"
-      },
-      {
-        "id": 1433,
-        "value": "hdr_facs_id__1433",
-        "order": "1430.00000000000000000000"
-      },
-      {
-        "id": 1434,
-        "value": "hdr_facs_id__1434",
-        "order": "1431.00000000000000000000"
-      },
-      {
-        "id": 1435,
-        "value": "hdr_facs_id__1435",
-        "order": "1432.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Der Brand des Justizpalastes. In: Neues Wiener Tagblatt. Demokratisches Organ. Wien, 18.07.1927, S. 3-7 (oder 8?)."
@@ -2923,7 +1919,6 @@
         "order": "50.00000000000000000000"
       }
     ],
-    "facs": [],
     "stage_bibl_info": "Sinclair Lewis in Wien. In: Neue Freie Presse. Morgenblatt. Wien, 19.07.1927, S. 11."
   },
   "52": {
@@ -2945,13 +1940,6 @@
         "id": 51,
         "value": "hdr_work_id__0051",
         "order": "51.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1436,
-        "value": "hdr_facs_id__1436",
-        "order": "1433.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Unsere Reise nach Ostende. In: Die Stunde. Wien, 22.07.1927, S. 5."
@@ -2977,13 +1965,6 @@
         "order": "52.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1437,
-        "value": "hdr_facs_id__1437",
-        "order": "1434.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Zweihunderfünfzig Personen dem Landesgericht eingeliefert. In: Neue Freie Presse. Morgenblatt. Wien, 09.08.1927, S. 6."
   },
   "54": {
@@ -3005,13 +1986,6 @@
         "id": 53,
         "value": "hdr_work_id__0053",
         "order": "53.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1438,
-        "value": "hdr_facs_id__1438",
-        "order": "1435.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Staßenexzesse und Sicherheitswache. Ein Gespräch mit Polizeipräsidenten Schober. In: Neue Freie Presse. Morgenblatt. Wien, 24.07.1927, S. 1."
@@ -3037,13 +2011,6 @@
         "order": "54.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1439,
-        "value": "hdr_facs_id__1439",
-        "order": "1436.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Die Juliverhafteten vor Gericht. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 20.09.1927, S. 7."
   },
   "56": {
@@ -3065,13 +2032,6 @@
         "id": 55,
         "value": "hdr_work_id__0055",
         "order": "55.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1440,
-        "value": "hdr_facs_id__1440",
-        "order": "1437.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Erwiderung des Polizeipräsidenten Schober auf die sozialdemokratischen Presseangriffe. In: Neue Freie Presse. Morgenblatt. Wien, 23.08.1927, S. 5."
@@ -3122,18 +2082,6 @@
         "order": "56.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1441,
-        "value": "hdr_facs_id__1441",
-        "order": "1438.00000000000000000000"
-      },
-      {
-        "id": 1442,
-        "value": "hdr_facs_id__1442",
-        "order": "1439.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Was wir gesehen haben. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 24.07.1927, S. 9f."
   },
   "58": {
@@ -3155,13 +2103,6 @@
         "id": 57,
         "value": "hdr_work_id__0057",
         "order": "57.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1443,
-        "value": "hdr_facs_id__1443",
-        "order": "1440.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Ein kräftiges Wort der Soldaten aus Neusiedl. In: Reichspost. Unabhängiges Tagblatt für das christliche Volk. Wien, 24.07.1927, S. 6."
@@ -3187,13 +2128,6 @@
         "order": "58.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1444,
-        "value": "hdr_facs_id__1444",
-        "order": "1441.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Für den Wiederaufbau der \"Reichspost\". In: Reichspost. Unabhängiges Tagblatt für das christliche Volk. Wien, 24.07.1927, S. 1."
   },
   "60": {
@@ -3215,13 +2149,6 @@
         "id": 59,
         "value": "hdr_work_id__0059",
         "order": "59.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1445,
-        "value": "hdr_facs_id__1445",
-        "order": "1442.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Herr Schober rüstet zu Kämpfen. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 27.08.1927, S. 4."
@@ -3247,13 +2174,6 @@
         "order": "60.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1446,
-        "value": "hdr_facs_id__1446",
-        "order": "1443.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Der Sonntag im Bundeskanzleramt. In: Die Stunde. Wien, 19.07.1927, S. 7."
   },
   "62": {
@@ -3275,18 +2195,6 @@
         "id": 61,
         "value": "hdr_work_id__0061",
         "order": "61.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1447,
-        "value": "hdr_facs_id__1447",
-        "order": "1444.00000000000000000000"
-      },
-      {
-        "id": 1448,
-        "value": "hdr_facs_id__1448",
-        "order": "1445.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Die Preßreform der Regierung. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 09.08.1927, S. 3f."
@@ -3312,18 +2220,6 @@
         "order": "62.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1449,
-        "value": "hdr_facs_id__1449",
-        "order": "1446.00000000000000000000"
-      },
-      {
-        "id": 1450,
-        "value": "hdr_facs_id__1450",
-        "order": "1447.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Der Angeklagte leugnet. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 24.08.1927, S. 3f."
   },
   "64": {
@@ -3347,13 +2243,6 @@
         "order": "63.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1451,
-        "value": "hdr_facs_id__1451",
-        "order": "1448.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Recht und Gericht. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 07.08.1927, S. 15."
   },
   "65": {
@@ -3375,13 +2264,6 @@
         "id": 64,
         "value": "hdr_work_id__0064",
         "order": "64.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1452,
-        "value": "hdr_facs_id__1452",
-        "order": "1449.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Das Grand Hotel teilt mit:. In: Wiener Allgemeine Zeitung. Sechs-Uhr-Blatt. Wien, 19.07.1927, S. 5."
@@ -3412,13 +2294,6 @@
         "order": "65.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1453,
-        "value": "hdr_facs_id__1453",
-        "order": "1450.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Die Polizei hat aus Autos herausgeschossen! Was Herr Hartlieb abzuleugnen wagt. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 28.07.1927, S. 7."
   },
   "67": {
@@ -3440,13 +2315,6 @@
         "id": 66,
         "value": "hdr_work_id__0066",
         "order": "66.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1453,
-        "value": "hdr_facs_id__1453",
-        "order": "1450.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Von allen Morden der feigste. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 28.07.1927, S. 7."
@@ -3472,18 +2340,6 @@
         "order": "67.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1454,
-        "value": "hdr_facs_id__1454",
-        "order": "1451.00000000000000000000"
-      },
-      {
-        "id": 1455,
-        "value": "hdr_facs_id__1455",
-        "order": "1452.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Der Bürgermeister beschimpft die Polizei. In: Neue Freie Presse. Abendblatt. Wien, 30.07.1927, S. 1f."
   },
   "69": {
@@ -3505,13 +2361,6 @@
         "id": 68,
         "value": "hdr_work_id__0068",
         "order": "68.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1456,
-        "value": "hdr_facs_id__1456",
-        "order": "1453.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Eysler-Premiere im Theater an der Wien. In: Neue Freie Presse. Morgenblatt. Wien, 15.09.1927, S. 9."
@@ -3537,18 +2386,6 @@
         "order": "69.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1457,
-        "value": "hdr_facs_id__1457",
-        "order": "1454.00000000000000000000"
-      },
-      {
-        "id": 1458,
-        "value": "hdr_facs_id__1458",
-        "order": "1455.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Karl Marilaun: Blick auf die Esplanade. Ischler Hochsommerbrief. In: Neue Freie Presse. Morgenblatt. Wien, 24.08.1927, S. 9f."
   },
   "71": {
@@ -3570,13 +2407,6 @@
         "id": 70,
         "value": "hdr_work_id__0070",
         "order": "70.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1459,
-        "value": "hdr_facs_id__1459",
-        "order": "1456.00000000000000000000"
       }
     ],
     "stage_bibl_info": "[Der Tag, 15.09.1927, S. 7.]"
@@ -3612,38 +2442,6 @@
         "order": "71.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1460,
-        "value": "hdr_facs_id__1460",
-        "order": "1457.00000000000000000000"
-      },
-      {
-        "id": 1461,
-        "value": "hdr_facs_id__1461",
-        "order": "1458.00000000000000000000"
-      },
-      {
-        "id": 1462,
-        "value": "hdr_facs_id__1462",
-        "order": "1459.00000000000000000000"
-      },
-      {
-        "id": 1463,
-        "value": "hdr_facs_id__1463",
-        "order": "1460.00000000000000000000"
-      },
-      {
-        "id": 1464,
-        "value": "hdr_facs_id__1464",
-        "order": "1461.00000000000000000000"
-      },
-      {
-        "id": 1465,
-        "value": "hdr_facs_id__1465",
-        "order": "1462.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Die Wahrheit über die \"Polizeiaktion\" am 15. Juli. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 31.08.1927, S. 1-6."
   },
   "73": {
@@ -3665,13 +2463,6 @@
         "id": 72,
         "value": "hdr_work_id__0072",
         "order": "72.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1466,
-        "value": "hdr_facs_id__1466",
-        "order": "1463.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Dank  für \"ideelle Taten\". In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 04.09.1927, S. 5."
@@ -3697,13 +2488,6 @@
         "order": "73.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1387,
-        "value": "hdr_facs_id__1387",
-        "order": "1384.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Allerlei Beobachter. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 20.07.1927, S. 5."
   },
   "75": {
@@ -3725,18 +2509,6 @@
         "id": 74,
         "value": "hdr_work_id__0074",
         "order": "74.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1467,
-        "value": "hdr_facs_id__1467",
-        "order": "1464.00000000000000000000"
-      },
-      {
-        "id": 1468,
-        "value": "hdr_facs_id__1468",
-        "order": "1465.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Auszeichnungen bei der Polizeidirektion. In: Neue Freie Presse. Morgenblatt. Wien, 27.08.1927, S. 6f."
@@ -3762,13 +2534,6 @@
         "order": "75.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1469,
-        "value": "hdr_facs_id__1469",
-        "order": "1466.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Die Wiener Polizei in den Aufruhrtagen. In: Berliner Tageblatt und Handels-Zeitung. Wien, 31.07.1927, S. [4]."
   },
   "77": {
@@ -3792,13 +2557,6 @@
         "order": "76.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1470,
-        "value": "hdr_facs_id__1470",
-        "order": "1467.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Schobers Ausreden widerlegt. Der süddeutsche Polizeifachmann über die \"beste Polizei der Welt.\". In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 18.08.1927, S. 1."
   },
   "78": {
@@ -3820,23 +2578,6 @@
         "id": 77,
         "value": "hdr_work_id__0077",
         "order": "77.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1471,
-        "value": "hdr_facs_id__1471",
-        "order": "1468.00000000000000000000"
-      },
-      {
-        "id": 1472,
-        "value": "hdr_facs_id__1472",
-        "order": "1469.00000000000000000000"
-      },
-      {
-        "id": 1473,
-        "value": "hdr_facs_id__1473",
-        "order": "1470.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Die Amnestiedebatte im Justizausschuß. In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 24.09.1927, S. 2-4."
@@ -3867,13 +2608,6 @@
         "order": "78.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1474,
-        "value": "hdr_facs_id__1474",
-        "order": "1471.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Schnell fertig ist der Staatsanwalt mit Strafanzeigen wegen polizeilicher Verbrechen! In: Arbeiter-Zeitung. Zentralorgan der Sozialdemokratie Deutschösterreichs. Morgenblatt. Wien, 25.09.1927, S. 5."
   },
   "80": {
@@ -3895,18 +2629,6 @@
         "id": 79,
         "value": "hdr_work_id__0079",
         "order": "79.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1475,
-        "value": "hdr_facs_id__1475",
-        "order": "1472.00000000000000000000"
-      },
-      {
-        "id": 1476,
-        "value": "hdr_facs_id__1476",
-        "order": "1473.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Tagesneuigkeiten. In: Neues Wiener Journal. Unparteiisches Tagesblatt. Wien, 24.09.1927, S. 9f."
@@ -3932,13 +2654,6 @@
         "order": "80.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1477,
-        "value": "hdr_facs_id__1477",
-        "order": "1474.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Hetze statt Beruhigung. Die sozialdemokratische Kampagne gegen die Polizei. In: Neue Freie Presse. Morgenblatt. Wien, 23.08.1927, S. 1."
   },
   "82": {
@@ -3960,13 +2675,6 @@
         "id": 81,
         "value": "hdr_work_id__0081",
         "order": "81.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1478,
-        "value": "hdr_facs_id__1478",
-        "order": "1475.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Das abgelehnte Demissiongesuch Schobers. In: Neue Freie Presse. Abendblatt. Wien, 21.09.1927, S. 2."
@@ -3992,18 +2700,6 @@
         "order": "82.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1478,
-        "value": "hdr_facs_id__1478",
-        "order": "1475.00000000000000000000"
-      },
-      {
-        "id": 1479,
-        "value": "hdr_facs_id__1479",
-        "order": "1476.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Ablehung des Demissionsgesuches des Präsidenten Schober. In: Vorlage: Neue Freie Presse. Abendblatt. Wien, 21.09.1927, S. 1f."
   },
   "84": {
@@ -4025,18 +2721,6 @@
         "id": 83,
         "value": "hdr_work_id__0083",
         "order": "83.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1389,
-        "value": "hdr_facs_id__1389",
-        "order": "1386.00000000000000000000"
-      },
-      {
-        "id": 1481,
-        "value": "hdr_facs_id__1481",
-        "order": "1478.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Weihburg-Bar [Werbung]. In: Wiener Mittags-Zeitung. Wien, 20.07.1927, S. [1]."
@@ -4062,18 +2746,6 @@
         "order": "84.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1389,
-        "value": "hdr_facs_id__1389",
-        "order": "1386.00000000000000000000"
-      },
-      {
-        "id": 1481,
-        "value": "hdr_facs_id__1481",
-        "order": "1478.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Capua [Werbung]. In: Wiener Mittags-Zeitung. Wien, 20.07.1927, S. [1]."
   },
   "86": {
@@ -4095,18 +2767,6 @@
         "id": 85,
         "value": "hdr_work_id__0085",
         "order": "85.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1389,
-        "value": "hdr_facs_id__1389",
-        "order": "1386.00000000000000000000"
-      },
-      {
-        "id": 1481,
-        "value": "hdr_facs_id__1481",
-        "order": "1478.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Femina [Werbung]. In: Wiener Mittags-Zeitung. Wien, 20.07.1927, S. [1]."
@@ -4132,18 +2792,6 @@
         "order": "86.00000000000000000000"
       }
     ],
-    "facs": [
-      {
-        "id": 1389,
-        "value": "hdr_facs_id__1389",
-        "order": "1386.00000000000000000000"
-      },
-      {
-        "id": 1481,
-        "value": "hdr_facs_id__1481",
-        "order": "1478.00000000000000000000"
-      }
-    ],
     "stage_bibl_info": "Bisher 99 Tote. In: Wiener Mittags-Zeitung. Wien, 20.07.1927, S. [1]."
   },
   "88": {
@@ -4167,7 +2815,6 @@
         "order": "87.00000000000000000000"
       }
     ],
-    "facs": [],
     "stage_bibl_info": "An das / Dreck Schwein / Karl Krauß"
   },
   "89": {
@@ -4191,7 +2838,6 @@
         "order": "88.00000000000000000000"
       }
     ],
-    "facs": [],
     "stage_bibl_info": "Verehrter Herr Kraus! / Dank, innigsten Dank für den jüngsten Beweis"
   },
   "90": {
@@ -4215,7 +2861,6 @@
         "order": "89.00000000000000000000"
       }
     ],
-    "facs": [],
     "stage_bibl_info": "Der Obmann der Vereinigung der Konzeptsbeamten der Polizei-"
   },
   "91": {
@@ -4239,7 +2884,6 @@
         "order": "90.00000000000000000000"
       }
     ],
-    "facs": [],
     "stage_bibl_info": "Zuschrift eines Staatsbeamten: / Sehr geehrter Herr!"
   },
   "92": {
@@ -4263,7 +2907,6 @@
         "order": "91.00000000000000000000"
       }
     ],
-    "facs": [],
     "stage_bibl_info": "Plakat vom 17. bis 19. September 1927: / An den Polizeipräsidenten von Wien"
   },
   "93": {
@@ -4285,13 +2928,6 @@
         "id": 92,
         "value": "hdr_work_id__0092",
         "order": "92.00000000000000000000"
-      }
-    ],
-    "facs": [
-      {
-        "id": 1480,
-        "value": "hdr_facs_id__1480",
-        "order": "1477.00000000000000000000"
       }
     ],
     "stage_bibl_info": "Einstellung des Strafverfahrens gegen Leon Sklarz und Siegfried Neuhöfer. In: Neue Freie Presse. Morgenblatt. Wien, 09.08.1927, S. 5."
