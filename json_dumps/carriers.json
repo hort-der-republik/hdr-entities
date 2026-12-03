@@ -48,7 +48,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1"
+    "folio_or_doublepage": "1",
+    "comment": null
   },
   "2": {
     "id": 2,
@@ -94,7 +95,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "2"
+    "folio_or_doublepage": "2",
+    "comment": null
   },
   "3": {
     "id": 3,
@@ -140,7 +142,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3"
+    "folio_or_doublepage": "3",
+    "comment": null
   },
   "4": {
     "id": 4,
@@ -186,7 +189,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "4"
+    "folio_or_doublepage": "4",
+    "comment": null
   },
   "5": {
     "id": 5,
@@ -270,7 +274,8 @@
         "order": "567.00000000000000000000"
       }
     ],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "6": {
     "id": 6,
@@ -354,7 +359,8 @@
         "order": "567.00000000000000000000"
       }
     ],
-    "folio_or_doublepage": "6"
+    "folio_or_doublepage": "6",
+    "comment": null
   },
   "7": {
     "id": 7,
@@ -437,7 +443,8 @@
         "order": "567.00000000000000000000"
       }
     ],
-    "folio_or_doublepage": "7"
+    "folio_or_doublepage": "7",
+    "comment": null
   },
   "8": {
     "id": 8,
@@ -495,7 +502,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "8"
+    "folio_or_doublepage": "8",
+    "comment": null
   },
   "9": {
     "id": 9,
@@ -553,7 +561,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "9"
+    "folio_or_doublepage": "9",
+    "comment": null
   },
   "10": {
     "id": 10,
@@ -611,7 +620,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "10"
+    "folio_or_doublepage": "10",
+    "comment": null
   },
   "11": {
     "id": 11,
@@ -669,7 +679,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "11"
+    "folio_or_doublepage": "11",
+    "comment": null
   },
   "12": {
     "id": 12,
@@ -727,7 +738,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "12"
+    "folio_or_doublepage": "12",
+    "comment": null
   },
   "13": {
     "id": 13,
@@ -785,7 +797,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "13"
+    "folio_or_doublepage": "13",
+    "comment": null
   },
   "14": {
     "id": 14,
@@ -843,7 +856,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "14"
+    "folio_or_doublepage": "14",
+    "comment": null
   },
   "15": {
     "id": 15,
@@ -906,7 +920,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "15"
+    "folio_or_doublepage": "15",
+    "comment": null
   },
   "16": {
     "id": 16,
@@ -964,7 +979,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "16"
+    "folio_or_doublepage": "16",
+    "comment": null
   },
   "17": {
     "id": 17,
@@ -1022,7 +1038,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "17"
+    "folio_or_doublepage": "17",
+    "comment": null
   },
   "18": {
     "id": 18,
@@ -1100,7 +1117,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "18"
+    "folio_or_doublepage": "18",
+    "comment": null
   },
   "19": {
     "id": 19,
@@ -1158,7 +1176,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "19"
+    "folio_or_doublepage": "19",
+    "comment": null
   },
   "20": {
     "id": 20,
@@ -1216,7 +1235,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "20"
+    "folio_or_doublepage": "20",
+    "comment": null
   },
   "21": {
     "id": 21,
@@ -1274,7 +1294,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "21"
+    "folio_or_doublepage": "21",
+    "comment": null
   },
   "22": {
     "id": 22,
@@ -1332,7 +1353,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "22"
+    "folio_or_doublepage": "22",
+    "comment": null
   },
   "23": {
     "id": 23,
@@ -1390,7 +1412,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "23"
+    "folio_or_doublepage": "23",
+    "comment": null
   },
   "24": {
     "id": 24,
@@ -1448,7 +1471,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "24"
+    "folio_or_doublepage": "24",
+    "comment": null
   },
   "25": {
     "id": 25,
@@ -1506,7 +1530,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "25"
+    "folio_or_doublepage": "25",
+    "comment": null
   },
   "26": {
     "id": 26,
@@ -1564,7 +1589,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "26"
+    "folio_or_doublepage": "26",
+    "comment": null
   },
   "27": {
     "id": 27,
@@ -1622,7 +1648,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "27"
+    "folio_or_doublepage": "27",
+    "comment": null
   },
   "28": {
     "id": 28,
@@ -1680,7 +1707,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "28"
+    "folio_or_doublepage": "28",
+    "comment": null
   },
   "29": {
     "id": 29,
@@ -1738,7 +1766,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "29"
+    "folio_or_doublepage": "29",
+    "comment": null
   },
   "30": {
     "id": 30,
@@ -1796,7 +1825,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "30"
+    "folio_or_doublepage": "30",
+    "comment": null
   },
   "31": {
     "id": 31,
@@ -1854,7 +1884,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "31"
+    "folio_or_doublepage": "31",
+    "comment": null
   },
   "32": {
     "id": 32,
@@ -1912,7 +1943,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "32"
+    "folio_or_doublepage": "32",
+    "comment": null
   },
   "33": {
     "id": 33,
@@ -1970,7 +2002,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "33"
+    "folio_or_doublepage": "33",
+    "comment": null
   },
   "34": {
     "id": 34,
@@ -2033,7 +2066,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "34"
+    "folio_or_doublepage": "34",
+    "comment": null
   },
   "35": {
     "id": 35,
@@ -2091,7 +2125,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "35"
+    "folio_or_doublepage": "35",
+    "comment": null
   },
   "36": {
     "id": 36,
@@ -2149,7 +2184,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "36"
+    "folio_or_doublepage": "36",
+    "comment": null
   },
   "37": {
     "id": 37,
@@ -2212,7 +2248,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "37"
+    "folio_or_doublepage": "37",
+    "comment": null
   },
   "38": {
     "id": 38,
@@ -2270,7 +2307,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "38"
+    "folio_or_doublepage": "38",
+    "comment": null
   },
   "39": {
     "id": 39,
@@ -2338,7 +2376,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "39"
+    "folio_or_doublepage": "39",
+    "comment": null
   },
   "40": {
     "id": 40,
@@ -2396,7 +2435,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "40"
+    "folio_or_doublepage": "40",
+    "comment": null
   },
   "41": {
     "id": 41,
@@ -2454,7 +2494,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "41"
+    "folio_or_doublepage": "41",
+    "comment": null
   },
   "42": {
     "id": 42,
@@ -2512,7 +2553,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "42"
+    "folio_or_doublepage": "42",
+    "comment": null
   },
   "43": {
     "id": 43,
@@ -2570,7 +2612,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "43"
+    "folio_or_doublepage": "43",
+    "comment": null
   },
   "44": {
     "id": 44,
@@ -2628,7 +2671,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "44"
+    "folio_or_doublepage": "44",
+    "comment": null
   },
   "45": {
     "id": 45,
@@ -2686,7 +2730,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "45"
+    "folio_or_doublepage": "45",
+    "comment": null
   },
   "46": {
     "id": 46,
@@ -2744,7 +2789,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "46"
+    "folio_or_doublepage": "46",
+    "comment": null
   },
   "47": {
     "id": 47,
@@ -2802,7 +2848,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "47"
+    "folio_or_doublepage": "47",
+    "comment": null
   },
   "48": {
     "id": 48,
@@ -2860,7 +2907,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "48"
+    "folio_or_doublepage": "48",
+    "comment": null
   },
   "49": {
     "id": 49,
@@ -2918,7 +2966,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "49"
+    "folio_or_doublepage": "49",
+    "comment": null
   },
   "50": {
     "id": 50,
@@ -2976,7 +3025,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "50"
+    "folio_or_doublepage": "50",
+    "comment": null
   },
   "51": {
     "id": 51,
@@ -3034,7 +3084,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "51"
+    "folio_or_doublepage": "51",
+    "comment": null
   },
   "52": {
     "id": 52,
@@ -3092,7 +3143,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "52"
+    "folio_or_doublepage": "52",
+    "comment": null
   },
   "53": {
     "id": 53,
@@ -3150,7 +3202,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "53"
+    "folio_or_doublepage": "53",
+    "comment": null
   },
   "54": {
     "id": 54,
@@ -3208,7 +3261,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "54"
+    "folio_or_doublepage": "54",
+    "comment": null
   },
   "55": {
     "id": 55,
@@ -3266,7 +3320,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "55"
+    "folio_or_doublepage": "55",
+    "comment": null
   },
   "56": {
     "id": 56,
@@ -3324,7 +3379,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "56"
+    "folio_or_doublepage": "56",
+    "comment": null
   },
   "57": {
     "id": 57,
@@ -3382,7 +3438,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "57"
+    "folio_or_doublepage": "57",
+    "comment": null
   },
   "58": {
     "id": 58,
@@ -3440,7 +3497,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "58"
+    "folio_or_doublepage": "58",
+    "comment": null
   },
   "59": {
     "id": 59,
@@ -3498,7 +3556,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "59"
+    "folio_or_doublepage": "59",
+    "comment": null
   },
   "60": {
     "id": 60,
@@ -3556,7 +3615,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "60"
+    "folio_or_doublepage": "60",
+    "comment": null
   },
   "61": {
     "id": 61,
@@ -3614,7 +3674,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "61"
+    "folio_or_doublepage": "61",
+    "comment": null
   },
   "62": {
     "id": 62,
@@ -3672,7 +3733,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "62"
+    "folio_or_doublepage": "62",
+    "comment": null
   },
   "63": {
     "id": 63,
@@ -3730,7 +3792,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "63"
+    "folio_or_doublepage": "63",
+    "comment": null
   },
   "64": {
     "id": 64,
@@ -3788,7 +3851,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "64"
+    "folio_or_doublepage": "64",
+    "comment": null
   },
   "65": {
     "id": 65,
@@ -3846,7 +3910,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "65"
+    "folio_or_doublepage": "65",
+    "comment": null
   },
   "66": {
     "id": 66,
@@ -3904,7 +3969,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "66"
+    "folio_or_doublepage": "66",
+    "comment": null
   },
   "67": {
     "id": 67,
@@ -3962,7 +4028,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "67"
+    "folio_or_doublepage": "67",
+    "comment": null
   },
   "68": {
     "id": 68,
@@ -4020,7 +4087,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "68"
+    "folio_or_doublepage": "68",
+    "comment": null
   },
   "69": {
     "id": 69,
@@ -4078,7 +4146,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "69"
+    "folio_or_doublepage": "69",
+    "comment": null
   },
   "70": {
     "id": 70,
@@ -4136,7 +4205,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "70"
+    "folio_or_doublepage": "70",
+    "comment": null
   },
   "71": {
     "id": 71,
@@ -4194,7 +4264,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "71"
+    "folio_or_doublepage": "71",
+    "comment": null
   },
   "72": {
     "id": 72,
@@ -4252,7 +4323,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "72"
+    "folio_or_doublepage": "72",
+    "comment": null
   },
   "73": {
     "id": 73,
@@ -4310,7 +4382,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "73"
+    "folio_or_doublepage": "73",
+    "comment": null
   },
   "74": {
     "id": 74,
@@ -4368,7 +4441,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "74"
+    "folio_or_doublepage": "74",
+    "comment": null
   },
   "75": {
     "id": 75,
@@ -4426,7 +4500,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "75"
+    "folio_or_doublepage": "75",
+    "comment": null
   },
   "76": {
     "id": 76,
@@ -4484,7 +4559,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "76"
+    "folio_or_doublepage": "76",
+    "comment": null
   },
   "77": {
     "id": 77,
@@ -4542,7 +4618,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "77"
+    "folio_or_doublepage": "77",
+    "comment": null
   },
   "78": {
     "id": 78,
@@ -4600,7 +4677,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "78"
+    "folio_or_doublepage": "78",
+    "comment": null
   },
   "79": {
     "id": 79,
@@ -4658,7 +4736,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "79"
+    "folio_or_doublepage": "79",
+    "comment": null
   },
   "80": {
     "id": 80,
@@ -4721,7 +4800,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "80"
+    "folio_or_doublepage": "80",
+    "comment": null
   },
   "81": {
     "id": 81,
@@ -4779,7 +4859,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "81"
+    "folio_or_doublepage": "81",
+    "comment": null
   },
   "82": {
     "id": 82,
@@ -4847,7 +4928,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "82"
+    "folio_or_doublepage": "82",
+    "comment": null
   },
   "83": {
     "id": 83,
@@ -4905,7 +4987,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "83"
+    "folio_or_doublepage": "83",
+    "comment": null
   },
   "84": {
     "id": 84,
@@ -4963,7 +5046,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "84"
+    "folio_or_doublepage": "84",
+    "comment": null
   },
   "85": {
     "id": 85,
@@ -5021,7 +5105,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "85"
+    "folio_or_doublepage": "85",
+    "comment": null
   },
   "86": {
     "id": 86,
@@ -5079,7 +5164,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "86"
+    "folio_or_doublepage": "86",
+    "comment": null
   },
   "87": {
     "id": 87,
@@ -5137,7 +5223,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "87"
+    "folio_or_doublepage": "87",
+    "comment": null
   },
   "88": {
     "id": 88,
@@ -5195,7 +5282,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "88"
+    "folio_or_doublepage": "88",
+    "comment": null
   },
   "89": {
     "id": 89,
@@ -5253,7 +5341,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "89"
+    "folio_or_doublepage": "89",
+    "comment": null
   },
   "90": {
     "id": 90,
@@ -5311,7 +5400,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "90"
+    "folio_or_doublepage": "90",
+    "comment": null
   },
   "91": {
     "id": 91,
@@ -5369,7 +5459,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "91"
+    "folio_or_doublepage": "91",
+    "comment": null
   },
   "92": {
     "id": 92,
@@ -5437,7 +5528,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "92"
+    "folio_or_doublepage": "92",
+    "comment": null
   },
   "93": {
     "id": 93,
@@ -5500,7 +5592,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "93"
+    "folio_or_doublepage": "93",
+    "comment": null
   },
   "94": {
     "id": 94,
@@ -5558,7 +5651,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "94"
+    "folio_or_doublepage": "94",
+    "comment": null
   },
   "95": {
     "id": 95,
@@ -5616,7 +5710,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "95"
+    "folio_or_doublepage": "95",
+    "comment": null
   },
   "96": {
     "id": 96,
@@ -5674,7 +5769,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "96"
+    "folio_or_doublepage": "96",
+    "comment": null
   },
   "97": {
     "id": 97,
@@ -5732,7 +5828,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "97"
+    "folio_or_doublepage": "97",
+    "comment": null
   },
   "98": {
     "id": 98,
@@ -5790,7 +5887,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "98"
+    "folio_or_doublepage": "98",
+    "comment": null
   },
   "99": {
     "id": 99,
@@ -5848,7 +5946,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "99"
+    "folio_or_doublepage": "99",
+    "comment": null
   },
   "100": {
     "id": 100,
@@ -5906,7 +6005,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "100"
+    "folio_or_doublepage": "100",
+    "comment": null
   },
   "101": {
     "id": 101,
@@ -5964,7 +6064,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "101"
+    "folio_or_doublepage": "101",
+    "comment": null
   },
   "102": {
     "id": 102,
@@ -6016,7 +6117,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "102"
+    "folio_or_doublepage": "102",
+    "comment": null
   },
   "103": {
     "id": 103,
@@ -6062,7 +6164,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "103"
+    "folio_or_doublepage": "103",
+    "comment": null
   },
   "104": {
     "id": 104,
@@ -6114,7 +6217,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "104"
+    "folio_or_doublepage": "104",
+    "comment": null
   },
   "105": {
     "id": 105,
@@ -6171,7 +6275,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "105"
+    "folio_or_doublepage": "105",
+    "comment": null
   },
   "106": {
     "id": 106,
@@ -6223,7 +6328,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "106"
+    "folio_or_doublepage": "106",
+    "comment": null
   },
   "107": {
     "id": 107,
@@ -6275,7 +6381,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "107"
+    "folio_or_doublepage": "107",
+    "comment": null
   },
   "108": {
     "id": 108,
@@ -6327,7 +6434,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "108"
+    "folio_or_doublepage": "108",
+    "comment": null
   },
   "109": {
     "id": 109,
@@ -6379,7 +6487,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "109"
+    "folio_or_doublepage": "109",
+    "comment": null
   },
   "110": {
     "id": 110,
@@ -6431,7 +6540,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "110"
+    "folio_or_doublepage": "110",
+    "comment": null
   },
   "111": {
     "id": 111,
@@ -6488,7 +6598,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "111"
+    "folio_or_doublepage": "111",
+    "comment": null
   },
   "112": {
     "id": 112,
@@ -6545,7 +6656,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "112"
+    "folio_or_doublepage": "112",
+    "comment": null
   },
   "113": {
     "id": 113,
@@ -6597,7 +6709,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "113"
+    "folio_or_doublepage": "113",
+    "comment": null
   },
   "114": {
     "id": 114,
@@ -6649,7 +6762,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "114"
+    "folio_or_doublepage": "114",
+    "comment": null
   },
   "115": {
     "id": 115,
@@ -6701,7 +6815,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "115"
+    "folio_or_doublepage": "115",
+    "comment": null
   },
   "116": {
     "id": 116,
@@ -6758,7 +6873,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "116"
+    "folio_or_doublepage": "116",
+    "comment": null
   },
   "117": {
     "id": 117,
@@ -6815,7 +6931,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "117"
+    "folio_or_doublepage": "117",
+    "comment": null
   },
   "118": {
     "id": 118,
@@ -6867,7 +6984,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "118"
+    "folio_or_doublepage": "118",
+    "comment": null
   },
   "119": {
     "id": 119,
@@ -6919,7 +7037,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "119"
+    "folio_or_doublepage": "119",
+    "comment": null
   },
   "120": {
     "id": 120,
@@ -6971,7 +7090,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "120"
+    "folio_or_doublepage": "120",
+    "comment": null
   },
   "121": {
     "id": 121,
@@ -7028,7 +7148,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "121"
+    "folio_or_doublepage": "121",
+    "comment": null
   },
   "122": {
     "id": 122,
@@ -7080,7 +7201,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "122"
+    "folio_or_doublepage": "122",
+    "comment": null
   },
   "123": {
     "id": 123,
@@ -7132,7 +7254,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "123"
+    "folio_or_doublepage": "123",
+    "comment": null
   },
   "124": {
     "id": 124,
@@ -7184,7 +7307,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "124"
+    "folio_or_doublepage": "124",
+    "comment": null
   },
   "125": {
     "id": 125,
@@ -7236,7 +7360,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "125"
+    "folio_or_doublepage": "125",
+    "comment": null
   },
   "126": {
     "id": 126,
@@ -7288,7 +7413,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "126"
+    "folio_or_doublepage": "126",
+    "comment": null
   },
   "127": {
     "id": 127,
@@ -7340,7 +7466,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "127"
+    "folio_or_doublepage": "127",
+    "comment": null
   },
   "128": {
     "id": 128,
@@ -7392,7 +7519,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "128"
+    "folio_or_doublepage": "128",
+    "comment": null
   },
   "129": {
     "id": 129,
@@ -7449,7 +7577,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "129"
+    "folio_or_doublepage": "129",
+    "comment": null
   },
   "130": {
     "id": 130,
@@ -7501,7 +7630,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "130"
+    "folio_or_doublepage": "130",
+    "comment": null
   },
   "131": {
     "id": 131,
@@ -7553,7 +7683,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "131"
+    "folio_or_doublepage": "131",
+    "comment": null
   },
   "132": {
     "id": 132,
@@ -7610,7 +7741,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "132"
+    "folio_or_doublepage": "132",
+    "comment": null
   },
   "133": {
     "id": 133,
@@ -7662,7 +7794,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "133"
+    "folio_or_doublepage": "133",
+    "comment": null
   },
   "134": {
     "id": 134,
@@ -7714,7 +7847,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "134"
+    "folio_or_doublepage": "134",
+    "comment": null
   },
   "135": {
     "id": 135,
@@ -7771,7 +7905,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "135"
+    "folio_or_doublepage": "135",
+    "comment": null
   },
   "136": {
     "id": 136,
@@ -7823,7 +7958,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "136"
+    "folio_or_doublepage": "136",
+    "comment": null
   },
   "137": {
     "id": 137,
@@ -7875,7 +8011,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "137"
+    "folio_or_doublepage": "137",
+    "comment": null
   },
   "138": {
     "id": 138,
@@ -7932,7 +8069,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "138"
+    "folio_or_doublepage": "138",
+    "comment": null
   },
   "139": {
     "id": 139,
@@ -7984,7 +8122,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "139"
+    "folio_or_doublepage": "139",
+    "comment": null
   },
   "140": {
     "id": 140,
@@ -8041,7 +8180,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "140"
+    "folio_or_doublepage": "140",
+    "comment": null
   },
   "141": {
     "id": 141,
@@ -8098,7 +8238,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "141"
+    "folio_or_doublepage": "141",
+    "comment": null
   },
   "142": {
     "id": 142,
@@ -8150,7 +8291,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "142"
+    "folio_or_doublepage": "142",
+    "comment": null
   },
   "143": {
     "id": 143,
@@ -8202,7 +8344,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "143"
+    "folio_or_doublepage": "143",
+    "comment": null
   },
   "144": {
     "id": 144,
@@ -8254,7 +8397,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "144"
+    "folio_or_doublepage": "144",
+    "comment": null
   },
   "145": {
     "id": 145,
@@ -8311,7 +8455,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "145"
+    "folio_or_doublepage": "145",
+    "comment": null
   },
   "146": {
     "id": 146,
@@ -8363,7 +8508,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "146"
+    "folio_or_doublepage": "146",
+    "comment": null
   },
   "147": {
     "id": 147,
@@ -8415,7 +8561,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "147"
+    "folio_or_doublepage": "147",
+    "comment": null
   },
   "148": {
     "id": 148,
@@ -8467,7 +8614,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "148"
+    "folio_or_doublepage": "148",
+    "comment": null
   },
   "149": {
     "id": 149,
@@ -8519,7 +8667,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "149"
+    "folio_or_doublepage": "149",
+    "comment": null
   },
   "150": {
     "id": 150,
@@ -8576,7 +8725,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "150"
+    "folio_or_doublepage": "150",
+    "comment": null
   },
   "151": {
     "id": 151,
@@ -8628,7 +8778,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "151"
+    "folio_or_doublepage": "151",
+    "comment": null
   },
   "152": {
     "id": 152,
@@ -8685,7 +8836,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "152"
+    "folio_or_doublepage": "152",
+    "comment": null
   },
   "153": {
     "id": 153,
@@ -8737,7 +8889,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "153"
+    "folio_or_doublepage": "153",
+    "comment": null
   },
   "154": {
     "id": 154,
@@ -8794,7 +8947,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "154"
+    "folio_or_doublepage": "154",
+    "comment": null
   },
   "155": {
     "id": 155,
@@ -8846,7 +9000,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "155"
+    "folio_or_doublepage": "155",
+    "comment": null
   },
   "156": {
     "id": 156,
@@ -8898,7 +9053,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "156"
+    "folio_or_doublepage": "156",
+    "comment": null
   },
   "157": {
     "id": 157,
@@ -8950,7 +9106,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "157"
+    "folio_or_doublepage": "157",
+    "comment": null
   },
   "158": {
     "id": 158,
@@ -9002,7 +9159,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "158"
+    "folio_or_doublepage": "158",
+    "comment": null
   },
   "159": {
     "id": 159,
@@ -9054,7 +9212,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "159"
+    "folio_or_doublepage": "159",
+    "comment": null
   },
   "160": {
     "id": 160,
@@ -9106,7 +9265,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "160"
+    "folio_or_doublepage": "160",
+    "comment": null
   },
   "161": {
     "id": 161,
@@ -9158,7 +9318,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "161"
+    "folio_or_doublepage": "161",
+    "comment": null
   },
   "162": {
     "id": 162,
@@ -9210,7 +9371,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "162"
+    "folio_or_doublepage": "162",
+    "comment": null
   },
   "163": {
     "id": 163,
@@ -9262,7 +9424,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "163"
+    "folio_or_doublepage": "163",
+    "comment": null
   },
   "164": {
     "id": 164,
@@ -9314,7 +9477,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "164"
+    "folio_or_doublepage": "164",
+    "comment": null
   },
   "165": {
     "id": 165,
@@ -9366,7 +9530,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "165"
+    "folio_or_doublepage": "165",
+    "comment": null
   },
   "166": {
     "id": 166,
@@ -9423,7 +9588,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "166"
+    "folio_or_doublepage": "166",
+    "comment": null
   },
   "167": {
     "id": 167,
@@ -9475,7 +9641,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "167"
+    "folio_or_doublepage": "167",
+    "comment": null
   },
   "168": {
     "id": 168,
@@ -9527,7 +9694,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "168"
+    "folio_or_doublepage": "168",
+    "comment": null
   },
   "169": {
     "id": 169,
@@ -9579,7 +9747,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "169"
+    "folio_or_doublepage": "169",
+    "comment": null
   },
   "170": {
     "id": 170,
@@ -9631,7 +9800,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "170"
+    "folio_or_doublepage": "170",
+    "comment": null
   },
   "171": {
     "id": 171,
@@ -9683,7 +9853,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "171"
+    "folio_or_doublepage": "171",
+    "comment": null
   },
   "172": {
     "id": 172,
@@ -9735,7 +9906,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "172"
+    "folio_or_doublepage": "172",
+    "comment": null
   },
   "173": {
     "id": 173,
@@ -9787,7 +9959,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "173"
+    "folio_or_doublepage": "173",
+    "comment": null
   },
   "174": {
     "id": 174,
@@ -9839,7 +10012,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "174"
+    "folio_or_doublepage": "174",
+    "comment": null
   },
   "175": {
     "id": 175,
@@ -9891,7 +10065,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "175"
+    "folio_or_doublepage": "175",
+    "comment": null
   },
   "176": {
     "id": 176,
@@ -9943,7 +10118,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "176"
+    "folio_or_doublepage": "176",
+    "comment": null
   },
   "177": {
     "id": 177,
@@ -10000,7 +10176,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "177"
+    "folio_or_doublepage": "177",
+    "comment": null
   },
   "178": {
     "id": 178,
@@ -10052,7 +10229,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "178"
+    "folio_or_doublepage": "178",
+    "comment": null
   },
   "179": {
     "id": 179,
@@ -10104,7 +10282,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "179"
+    "folio_or_doublepage": "179",
+    "comment": null
   },
   "180": {
     "id": 180,
@@ -10156,7 +10335,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "180"
+    "folio_or_doublepage": "180",
+    "comment": null
   },
   "181": {
     "id": 181,
@@ -10208,7 +10388,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "181"
+    "folio_or_doublepage": "181",
+    "comment": null
   },
   "182": {
     "id": 182,
@@ -10265,7 +10446,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "182"
+    "folio_or_doublepage": "182",
+    "comment": null
   },
   "183": {
     "id": 183,
@@ -10317,7 +10499,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "183"
+    "folio_or_doublepage": "183",
+    "comment": null
   },
   "184": {
     "id": 184,
@@ -10369,7 +10552,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "184"
+    "folio_or_doublepage": "184",
+    "comment": null
   },
   "185": {
     "id": 185,
@@ -10421,7 +10605,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "185"
+    "folio_or_doublepage": "185",
+    "comment": null
   },
   "186": {
     "id": 186,
@@ -10478,7 +10663,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "186"
+    "folio_or_doublepage": "186",
+    "comment": null
   },
   "187": {
     "id": 187,
@@ -10530,7 +10716,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "187"
+    "folio_or_doublepage": "187",
+    "comment": null
   },
   "188": {
     "id": 188,
@@ -10587,7 +10774,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "188"
+    "folio_or_doublepage": "188",
+    "comment": null
   },
   "189": {
     "id": 189,
@@ -10639,7 +10827,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "189"
+    "folio_or_doublepage": "189",
+    "comment": null
   },
   "190": {
     "id": 190,
@@ -10691,7 +10880,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "190"
+    "folio_or_doublepage": "190",
+    "comment": null
   },
   "191": {
     "id": 191,
@@ -10743,7 +10933,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "191"
+    "folio_or_doublepage": "191",
+    "comment": null
   },
   "192": {
     "id": 192,
@@ -10795,7 +10986,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "192"
+    "folio_or_doublepage": "192",
+    "comment": null
   },
   "193": {
     "id": 193,
@@ -10847,7 +11039,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "193"
+    "folio_or_doublepage": "193",
+    "comment": null
   },
   "194": {
     "id": 194,
@@ -10899,7 +11092,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "194"
+    "folio_or_doublepage": "194",
+    "comment": null
   },
   "195": {
     "id": 195,
@@ -10951,7 +11145,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "195"
+    "folio_or_doublepage": "195",
+    "comment": null
   },
   "196": {
     "id": 196,
@@ -11003,7 +11198,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "196"
+    "folio_or_doublepage": "196",
+    "comment": null
   },
   "197": {
     "id": 197,
@@ -11060,7 +11256,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "197"
+    "folio_or_doublepage": "197",
+    "comment": null
   },
   "198": {
     "id": 198,
@@ -11112,7 +11309,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "198"
+    "folio_or_doublepage": "198",
+    "comment": null
   },
   "199": {
     "id": 199,
@@ -11169,7 +11367,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "199"
+    "folio_or_doublepage": "199",
+    "comment": null
   },
   "200": {
     "id": 200,
@@ -11226,7 +11425,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "200"
+    "folio_or_doublepage": "200",
+    "comment": null
   },
   "201": {
     "id": 201,
@@ -11283,7 +11483,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "201"
+    "folio_or_doublepage": "201",
+    "comment": null
   },
   "202": {
     "id": 202,
@@ -11335,7 +11536,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "202"
+    "folio_or_doublepage": "202",
+    "comment": null
   },
   "203": {
     "id": 203,
@@ -11387,7 +11589,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "203"
+    "folio_or_doublepage": "203",
+    "comment": null
   },
   "204": {
     "id": 204,
@@ -11449,7 +11652,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "204"
+    "folio_or_doublepage": "204",
+    "comment": null
   },
   "205": {
     "id": 205,
@@ -11507,7 +11711,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "205"
+    "folio_or_doublepage": "205",
+    "comment": null
   },
   "206": {
     "id": 206,
@@ -11553,7 +11758,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "206"
+    "folio_or_doublepage": "206",
+    "comment": null
   },
   "207": {
     "id": 207,
@@ -11610,7 +11816,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "207"
+    "folio_or_doublepage": "207",
+    "comment": null
   },
   "208": {
     "id": 208,
@@ -11662,7 +11869,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "208"
+    "folio_or_doublepage": "208",
+    "comment": null
   },
   "209": {
     "id": 209,
@@ -11714,7 +11922,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "209"
+    "folio_or_doublepage": "209",
+    "comment": null
   },
   "210": {
     "id": 210,
@@ -11771,7 +11980,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "210"
+    "folio_or_doublepage": "210",
+    "comment": null
   },
   "211": {
     "id": 211,
@@ -11823,7 +12033,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "211"
+    "folio_or_doublepage": "211",
+    "comment": null
   },
   "212": {
     "id": 212,
@@ -11875,7 +12086,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "212"
+    "folio_or_doublepage": "212",
+    "comment": null
   },
   "213": {
     "id": 213,
@@ -11927,7 +12139,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "213"
+    "folio_or_doublepage": "213",
+    "comment": null
   },
   "214": {
     "id": 214,
@@ -11979,7 +12192,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "214"
+    "folio_or_doublepage": "214",
+    "comment": null
   },
   "215": {
     "id": 215,
@@ -12031,7 +12245,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "215"
+    "folio_or_doublepage": "215",
+    "comment": null
   },
   "216": {
     "id": 216,
@@ -12083,7 +12298,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "216"
+    "folio_or_doublepage": "216",
+    "comment": null
   },
   "217": {
     "id": 217,
@@ -12135,7 +12351,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "217"
+    "folio_or_doublepage": "217",
+    "comment": null
   },
   "218": {
     "id": 218,
@@ -12198,7 +12415,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "218"
+    "folio_or_doublepage": "218",
+    "comment": null
   },
   "219": {
     "id": 219,
@@ -12261,7 +12479,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "219"
+    "folio_or_doublepage": "219",
+    "comment": null
   },
   "220": {
     "id": 220,
@@ -12324,7 +12543,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "220"
+    "folio_or_doublepage": "220",
+    "comment": null
   },
   "221": {
     "id": 221,
@@ -12387,7 +12607,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "221"
+    "folio_or_doublepage": "221",
+    "comment": null
   },
   "222": {
     "id": 222,
@@ -12450,7 +12671,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "222"
+    "folio_or_doublepage": "222",
+    "comment": null
   },
   "223": {
     "id": 223,
@@ -12518,7 +12740,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "223"
+    "folio_or_doublepage": "223",
+    "comment": null
   },
   "224": {
     "id": 224,
@@ -12576,7 +12799,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "224"
+    "folio_or_doublepage": "224",
+    "comment": null
   },
   "225": {
     "id": 225,
@@ -12639,7 +12863,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "225"
+    "folio_or_doublepage": "225",
+    "comment": null
   },
   "226": {
     "id": 226,
@@ -12702,7 +12927,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "226"
+    "folio_or_doublepage": "226",
+    "comment": null
   },
   "227": {
     "id": 227,
@@ -12765,7 +12991,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "227"
+    "folio_or_doublepage": "227",
+    "comment": null
   },
   "228": {
     "id": 228,
@@ -12833,7 +13060,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "228"
+    "folio_or_doublepage": "228",
+    "comment": null
   },
   "229": {
     "id": 229,
@@ -12896,7 +13124,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "229"
+    "folio_or_doublepage": "229",
+    "comment": null
   },
   "230": {
     "id": 230,
@@ -12954,7 +13183,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "230"
+    "folio_or_doublepage": "230",
+    "comment": null
   },
   "231": {
     "id": 231,
@@ -13017,7 +13247,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "231"
+    "folio_or_doublepage": "231",
+    "comment": null
   },
   "232": {
     "id": 232,
@@ -13080,7 +13311,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "232"
+    "folio_or_doublepage": "232",
+    "comment": null
   },
   "233": {
     "id": 233,
@@ -13143,7 +13375,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "233"
+    "folio_or_doublepage": "233",
+    "comment": null
   },
   "234": {
     "id": 234,
@@ -13201,7 +13434,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "234"
+    "folio_or_doublepage": "234",
+    "comment": null
   },
   "235": {
     "id": 235,
@@ -13259,7 +13493,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "235"
+    "folio_or_doublepage": "235",
+    "comment": null
   },
   "236": {
     "id": 236,
@@ -13317,7 +13552,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "236"
+    "folio_or_doublepage": "236",
+    "comment": null
   },
   "237": {
     "id": 237,
@@ -13375,7 +13611,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "237"
+    "folio_or_doublepage": "237",
+    "comment": null
   },
   "238": {
     "id": 238,
@@ -13438,7 +13675,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "238"
+    "folio_or_doublepage": "238",
+    "comment": null
   },
   "239": {
     "id": 239,
@@ -13501,7 +13739,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "239"
+    "folio_or_doublepage": "239",
+    "comment": null
   },
   "240": {
     "id": 240,
@@ -13559,7 +13798,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "240"
+    "folio_or_doublepage": "240",
+    "comment": null
   },
   "241": {
     "id": 241,
@@ -13622,7 +13862,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "241"
+    "folio_or_doublepage": "241",
+    "comment": null
   },
   "242": {
     "id": 242,
@@ -13685,7 +13926,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "242"
+    "folio_or_doublepage": "242",
+    "comment": null
   },
   "243": {
     "id": 243,
@@ -13743,7 +13985,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "243"
+    "folio_or_doublepage": "243",
+    "comment": null
   },
   "244": {
     "id": 244,
@@ -13806,7 +14049,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "244"
+    "folio_or_doublepage": "244",
+    "comment": null
   },
   "245": {
     "id": 245,
@@ -13864,7 +14108,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "245"
+    "folio_or_doublepage": "245",
+    "comment": null
   },
   "246": {
     "id": 246,
@@ -13922,7 +14167,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "246"
+    "folio_or_doublepage": "246",
+    "comment": null
   },
   "247": {
     "id": 247,
@@ -13980,7 +14226,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "247"
+    "folio_or_doublepage": "247",
+    "comment": null
   },
   "248": {
     "id": 248,
@@ -14043,7 +14290,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "248"
+    "folio_or_doublepage": "248",
+    "comment": null
   },
   "249": {
     "id": 249,
@@ -14101,7 +14349,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "249"
+    "folio_or_doublepage": "249",
+    "comment": null
   },
   "250": {
     "id": 250,
@@ -14164,7 +14413,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "250"
+    "folio_or_doublepage": "250",
+    "comment": null
   },
   "251": {
     "id": 251,
@@ -14222,7 +14472,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "251"
+    "folio_or_doublepage": "251",
+    "comment": null
   },
   "252": {
     "id": 252,
@@ -14285,7 +14536,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "252"
+    "folio_or_doublepage": "252",
+    "comment": null
   },
   "253": {
     "id": 253,
@@ -14348,7 +14600,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "253"
+    "folio_or_doublepage": "253",
+    "comment": null
   },
   "254": {
     "id": 254,
@@ -14406,7 +14659,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "254"
+    "folio_or_doublepage": "254",
+    "comment": null
   },
   "255": {
     "id": 255,
@@ -14469,7 +14723,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "255"
+    "folio_or_doublepage": "255",
+    "comment": null
   },
   "256": {
     "id": 256,
@@ -14527,7 +14782,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "256"
+    "folio_or_doublepage": "256",
+    "comment": null
   },
   "257": {
     "id": 257,
@@ -14590,7 +14846,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "257"
+    "folio_or_doublepage": "257",
+    "comment": null
   },
   "258": {
     "id": 258,
@@ -14648,7 +14905,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "258"
+    "folio_or_doublepage": "258",
+    "comment": null
   },
   "259": {
     "id": 259,
@@ -14706,7 +14964,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "259"
+    "folio_or_doublepage": "259",
+    "comment": null
   },
   "260": {
     "id": 260,
@@ -14769,7 +15028,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "260"
+    "folio_or_doublepage": "260",
+    "comment": null
   },
   "261": {
     "id": 261,
@@ -14827,7 +15087,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "261"
+    "folio_or_doublepage": "261",
+    "comment": null
   },
   "262": {
     "id": 262,
@@ -14885,7 +15146,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "262"
+    "folio_or_doublepage": "262",
+    "comment": null
   },
   "263": {
     "id": 263,
@@ -14943,7 +15205,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "263"
+    "folio_or_doublepage": "263",
+    "comment": null
   },
   "264": {
     "id": 264,
@@ -15001,7 +15264,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "264"
+    "folio_or_doublepage": "264",
+    "comment": null
   },
   "265": {
     "id": 265,
@@ -15059,7 +15323,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "265"
+    "folio_or_doublepage": "265",
+    "comment": null
   },
   "266": {
     "id": 266,
@@ -15111,7 +15376,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "266"
+    "folio_or_doublepage": "266",
+    "comment": null
   },
   "267": {
     "id": 267,
@@ -15169,7 +15435,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "267"
+    "folio_or_doublepage": "267",
+    "comment": null
   },
   "268": {
     "id": 268,
@@ -15232,7 +15499,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "268"
+    "folio_or_doublepage": "268",
+    "comment": null
   },
   "269": {
     "id": 269,
@@ -15290,7 +15558,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "269"
+    "folio_or_doublepage": "269",
+    "comment": null
   },
   "270": {
     "id": 270,
@@ -15348,7 +15617,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "270"
+    "folio_or_doublepage": "270",
+    "comment": null
   },
   "271": {
     "id": 271,
@@ -15406,7 +15676,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "271"
+    "folio_or_doublepage": "271",
+    "comment": null
   },
   "272": {
     "id": 272,
@@ -15464,7 +15735,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "272"
+    "folio_or_doublepage": "272",
+    "comment": null
   },
   "273": {
     "id": 273,
@@ -15522,7 +15794,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "273"
+    "folio_or_doublepage": "273",
+    "comment": null
   },
   "274": {
     "id": 274,
@@ -15580,7 +15853,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "274"
+    "folio_or_doublepage": "274",
+    "comment": null
   },
   "275": {
     "id": 275,
@@ -15638,7 +15912,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "275"
+    "folio_or_doublepage": "275",
+    "comment": null
   },
   "276": {
     "id": 276,
@@ -15696,7 +15971,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "276"
+    "folio_or_doublepage": "276",
+    "comment": null
   },
   "277": {
     "id": 277,
@@ -15754,7 +16030,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "277"
+    "folio_or_doublepage": "277",
+    "comment": null
   },
   "278": {
     "id": 278,
@@ -15812,7 +16089,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "278"
+    "folio_or_doublepage": "278",
+    "comment": null
   },
   "279": {
     "id": 279,
@@ -15870,7 +16148,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "279"
+    "folio_or_doublepage": "279",
+    "comment": null
   },
   "280": {
     "id": 280,
@@ -15928,7 +16207,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "280"
+    "folio_or_doublepage": "280",
+    "comment": null
   },
   "281": {
     "id": 281,
@@ -15986,7 +16266,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "281"
+    "folio_or_doublepage": "281",
+    "comment": null
   },
   "282": {
     "id": 282,
@@ -16044,7 +16325,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "282"
+    "folio_or_doublepage": "282",
+    "comment": null
   },
   "283": {
     "id": 283,
@@ -16102,7 +16384,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "283"
+    "folio_or_doublepage": "283",
+    "comment": null
   },
   "284": {
     "id": 284,
@@ -16165,7 +16448,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "284"
+    "folio_or_doublepage": "284",
+    "comment": null
   },
   "285": {
     "id": 285,
@@ -16223,7 +16507,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "285"
+    "folio_or_doublepage": "285",
+    "comment": null
   },
   "286": {
     "id": 286,
@@ -16281,7 +16566,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "286"
+    "folio_or_doublepage": "286",
+    "comment": null
   },
   "287": {
     "id": 287,
@@ -16344,7 +16630,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "287"
+    "folio_or_doublepage": "287",
+    "comment": null
   },
   "288": {
     "id": 288,
@@ -16402,7 +16689,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "288"
+    "folio_or_doublepage": "288",
+    "comment": null
   },
   "289": {
     "id": 289,
@@ -16459,7 +16747,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "289"
+    "folio_or_doublepage": "289",
+    "comment": null
   },
   "290": {
     "id": 290,
@@ -16517,7 +16806,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "290"
+    "folio_or_doublepage": "290",
+    "comment": null
   },
   "291": {
     "id": 291,
@@ -16574,7 +16864,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "291"
+    "folio_or_doublepage": "291",
+    "comment": null
   },
   "292": {
     "id": 292,
@@ -16632,7 +16923,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "292"
+    "folio_or_doublepage": "292",
+    "comment": null
   },
   "293": {
     "id": 293,
@@ -16690,7 +16982,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "293"
+    "folio_or_doublepage": "293",
+    "comment": null
   },
   "294": {
     "id": 294,
@@ -16748,7 +17041,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "294"
+    "folio_or_doublepage": "294",
+    "comment": null
   },
   "295": {
     "id": 295,
@@ -16806,7 +17100,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "295"
+    "folio_or_doublepage": "295",
+    "comment": null
   },
   "296": {
     "id": 296,
@@ -16864,7 +17159,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "296"
+    "folio_or_doublepage": "296",
+    "comment": null
   },
   "297": {
     "id": 297,
@@ -16922,7 +17218,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "297"
+    "folio_or_doublepage": "297",
+    "comment": null
   },
   "298": {
     "id": 298,
@@ -16980,7 +17277,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "298"
+    "folio_or_doublepage": "298",
+    "comment": null
   },
   "299": {
     "id": 299,
@@ -17042,7 +17340,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "299"
+    "folio_or_doublepage": "299",
+    "comment": null
   },
   "300": {
     "id": 300,
@@ -17099,7 +17398,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "300"
+    "folio_or_doublepage": "300",
+    "comment": null
   },
   "301": {
     "id": 301,
@@ -17151,7 +17451,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "301"
+    "folio_or_doublepage": "301",
+    "comment": null
   },
   "302": {
     "id": 302,
@@ -17209,7 +17510,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "302"
+    "folio_or_doublepage": "302",
+    "comment": null
   },
   "303": {
     "id": 303,
@@ -17267,7 +17569,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "303"
+    "folio_or_doublepage": "303",
+    "comment": null
   },
   "304": {
     "id": 304,
@@ -17325,7 +17628,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "304"
+    "folio_or_doublepage": "304",
+    "comment": null
   },
   "305": {
     "id": 305,
@@ -17383,7 +17687,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "305"
+    "folio_or_doublepage": "305",
+    "comment": null
   },
   "306": {
     "id": 306,
@@ -17441,7 +17746,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "306"
+    "folio_or_doublepage": "306",
+    "comment": null
   },
   "307": {
     "id": 307,
@@ -17499,7 +17805,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "307"
+    "folio_or_doublepage": "307",
+    "comment": null
   },
   "308": {
     "id": 308,
@@ -17557,7 +17864,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "308"
+    "folio_or_doublepage": "308",
+    "comment": null
   },
   "309": {
     "id": 309,
@@ -17615,7 +17923,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "309"
+    "folio_or_doublepage": "309",
+    "comment": null
   },
   "310": {
     "id": 310,
@@ -17673,7 +17982,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "310"
+    "folio_or_doublepage": "310",
+    "comment": null
   },
   "311": {
     "id": 311,
@@ -17731,7 +18041,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "311"
+    "folio_or_doublepage": "311",
+    "comment": null
   },
   "312": {
     "id": 312,
@@ -17789,7 +18100,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "312"
+    "folio_or_doublepage": "312",
+    "comment": null
   },
   "313": {
     "id": 313,
@@ -17847,7 +18159,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "313"
+    "folio_or_doublepage": "313",
+    "comment": null
   },
   "314": {
     "id": 314,
@@ -17905,7 +18218,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "314"
+    "folio_or_doublepage": "314",
+    "comment": null
   },
   "315": {
     "id": 315,
@@ -17963,7 +18277,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "315"
+    "folio_or_doublepage": "315",
+    "comment": null
   },
   "316": {
     "id": 316,
@@ -18021,7 +18336,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "316"
+    "folio_or_doublepage": "316",
+    "comment": null
   },
   "317": {
     "id": 317,
@@ -18079,7 +18395,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "317"
+    "folio_or_doublepage": "317",
+    "comment": null
   },
   "318": {
     "id": 318,
@@ -18137,7 +18454,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "318"
+    "folio_or_doublepage": "318",
+    "comment": null
   },
   "319": {
     "id": 319,
@@ -18195,7 +18513,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "319"
+    "folio_or_doublepage": "319",
+    "comment": null
   },
   "320": {
     "id": 320,
@@ -18253,7 +18572,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "320"
+    "folio_or_doublepage": "320",
+    "comment": null
   },
   "321": {
     "id": 321,
@@ -18311,7 +18631,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "321"
+    "folio_or_doublepage": "321",
+    "comment": null
   },
   "322": {
     "id": 322,
@@ -18369,7 +18690,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "322"
+    "folio_or_doublepage": "322",
+    "comment": null
   },
   "323": {
     "id": 323,
@@ -18427,7 +18749,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "323"
+    "folio_or_doublepage": "323",
+    "comment": null
   },
   "324": {
     "id": 324,
@@ -18485,7 +18808,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "324"
+    "folio_or_doublepage": "324",
+    "comment": null
   },
   "325": {
     "id": 325,
@@ -18543,7 +18867,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "325"
+    "folio_or_doublepage": "325",
+    "comment": null
   },
   "326": {
     "id": 326,
@@ -18601,7 +18926,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "326"
+    "folio_or_doublepage": "326",
+    "comment": null
   },
   "327": {
     "id": 327,
@@ -18659,7 +18985,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "327"
+    "folio_or_doublepage": "327",
+    "comment": null
   },
   "328": {
     "id": 328,
@@ -18717,7 +19044,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "328"
+    "folio_or_doublepage": "328",
+    "comment": null
   },
   "329": {
     "id": 329,
@@ -18775,7 +19103,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "329"
+    "folio_or_doublepage": "329",
+    "comment": null
   },
   "330": {
     "id": 330,
@@ -18833,7 +19162,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "330"
+    "folio_or_doublepage": "330",
+    "comment": null
   },
   "331": {
     "id": 331,
@@ -18891,7 +19221,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "331"
+    "folio_or_doublepage": "331",
+    "comment": null
   },
   "332": {
     "id": 332,
@@ -18949,7 +19280,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "332"
+    "folio_or_doublepage": "332",
+    "comment": null
   },
   "333": {
     "id": 333,
@@ -19007,7 +19339,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "333"
+    "folio_or_doublepage": "333",
+    "comment": null
   },
   "334": {
     "id": 334,
@@ -19065,7 +19398,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "334"
+    "folio_or_doublepage": "334",
+    "comment": null
   },
   "335": {
     "id": 335,
@@ -19123,7 +19457,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "335"
+    "folio_or_doublepage": "335",
+    "comment": null
   },
   "336": {
     "id": 336,
@@ -19175,7 +19510,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "336"
+    "folio_or_doublepage": "336",
+    "comment": null
   },
   "337": {
     "id": 337,
@@ -19233,7 +19569,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "337"
+    "folio_or_doublepage": "337",
+    "comment": null
   },
   "338": {
     "id": 338,
@@ -19291,7 +19628,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "338"
+    "folio_or_doublepage": "338",
+    "comment": null
   },
   "339": {
     "id": 339,
@@ -19349,7 +19687,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "339"
+    "folio_or_doublepage": "339",
+    "comment": null
   },
   "340": {
     "id": 340,
@@ -19407,7 +19746,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "340"
+    "folio_or_doublepage": "340",
+    "comment": null
   },
   "341": {
     "id": 341,
@@ -19465,7 +19805,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "341"
+    "folio_or_doublepage": "341",
+    "comment": null
   },
   "342": {
     "id": 342,
@@ -19523,7 +19864,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "342"
+    "folio_or_doublepage": "342",
+    "comment": null
   },
   "343": {
     "id": 343,
@@ -19581,7 +19923,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "343"
+    "folio_or_doublepage": "343",
+    "comment": null
   },
   "344": {
     "id": 344,
@@ -19639,7 +19982,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "344"
+    "folio_or_doublepage": "344",
+    "comment": null
   },
   "345": {
     "id": 345,
@@ -19697,7 +20041,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "345"
+    "folio_or_doublepage": "345",
+    "comment": null
   },
   "346": {
     "id": 346,
@@ -19755,7 +20100,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "346"
+    "folio_or_doublepage": "346",
+    "comment": null
   },
   "347": {
     "id": 347,
@@ -19813,7 +20159,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "347"
+    "folio_or_doublepage": "347",
+    "comment": null
   },
   "348": {
     "id": 348,
@@ -19871,7 +20218,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "348"
+    "folio_or_doublepage": "348",
+    "comment": null
   },
   "349": {
     "id": 349,
@@ -19929,7 +20277,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "349"
+    "folio_or_doublepage": "349",
+    "comment": null
   },
   "350": {
     "id": 350,
@@ -19987,7 +20336,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "350"
+    "folio_or_doublepage": "350",
+    "comment": null
   },
   "351": {
     "id": 351,
@@ -20045,7 +20395,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "351"
+    "folio_or_doublepage": "351",
+    "comment": null
   },
   "352": {
     "id": 352,
@@ -20103,7 +20454,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "352"
+    "folio_or_doublepage": "352",
+    "comment": null
   },
   "353": {
     "id": 353,
@@ -20161,7 +20513,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "353"
+    "folio_or_doublepage": "353",
+    "comment": null
   },
   "354": {
     "id": 354,
@@ -20219,7 +20572,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "354"
+    "folio_or_doublepage": "354",
+    "comment": null
   },
   "355": {
     "id": 355,
@@ -20277,7 +20631,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "355"
+    "folio_or_doublepage": "355",
+    "comment": null
   },
   "356": {
     "id": 356,
@@ -20335,7 +20690,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "356"
+    "folio_or_doublepage": "356",
+    "comment": null
   },
   "357": {
     "id": 357,
@@ -20393,7 +20749,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "357"
+    "folio_or_doublepage": "357",
+    "comment": null
   },
   "358": {
     "id": 358,
@@ -20451,7 +20808,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "358"
+    "folio_or_doublepage": "358",
+    "comment": null
   },
   "359": {
     "id": 359,
@@ -20509,7 +20867,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "359"
+    "folio_or_doublepage": "359",
+    "comment": null
   },
   "360": {
     "id": 360,
@@ -20567,7 +20926,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "360"
+    "folio_or_doublepage": "360",
+    "comment": null
   },
   "361": {
     "id": 361,
@@ -20625,7 +20985,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "361"
+    "folio_or_doublepage": "361",
+    "comment": null
   },
   "362": {
     "id": 362,
@@ -20683,7 +21044,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "362"
+    "folio_or_doublepage": "362",
+    "comment": null
   },
   "363": {
     "id": 363,
@@ -20741,7 +21103,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "363"
+    "folio_or_doublepage": "363",
+    "comment": null
   },
   "364": {
     "id": 364,
@@ -20799,7 +21162,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "364"
+    "folio_or_doublepage": "364",
+    "comment": null
   },
   "365": {
     "id": 365,
@@ -20857,7 +21221,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "365"
+    "folio_or_doublepage": "365",
+    "comment": null
   },
   "366": {
     "id": 366,
@@ -20915,7 +21280,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "366"
+    "folio_or_doublepage": "366",
+    "comment": null
   },
   "367": {
     "id": 367,
@@ -20973,7 +21339,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "367"
+    "folio_or_doublepage": "367",
+    "comment": null
   },
   "368": {
     "id": 368,
@@ -21036,7 +21403,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "368"
+    "folio_or_doublepage": "368",
+    "comment": null
   },
   "369": {
     "id": 369,
@@ -21094,7 +21462,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "369"
+    "folio_or_doublepage": "369",
+    "comment": null
   },
   "370": {
     "id": 370,
@@ -21152,7 +21521,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "370"
+    "folio_or_doublepage": "370",
+    "comment": null
   },
   "371": {
     "id": 371,
@@ -21204,7 +21574,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "371"
+    "folio_or_doublepage": "371",
+    "comment": null
   },
   "372": {
     "id": 372,
@@ -21262,7 +21633,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "372"
+    "folio_or_doublepage": "372",
+    "comment": null
   },
   "373": {
     "id": 373,
@@ -21325,7 +21697,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "373"
+    "folio_or_doublepage": "373",
+    "comment": null
   },
   "374": {
     "id": 374,
@@ -21383,7 +21756,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "374"
+    "folio_or_doublepage": "374",
+    "comment": null
   },
   "375": {
     "id": 375,
@@ -21435,7 +21809,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "375"
+    "folio_or_doublepage": "375",
+    "comment": null
   },
   "376": {
     "id": 376,
@@ -21493,7 +21868,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "376"
+    "folio_or_doublepage": "376",
+    "comment": null
   },
   "377": {
     "id": 377,
@@ -21551,7 +21927,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "377"
+    "folio_or_doublepage": "377",
+    "comment": null
   },
   "378": {
     "id": 378,
@@ -21609,7 +21986,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "378"
+    "folio_or_doublepage": "378",
+    "comment": null
   },
   "379": {
     "id": 379,
@@ -21667,7 +22045,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "379"
+    "folio_or_doublepage": "379",
+    "comment": null
   },
   "380": {
     "id": 380,
@@ -21725,7 +22104,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "380"
+    "folio_or_doublepage": "380",
+    "comment": null
   },
   "381": {
     "id": 381,
@@ -21783,7 +22163,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "381"
+    "folio_or_doublepage": "381",
+    "comment": null
   },
   "382": {
     "id": 382,
@@ -21841,7 +22222,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "382"
+    "folio_or_doublepage": "382",
+    "comment": null
   },
   "383": {
     "id": 383,
@@ -21899,7 +22281,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "383"
+    "folio_or_doublepage": "383",
+    "comment": null
   },
   "384": {
     "id": 384,
@@ -21957,7 +22340,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "384"
+    "folio_or_doublepage": "384",
+    "comment": null
   },
   "385": {
     "id": 385,
@@ -22015,7 +22399,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "385"
+    "folio_or_doublepage": "385",
+    "comment": null
   },
   "386": {
     "id": 386,
@@ -22073,7 +22458,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "386"
+    "folio_or_doublepage": "386",
+    "comment": null
   },
   "387": {
     "id": 387,
@@ -22131,7 +22517,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "387"
+    "folio_or_doublepage": "387",
+    "comment": null
   },
   "388": {
     "id": 388,
@@ -22189,7 +22576,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "388"
+    "folio_or_doublepage": "388",
+    "comment": null
   },
   "389": {
     "id": 389,
@@ -22247,7 +22635,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "389"
+    "folio_or_doublepage": "389",
+    "comment": null
   },
   "390": {
     "id": 390,
@@ -22305,7 +22694,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "390"
+    "folio_or_doublepage": "390",
+    "comment": null
   },
   "391": {
     "id": 391,
@@ -22363,7 +22753,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "391"
+    "folio_or_doublepage": "391",
+    "comment": null
   },
   "392": {
     "id": 392,
@@ -22421,7 +22812,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "392"
+    "folio_or_doublepage": "392",
+    "comment": null
   },
   "393": {
     "id": 393,
@@ -22479,7 +22871,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "393"
+    "folio_or_doublepage": "393",
+    "comment": null
   },
   "394": {
     "id": 394,
@@ -22542,7 +22935,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "394"
+    "folio_or_doublepage": "394",
+    "comment": null
   },
   "395": {
     "id": 395,
@@ -22600,7 +22994,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "395"
+    "folio_or_doublepage": "395",
+    "comment": null
   },
   "396": {
     "id": 396,
@@ -22663,7 +23058,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "396"
+    "folio_or_doublepage": "396",
+    "comment": null
   },
   "397": {
     "id": 397,
@@ -22721,7 +23117,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "397"
+    "folio_or_doublepage": "397",
+    "comment": null
   },
   "398": {
     "id": 398,
@@ -22779,7 +23176,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "398"
+    "folio_or_doublepage": "398",
+    "comment": null
   },
   "399": {
     "id": 399,
@@ -22837,7 +23235,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "399"
+    "folio_or_doublepage": "399",
+    "comment": null
   },
   "400": {
     "id": 400,
@@ -22895,7 +23294,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "400"
+    "folio_or_doublepage": "400",
+    "comment": null
   },
   "401": {
     "id": 401,
@@ -22953,13 +23353,20 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "401"
+    "folio_or_doublepage": "401",
+    "comment": null
   },
   "402": {
     "id": 402,
     "order": "402.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0402",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 403,
+        "value": "hdr_carrier_id__0403",
+        "order": "403.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -23005,7 +23412,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "402"
+    "folio_or_doublepage": "402",
+    "comment": "schließt zwar textlich an 401 an, aber anderes papier. wie 370. oben: \"nicht korrigiert.\" änderung von 370 (bahnbrecher->pionier) übernommen"
   },
   "403": {
     "id": 403,
@@ -23062,7 +23470,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "403"
+    "folio_or_doublepage": "403",
+    "comment": null
   },
   "404": {
     "id": 404,
@@ -23114,7 +23523,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "404"
+    "folio_or_doublepage": "404",
+    "comment": null
   },
   "405": {
     "id": 405,
@@ -23166,7 +23576,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "405"
+    "folio_or_doublepage": "405",
+    "comment": null
   },
   "406": {
     "id": 406,
@@ -23218,7 +23629,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "406"
+    "folio_or_doublepage": "406",
+    "comment": null
   },
   "407": {
     "id": 407,
@@ -23270,7 +23682,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "407"
+    "folio_or_doublepage": "407",
+    "comment": null
   },
   "408": {
     "id": 408,
@@ -23322,7 +23735,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "408"
+    "folio_or_doublepage": "408",
+    "comment": null
   },
   "409": {
     "id": 409,
@@ -23374,7 +23788,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "409"
+    "folio_or_doublepage": "409",
+    "comment": null
   },
   "410": {
     "id": 410,
@@ -23426,7 +23841,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "410"
+    "folio_or_doublepage": "410",
+    "comment": null
   },
   "411": {
     "id": 411,
@@ -23478,7 +23894,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "411"
+    "folio_or_doublepage": "411",
+    "comment": null
   },
   "412": {
     "id": 412,
@@ -23530,7 +23947,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "412"
+    "folio_or_doublepage": "412",
+    "comment": null
   },
   "413": {
     "id": 413,
@@ -23582,7 +24000,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "413"
+    "folio_or_doublepage": "413",
+    "comment": null
   },
   "414": {
     "id": 414,
@@ -23634,7 +24053,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "414"
+    "folio_or_doublepage": "414",
+    "comment": null
   },
   "415": {
     "id": 415,
@@ -23686,7 +24106,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "415"
+    "folio_or_doublepage": "415",
+    "comment": null
   },
   "416": {
     "id": 416,
@@ -23738,7 +24159,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "416"
+    "folio_or_doublepage": "416",
+    "comment": null
   },
   "417": {
     "id": 417,
@@ -23790,7 +24212,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "417"
+    "folio_or_doublepage": "417",
+    "comment": null
   },
   "418": {
     "id": 418,
@@ -23842,7 +24265,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "418"
+    "folio_or_doublepage": "418",
+    "comment": null
   },
   "419": {
     "id": 419,
@@ -23894,7 +24318,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "419"
+    "folio_or_doublepage": "419",
+    "comment": null
   },
   "420": {
     "id": 420,
@@ -23946,7 +24371,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "420"
+    "folio_or_doublepage": "420",
+    "comment": null
   },
   "421": {
     "id": 421,
@@ -24003,7 +24429,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "421"
+    "folio_or_doublepage": "421",
+    "comment": null
   },
   "422": {
     "id": 422,
@@ -24055,7 +24482,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "422"
+    "folio_or_doublepage": "422",
+    "comment": null
   },
   "423": {
     "id": 423,
@@ -24107,7 +24535,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "423"
+    "folio_or_doublepage": "423",
+    "comment": null
   },
   "424": {
     "id": 424,
@@ -24159,7 +24588,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "424"
+    "folio_or_doublepage": "424",
+    "comment": null
   },
   "425": {
     "id": 425,
@@ -24211,7 +24641,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "425"
+    "folio_or_doublepage": "425",
+    "comment": null
   },
   "426": {
     "id": 426,
@@ -24263,7 +24694,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "426"
+    "folio_or_doublepage": "426",
+    "comment": null
   },
   "427": {
     "id": 427,
@@ -24315,7 +24747,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "427"
+    "folio_or_doublepage": "427",
+    "comment": null
   },
   "428": {
     "id": 428,
@@ -24367,7 +24800,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "428"
+    "folio_or_doublepage": "428",
+    "comment": null
   },
   "429": {
     "id": 429,
@@ -24419,7 +24853,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "429"
+    "folio_or_doublepage": "429",
+    "comment": null
   },
   "430": {
     "id": 430,
@@ -24471,7 +24906,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "430"
+    "folio_or_doublepage": "430",
+    "comment": null
   },
   "431": {
     "id": 431,
@@ -24523,7 +24959,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "431"
+    "folio_or_doublepage": "431",
+    "comment": null
   },
   "432": {
     "id": 432,
@@ -24580,7 +25017,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "432"
+    "folio_or_doublepage": "432",
+    "comment": null
   },
   "433": {
     "id": 433,
@@ -24637,7 +25075,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "433"
+    "folio_or_doublepage": "433",
+    "comment": null
   },
   "434": {
     "id": 434,
@@ -24694,7 +25133,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "434"
+    "folio_or_doublepage": "434",
+    "comment": null
   },
   "435": {
     "id": 435,
@@ -24751,7 +25191,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "435"
+    "folio_or_doublepage": "435",
+    "comment": null
   },
   "436": {
     "id": 436,
@@ -24808,7 +25249,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "436"
+    "folio_or_doublepage": "436",
+    "comment": null
   },
   "437": {
     "id": 437,
@@ -24865,7 +25307,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "437"
+    "folio_or_doublepage": "437",
+    "comment": null
   },
   "438": {
     "id": 438,
@@ -24922,7 +25365,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "438"
+    "folio_or_doublepage": "438",
+    "comment": null
   },
   "439": {
     "id": 439,
@@ -24979,7 +25423,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "439"
+    "folio_or_doublepage": "439",
+    "comment": null
   },
   "441": {
     "id": 441,
@@ -25036,7 +25481,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "441"
+    "folio_or_doublepage": "441",
+    "comment": null
   },
   "442": {
     "id": 442,
@@ -25093,7 +25539,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "442"
+    "folio_or_doublepage": "442",
+    "comment": null
   },
   "443": {
     "id": 443,
@@ -25155,7 +25602,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "443"
+    "folio_or_doublepage": "443",
+    "comment": null
   },
   "444": {
     "id": 444,
@@ -25217,7 +25665,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "444"
+    "folio_or_doublepage": "444",
+    "comment": null
   },
   "445": {
     "id": 445,
@@ -25274,7 +25723,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "445"
+    "folio_or_doublepage": "445",
+    "comment": null
   },
   "446": {
     "id": 446,
@@ -25331,7 +25781,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "446"
+    "folio_or_doublepage": "446",
+    "comment": null
   },
   "447": {
     "id": 447,
@@ -25388,7 +25839,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "447"
+    "folio_or_doublepage": "447",
+    "comment": null
   },
   "448": {
     "id": 448,
@@ -25445,7 +25897,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "448"
+    "folio_or_doublepage": "448",
+    "comment": null
   },
   "449": {
     "id": 449,
@@ -25507,7 +25960,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "449"
+    "folio_or_doublepage": "449",
+    "comment": null
   },
   "450": {
     "id": 450,
@@ -25564,7 +26018,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "450"
+    "folio_or_doublepage": "450",
+    "comment": null
   },
   "451": {
     "id": 451,
@@ -25621,7 +26076,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "451"
+    "folio_or_doublepage": "451",
+    "comment": null
   },
   "440": {
     "id": 440,
@@ -25678,7 +26134,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "440"
+    "folio_or_doublepage": "440",
+    "comment": null
   },
   "452": {
     "id": 452,
@@ -25740,7 +26197,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "452"
+    "folio_or_doublepage": "452",
+    "comment": null
   },
   "453": {
     "id": 453,
@@ -25797,7 +26255,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "453"
+    "folio_or_doublepage": "453",
+    "comment": null
   },
   "454": {
     "id": 454,
@@ -25859,7 +26318,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "454"
+    "folio_or_doublepage": "454",
+    "comment": null
   },
   "455": {
     "id": 455,
@@ -25916,7 +26376,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "455"
+    "folio_or_doublepage": "455",
+    "comment": null
   },
   "456": {
     "id": 456,
@@ -25973,7 +26434,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "456"
+    "folio_or_doublepage": "456",
+    "comment": null
   },
   "457": {
     "id": 457,
@@ -26030,7 +26492,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "457"
+    "folio_or_doublepage": "457",
+    "comment": null
   },
   "458": {
     "id": 458,
@@ -26082,7 +26545,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "458"
+    "folio_or_doublepage": "458",
+    "comment": null
   },
   "459": {
     "id": 459,
@@ -26139,7 +26603,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "459"
+    "folio_or_doublepage": "459",
+    "comment": null
   },
   "460": {
     "id": 460,
@@ -26191,7 +26656,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "460"
+    "folio_or_doublepage": "460",
+    "comment": null
   },
   "461": {
     "id": 461,
@@ -26248,7 +26714,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "461"
+    "folio_or_doublepage": "461",
+    "comment": null
   },
   "462": {
     "id": 462,
@@ -26305,7 +26772,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "462"
+    "folio_or_doublepage": "462",
+    "comment": null
   },
   "463": {
     "id": 463,
@@ -26357,7 +26825,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "463"
+    "folio_or_doublepage": "463",
+    "comment": null
   },
   "464": {
     "id": 464,
@@ -26409,7 +26878,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "464"
+    "folio_or_doublepage": "464",
+    "comment": null
   },
   "465": {
     "id": 465,
@@ -26461,7 +26931,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "465"
+    "folio_or_doublepage": "465",
+    "comment": null
   },
   "466": {
     "id": 466,
@@ -26513,7 +26984,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "466"
+    "folio_or_doublepage": "466",
+    "comment": null
   },
   "467": {
     "id": 467,
@@ -26570,7 +27042,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "467"
+    "folio_or_doublepage": "467",
+    "comment": null
   },
   "468": {
     "id": 468,
@@ -26622,7 +27095,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "468"
+    "folio_or_doublepage": "468",
+    "comment": null
   },
   "469": {
     "id": 469,
@@ -26674,7 +27148,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "469"
+    "folio_or_doublepage": "469",
+    "comment": null
   },
   "470": {
     "id": 470,
@@ -26726,7 +27201,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "470"
+    "folio_or_doublepage": "470",
+    "comment": null
   },
   "471": {
     "id": 471,
@@ -26778,7 +27254,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "471"
+    "folio_or_doublepage": "471",
+    "comment": null
   },
   "472": {
     "id": 472,
@@ -26830,7 +27307,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "472"
+    "folio_or_doublepage": "472",
+    "comment": null
   },
   "473": {
     "id": 473,
@@ -26882,7 +27360,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "473"
+    "folio_or_doublepage": "473",
+    "comment": null
   },
   "474": {
     "id": 474,
@@ -26934,7 +27413,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "474"
+    "folio_or_doublepage": "474",
+    "comment": null
   },
   "475": {
     "id": 475,
@@ -26986,7 +27466,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "475"
+    "folio_or_doublepage": "475",
+    "comment": null
   },
   "476": {
     "id": 476,
@@ -27038,7 +27519,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "476"
+    "folio_or_doublepage": "476",
+    "comment": null
   },
   "477": {
     "id": 477,
@@ -27090,7 +27572,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "477"
+    "folio_or_doublepage": "477",
+    "comment": null
   },
   "478": {
     "id": 478,
@@ -27142,7 +27625,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "478"
+    "folio_or_doublepage": "478",
+    "comment": null
   },
   "479": {
     "id": 479,
@@ -27199,7 +27683,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "479"
+    "folio_or_doublepage": "479",
+    "comment": null
   },
   "480": {
     "id": 480,
@@ -27256,7 +27741,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "480"
+    "folio_or_doublepage": "480",
+    "comment": null
   },
   "481": {
     "id": 481,
@@ -27313,7 +27799,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "481"
+    "folio_or_doublepage": "481",
+    "comment": null
   },
   "482": {
     "id": 482,
@@ -27370,7 +27857,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "482"
+    "folio_or_doublepage": "482",
+    "comment": null
   },
   "483": {
     "id": 483,
@@ -27422,7 +27910,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "483"
+    "folio_or_doublepage": "483",
+    "comment": null
   },
   "484": {
     "id": 484,
@@ -27479,7 +27968,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "484"
+    "folio_or_doublepage": "484",
+    "comment": null
   },
   "485": {
     "id": 485,
@@ -27536,7 +28026,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "485"
+    "folio_or_doublepage": "485",
+    "comment": null
   },
   "486": {
     "id": 486,
@@ -27588,7 +28079,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "486"
+    "folio_or_doublepage": "486",
+    "comment": null
   },
   "487": {
     "id": 487,
@@ -27640,7 +28132,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "487"
+    "folio_or_doublepage": "487",
+    "comment": null
   },
   "488": {
     "id": 488,
@@ -27692,7 +28185,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "488"
+    "folio_or_doublepage": "488",
+    "comment": null
   },
   "489": {
     "id": 489,
@@ -27749,7 +28243,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "489"
+    "folio_or_doublepage": "489",
+    "comment": null
   },
   "490": {
     "id": 490,
@@ -27801,7 +28296,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "490"
+    "folio_or_doublepage": "490",
+    "comment": null
   },
   "491": {
     "id": 491,
@@ -27858,7 +28354,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "491"
+    "folio_or_doublepage": "491",
+    "comment": null
   },
   "492": {
     "id": 492,
@@ -27910,7 +28407,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "492"
+    "folio_or_doublepage": "492",
+    "comment": null
   },
   "493": {
     "id": 493,
@@ -27962,7 +28460,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "493"
+    "folio_or_doublepage": "493",
+    "comment": null
   },
   "494": {
     "id": 494,
@@ -28014,7 +28513,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "494"
+    "folio_or_doublepage": "494",
+    "comment": null
   },
   "495": {
     "id": 495,
@@ -28066,7 +28566,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "495"
+    "folio_or_doublepage": "495",
+    "comment": null
   },
   "496": {
     "id": 496,
@@ -28118,7 +28619,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "496"
+    "folio_or_doublepage": "496",
+    "comment": null
   },
   "497": {
     "id": 497,
@@ -28170,7 +28672,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "497"
+    "folio_or_doublepage": "497",
+    "comment": null
   },
   "498": {
     "id": 498,
@@ -28222,7 +28725,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "498"
+    "folio_or_doublepage": "498",
+    "comment": null
   },
   "499": {
     "id": 499,
@@ -28274,7 +28778,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "499"
+    "folio_or_doublepage": "499",
+    "comment": null
   },
   "500": {
     "id": 500,
@@ -28326,7 +28831,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "500"
+    "folio_or_doublepage": "500",
+    "comment": null
   },
   "501": {
     "id": 501,
@@ -28378,7 +28884,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "501"
+    "folio_or_doublepage": "501",
+    "comment": null
   },
   "502": {
     "id": 502,
@@ -28430,7 +28937,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "502"
+    "folio_or_doublepage": "502",
+    "comment": null
   },
   "503": {
     "id": 503,
@@ -28482,7 +28990,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "503"
+    "folio_or_doublepage": "503",
+    "comment": null
   },
   "504": {
     "id": 504,
@@ -28534,7 +29043,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "504"
+    "folio_or_doublepage": "504",
+    "comment": null
   },
   "505": {
     "id": 505,
@@ -28586,7 +29096,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "505"
+    "folio_or_doublepage": "505",
+    "comment": null
   },
   "506": {
     "id": 506,
@@ -28638,7 +29149,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "506"
+    "folio_or_doublepage": "506",
+    "comment": null
   },
   "507": {
     "id": 507,
@@ -28690,7 +29202,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "507"
+    "folio_or_doublepage": "507",
+    "comment": null
   },
   "508": {
     "id": 508,
@@ -28747,7 +29260,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "508"
+    "folio_or_doublepage": "508",
+    "comment": null
   },
   "509": {
     "id": 509,
@@ -28799,7 +29313,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "509"
+    "folio_or_doublepage": "509",
+    "comment": null
   },
   "510": {
     "id": 510,
@@ -28851,7 +29366,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "510"
+    "folio_or_doublepage": "510",
+    "comment": null
   },
   "511": {
     "id": 511,
@@ -28903,7 +29419,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "511"
+    "folio_or_doublepage": "511",
+    "comment": null
   },
   "512": {
     "id": 512,
@@ -28955,7 +29472,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "512"
+    "folio_or_doublepage": "512",
+    "comment": null
   },
   "513": {
     "id": 513,
@@ -29007,7 +29525,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "513"
+    "folio_or_doublepage": "513",
+    "comment": null
   },
   "514": {
     "id": 514,
@@ -29059,7 +29578,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "514"
+    "folio_or_doublepage": "514",
+    "comment": null
   },
   "515": {
     "id": 515,
@@ -29111,7 +29631,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "515"
+    "folio_or_doublepage": "515",
+    "comment": null
   },
   "516": {
     "id": 516,
@@ -29163,7 +29684,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "516"
+    "folio_or_doublepage": "516",
+    "comment": null
   },
   "517": {
     "id": 517,
@@ -29215,7 +29737,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "517"
+    "folio_or_doublepage": "517",
+    "comment": null
   },
   "518": {
     "id": 518,
@@ -29267,7 +29790,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "518"
+    "folio_or_doublepage": "518",
+    "comment": null
   },
   "519": {
     "id": 519,
@@ -29319,7 +29843,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "519"
+    "folio_or_doublepage": "519",
+    "comment": null
   },
   "520": {
     "id": 520,
@@ -29376,7 +29901,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "520"
+    "folio_or_doublepage": "520",
+    "comment": null
   },
   "521": {
     "id": 521,
@@ -29428,7 +29954,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "521"
+    "folio_or_doublepage": "521",
+    "comment": null
   },
   "522": {
     "id": 522,
@@ -29480,7 +30007,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "522"
+    "folio_or_doublepage": "522",
+    "comment": null
   },
   "523": {
     "id": 523,
@@ -29532,7 +30060,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "523"
+    "folio_or_doublepage": "523",
+    "comment": null
   },
   "524": {
     "id": 524,
@@ -29584,7 +30113,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "524"
+    "folio_or_doublepage": "524",
+    "comment": null
   },
   "525": {
     "id": 525,
@@ -29636,7 +30166,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "525"
+    "folio_or_doublepage": "525",
+    "comment": null
   },
   "526": {
     "id": 526,
@@ -29688,7 +30219,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "526"
+    "folio_or_doublepage": "526",
+    "comment": null
   },
   "527": {
     "id": 527,
@@ -29740,7 +30272,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "527"
+    "folio_or_doublepage": "527",
+    "comment": null
   },
   "528": {
     "id": 528,
@@ -29797,7 +30330,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "528"
+    "folio_or_doublepage": "528",
+    "comment": null
   },
   "529": {
     "id": 529,
@@ -29849,7 +30383,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "529"
+    "folio_or_doublepage": "529",
+    "comment": null
   },
   "530": {
     "id": 530,
@@ -29906,7 +30441,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "530"
+    "folio_or_doublepage": "530",
+    "comment": null
   },
   "531": {
     "id": 531,
@@ -29963,7 +30499,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "531"
+    "folio_or_doublepage": "531",
+    "comment": null
   },
   "532": {
     "id": 532,
@@ -30015,7 +30552,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "532"
+    "folio_or_doublepage": "532",
+    "comment": null
   },
   "533": {
     "id": 533,
@@ -30067,7 +30605,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "533"
+    "folio_or_doublepage": "533",
+    "comment": null
   },
   "534": {
     "id": 534,
@@ -30119,7 +30658,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "534"
+    "folio_or_doublepage": "534",
+    "comment": null
   },
   "535": {
     "id": 535,
@@ -30171,7 +30711,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "535"
+    "folio_or_doublepage": "535",
+    "comment": null
   },
   "536": {
     "id": 536,
@@ -30223,7 +30764,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "536"
+    "folio_or_doublepage": "536",
+    "comment": null
   },
   "537": {
     "id": 537,
@@ -30275,7 +30817,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "537"
+    "folio_or_doublepage": "537",
+    "comment": null
   },
   "538": {
     "id": 538,
@@ -30327,7 +30870,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "538"
+    "folio_or_doublepage": "538",
+    "comment": null
   },
   "539": {
     "id": 539,
@@ -30379,7 +30923,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "539"
+    "folio_or_doublepage": "539",
+    "comment": null
   },
   "540": {
     "id": 540,
@@ -30431,7 +30976,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "540"
+    "folio_or_doublepage": "540",
+    "comment": null
   },
   "541": {
     "id": 541,
@@ -30483,7 +31029,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "541"
+    "folio_or_doublepage": "541",
+    "comment": null
   },
   "542": {
     "id": 542,
@@ -30535,7 +31082,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "542"
+    "folio_or_doublepage": "542",
+    "comment": null
   },
   "543": {
     "id": 543,
@@ -30587,7 +31135,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "543"
+    "folio_or_doublepage": "543",
+    "comment": null
   },
   "544": {
     "id": 544,
@@ -30639,7 +31188,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "544"
+    "folio_or_doublepage": "544",
+    "comment": null
   },
   "545": {
     "id": 545,
@@ -30691,7 +31241,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "545"
+    "folio_or_doublepage": "545",
+    "comment": null
   },
   "546": {
     "id": 546,
@@ -30743,7 +31294,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "546"
+    "folio_or_doublepage": "546",
+    "comment": null
   },
   "547": {
     "id": 547,
@@ -30795,7 +31347,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "547"
+    "folio_or_doublepage": "547",
+    "comment": null
   },
   "548": {
     "id": 548,
@@ -30847,7 +31400,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "548"
+    "folio_or_doublepage": "548",
+    "comment": null
   },
   "549": {
     "id": 549,
@@ -30899,7 +31453,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "549"
+    "folio_or_doublepage": "549",
+    "comment": null
   },
   "550": {
     "id": 550,
@@ -30951,7 +31506,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "550"
+    "folio_or_doublepage": "550",
+    "comment": null
   },
   "551": {
     "id": 551,
@@ -31003,7 +31559,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "551"
+    "folio_or_doublepage": "551",
+    "comment": null
   },
   "552": {
     "id": 552,
@@ -31055,7 +31612,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "552"
+    "folio_or_doublepage": "552",
+    "comment": null
   },
   "553": {
     "id": 553,
@@ -31107,7 +31665,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "553"
+    "folio_or_doublepage": "553",
+    "comment": null
   },
   "554": {
     "id": 554,
@@ -31159,7 +31718,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "554"
+    "folio_or_doublepage": "554",
+    "comment": null
   },
   "555": {
     "id": 555,
@@ -31211,7 +31771,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "555"
+    "folio_or_doublepage": "555",
+    "comment": null
   },
   "556": {
     "id": 556,
@@ -31263,7 +31824,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "556"
+    "folio_or_doublepage": "556",
+    "comment": null
   },
   "557": {
     "id": 557,
@@ -31315,7 +31877,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "557"
+    "folio_or_doublepage": "557",
+    "comment": null
   },
   "558": {
     "id": 558,
@@ -31367,7 +31930,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "558"
+    "folio_or_doublepage": "558",
+    "comment": null
   },
   "559": {
     "id": 559,
@@ -31419,7 +31983,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "559"
+    "folio_or_doublepage": "559",
+    "comment": null
   },
   "560": {
     "id": 560,
@@ -31471,7 +32036,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "560"
+    "folio_or_doublepage": "560",
+    "comment": null
   },
   "561": {
     "id": 561,
@@ -31523,7 +32089,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "561"
+    "folio_or_doublepage": "561",
+    "comment": null
   },
   "562": {
     "id": 562,
@@ -31580,7 +32147,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "562"
+    "folio_or_doublepage": "562",
+    "comment": null
   },
   "563": {
     "id": 563,
@@ -31632,7 +32200,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "563"
+    "folio_or_doublepage": "563",
+    "comment": null
   },
   "564": {
     "id": 564,
@@ -31684,7 +32253,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "564"
+    "folio_or_doublepage": "564",
+    "comment": null
   },
   "565": {
     "id": 565,
@@ -31730,7 +32300,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "565"
+    "folio_or_doublepage": "565",
+    "comment": null
   },
   "566": {
     "id": 566,
@@ -31782,7 +32353,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "566"
+    "folio_or_doublepage": "566",
+    "comment": null
   },
   "567": {
     "id": 567,
@@ -31834,7 +32406,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "567"
+    "folio_or_doublepage": "567",
+    "comment": null
   },
   "568": {
     "id": 568,
@@ -31886,7 +32459,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "568"
+    "folio_or_doublepage": "568",
+    "comment": null
   },
   "569": {
     "id": 569,
@@ -31938,7 +32512,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "569"
+    "folio_or_doublepage": "569",
+    "comment": null
   },
   "570": {
     "id": 570,
@@ -31990,7 +32565,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "570"
+    "folio_or_doublepage": "570",
+    "comment": null
   },
   "571": {
     "id": 571,
@@ -32042,7 +32618,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "571"
+    "folio_or_doublepage": "571",
+    "comment": null
   },
   "572": {
     "id": 572,
@@ -32094,7 +32671,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "572"
+    "folio_or_doublepage": "572",
+    "comment": null
   },
   "573": {
     "id": 573,
@@ -32146,7 +32724,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "573"
+    "folio_or_doublepage": "573",
+    "comment": null
   },
   "574": {
     "id": 574,
@@ -32198,7 +32777,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "574"
+    "folio_or_doublepage": "574",
+    "comment": null
   },
   "575": {
     "id": 575,
@@ -32250,7 +32830,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "575"
+    "folio_or_doublepage": "575",
+    "comment": null
   },
   "576": {
     "id": 576,
@@ -32302,7 +32883,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "576"
+    "folio_or_doublepage": "576",
+    "comment": null
   },
   "577": {
     "id": 577,
@@ -32354,7 +32936,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "577"
+    "folio_or_doublepage": "577",
+    "comment": null
   },
   "578": {
     "id": 578,
@@ -32406,7 +32989,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "578"
+    "folio_or_doublepage": "578",
+    "comment": null
   },
   "579": {
     "id": 579,
@@ -32458,7 +33042,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "579"
+    "folio_or_doublepage": "579",
+    "comment": null
   },
   "580": {
     "id": 580,
@@ -32510,7 +33095,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "580"
+    "folio_or_doublepage": "580",
+    "comment": null
   },
   "581": {
     "id": 581,
@@ -32562,7 +33148,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "581"
+    "folio_or_doublepage": "581",
+    "comment": null
   },
   "582": {
     "id": 582,
@@ -32614,7 +33201,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "582"
+    "folio_or_doublepage": "582",
+    "comment": null
   },
   "583": {
     "id": 583,
@@ -32666,7 +33254,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "583"
+    "folio_or_doublepage": "583",
+    "comment": null
   },
   "584": {
     "id": 584,
@@ -32718,7 +33307,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "584"
+    "folio_or_doublepage": "584",
+    "comment": null
   },
   "585": {
     "id": 585,
@@ -32770,7 +33360,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "585"
+    "folio_or_doublepage": "585",
+    "comment": null
   },
   "586": {
     "id": 586,
@@ -32822,7 +33413,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "586"
+    "folio_or_doublepage": "586",
+    "comment": null
   },
   "587": {
     "id": 587,
@@ -32874,7 +33466,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "587"
+    "folio_or_doublepage": "587",
+    "comment": null
   },
   "588": {
     "id": 588,
@@ -32926,7 +33519,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "588"
+    "folio_or_doublepage": "588",
+    "comment": null
   },
   "589": {
     "id": 589,
@@ -32978,7 +33572,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "589"
+    "folio_or_doublepage": "589",
+    "comment": null
   },
   "590": {
     "id": 590,
@@ -33030,7 +33625,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "590"
+    "folio_or_doublepage": "590",
+    "comment": null
   },
   "591": {
     "id": 591,
@@ -33082,7 +33678,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "591"
+    "folio_or_doublepage": "591",
+    "comment": null
   },
   "592": {
     "id": 592,
@@ -33134,7 +33731,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "592"
+    "folio_or_doublepage": "592",
+    "comment": null
   },
   "593": {
     "id": 593,
@@ -33186,7 +33784,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "593"
+    "folio_or_doublepage": "593",
+    "comment": null
   },
   "594": {
     "id": 594,
@@ -33238,7 +33837,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "594"
+    "folio_or_doublepage": "594",
+    "comment": null
   },
   "595": {
     "id": 595,
@@ -33290,7 +33890,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "595"
+    "folio_or_doublepage": "595",
+    "comment": null
   },
   "596": {
     "id": 596,
@@ -33342,7 +33943,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "596"
+    "folio_or_doublepage": "596",
+    "comment": null
   },
   "597": {
     "id": 597,
@@ -33394,7 +33996,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "597"
+    "folio_or_doublepage": "597",
+    "comment": null
   },
   "598": {
     "id": 598,
@@ -33446,7 +34049,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "598"
+    "folio_or_doublepage": "598",
+    "comment": null
   },
   "599": {
     "id": 599,
@@ -33498,7 +34102,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "599"
+    "folio_or_doublepage": "599",
+    "comment": null
   },
   "600": {
     "id": 600,
@@ -33550,7 +34155,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "600"
+    "folio_or_doublepage": "600",
+    "comment": null
   },
   "601": {
     "id": 601,
@@ -33602,7 +34208,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "601"
+    "folio_or_doublepage": "601",
+    "comment": null
   },
   "602": {
     "id": 602,
@@ -33654,7 +34261,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "602"
+    "folio_or_doublepage": "602",
+    "comment": null
   },
   "603": {
     "id": 603,
@@ -33706,7 +34314,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "603"
+    "folio_or_doublepage": "603",
+    "comment": null
   },
   "604": {
     "id": 604,
@@ -33758,7 +34367,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "604"
+    "folio_or_doublepage": "604",
+    "comment": null
   },
   "605": {
     "id": 605,
@@ -33810,7 +34420,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "605"
+    "folio_or_doublepage": "605",
+    "comment": null
   },
   "606": {
     "id": 606,
@@ -33862,7 +34473,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "606"
+    "folio_or_doublepage": "606",
+    "comment": null
   },
   "607": {
     "id": 607,
@@ -33914,7 +34526,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "607"
+    "folio_or_doublepage": "607",
+    "comment": null
   },
   "608": {
     "id": 608,
@@ -33966,7 +34579,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "608"
+    "folio_or_doublepage": "608",
+    "comment": null
   },
   "609": {
     "id": 609,
@@ -34018,7 +34632,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "609"
+    "folio_or_doublepage": "609",
+    "comment": null
   },
   "610": {
     "id": 610,
@@ -34070,7 +34685,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "610"
+    "folio_or_doublepage": "610",
+    "comment": null
   },
   "611": {
     "id": 611,
@@ -34122,7 +34738,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "611"
+    "folio_or_doublepage": "611",
+    "comment": null
   },
   "612": {
     "id": 612,
@@ -34174,7 +34791,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "612"
+    "folio_or_doublepage": "612",
+    "comment": null
   },
   "613": {
     "id": 613,
@@ -34226,7 +34844,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "613"
+    "folio_or_doublepage": "613",
+    "comment": null
   },
   "614": {
     "id": 614,
@@ -34278,7 +34897,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "614"
+    "folio_or_doublepage": "614",
+    "comment": null
   },
   "615": {
     "id": 615,
@@ -34330,7 +34950,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "615"
+    "folio_or_doublepage": "615",
+    "comment": null
   },
   "616": {
     "id": 616,
@@ -34382,7 +35003,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "616"
+    "folio_or_doublepage": "616",
+    "comment": null
   },
   "617": {
     "id": 617,
@@ -34434,7 +35056,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "617"
+    "folio_or_doublepage": "617",
+    "comment": null
   },
   "618": {
     "id": 618,
@@ -34486,7 +35109,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "618"
+    "folio_or_doublepage": "618",
+    "comment": null
   },
   "619": {
     "id": 619,
@@ -34538,7 +35162,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "619"
+    "folio_or_doublepage": "619",
+    "comment": null
   },
   "620": {
     "id": 620,
@@ -34588,7 +35213,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "621": {
     "id": 621,
@@ -34638,7 +35264,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3, 4"
+    "folio_or_doublepage": "3, 4",
+    "comment": null
   },
   "622": {
     "id": 622,
@@ -34688,7 +35315,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5, 6"
+    "folio_or_doublepage": "5, 6",
+    "comment": null
   },
   "623": {
     "id": 623,
@@ -34738,7 +35366,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7, 8"
+    "folio_or_doublepage": "7, 8",
+    "comment": null
   },
   "624": {
     "id": 624,
@@ -34788,7 +35417,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "9, 10"
+    "folio_or_doublepage": "9, 10",
+    "comment": null
   },
   "625": {
     "id": 625,
@@ -34838,7 +35468,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "11, 12"
+    "folio_or_doublepage": "11, 12",
+    "comment": null
   },
   "626": {
     "id": 626,
@@ -34888,7 +35519,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "13, 14"
+    "folio_or_doublepage": "13, 14",
+    "comment": null
   },
   "627": {
     "id": 627,
@@ -34938,7 +35570,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "15, 16"
+    "folio_or_doublepage": "15, 16",
+    "comment": null
   },
   "628": {
     "id": 628,
@@ -34988,7 +35621,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "17, 18"
+    "folio_or_doublepage": "17, 18",
+    "comment": null
   },
   "629": {
     "id": 629,
@@ -35038,7 +35672,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "19, 20"
+    "folio_or_doublepage": "19, 20",
+    "comment": null
   },
   "630": {
     "id": 630,
@@ -35088,7 +35723,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "21, 22"
+    "folio_or_doublepage": "21, 22",
+    "comment": null
   },
   "631": {
     "id": 631,
@@ -35138,7 +35774,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "23, 24"
+    "folio_or_doublepage": "23, 24",
+    "comment": null
   },
   "632": {
     "id": 632,
@@ -35188,7 +35825,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "25, 26"
+    "folio_or_doublepage": "25, 26",
+    "comment": null
   },
   "633": {
     "id": 633,
@@ -35238,7 +35876,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "27, 28"
+    "folio_or_doublepage": "27, 28",
+    "comment": null
   },
   "634": {
     "id": 634,
@@ -35288,7 +35927,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "29, 30"
+    "folio_or_doublepage": "29, 30",
+    "comment": null
   },
   "635": {
     "id": 635,
@@ -35338,7 +35978,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "31, 32"
+    "folio_or_doublepage": "31, 32",
+    "comment": null
   },
   "636": {
     "id": 636,
@@ -35388,7 +36029,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "33, 34"
+    "folio_or_doublepage": "33, 34",
+    "comment": null
   },
   "637": {
     "id": 637,
@@ -35438,7 +36080,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "35, 36"
+    "folio_or_doublepage": "35, 36",
+    "comment": null
   },
   "638": {
     "id": 638,
@@ -35488,7 +36131,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "37, 38"
+    "folio_or_doublepage": "37, 38",
+    "comment": null
   },
   "639": {
     "id": 639,
@@ -35538,7 +36182,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "39, 40"
+    "folio_or_doublepage": "39, 40",
+    "comment": null
   },
   "640": {
     "id": 640,
@@ -35588,7 +36233,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "41, 42"
+    "folio_or_doublepage": "41, 42",
+    "comment": null
   },
   "641": {
     "id": 641,
@@ -35638,7 +36284,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "43, 44"
+    "folio_or_doublepage": "43, 44",
+    "comment": null
   },
   "642": {
     "id": 642,
@@ -35688,7 +36335,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "45, 46"
+    "folio_or_doublepage": "45, 46",
+    "comment": null
   },
   "643": {
     "id": 643,
@@ -35738,7 +36386,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "47, 48"
+    "folio_or_doublepage": "47, 48",
+    "comment": null
   },
   "644": {
     "id": 644,
@@ -35788,7 +36437,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "49, 50"
+    "folio_or_doublepage": "49, 50",
+    "comment": null
   },
   "645": {
     "id": 645,
@@ -35838,7 +36488,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "51, 52"
+    "folio_or_doublepage": "51, 52",
+    "comment": null
   },
   "646": {
     "id": 646,
@@ -35888,7 +36539,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "53, 54"
+    "folio_or_doublepage": "53, 54",
+    "comment": null
   },
   "647": {
     "id": 647,
@@ -35938,7 +36590,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "55, 56"
+    "folio_or_doublepage": "55, 56",
+    "comment": null
   },
   "648": {
     "id": 648,
@@ -35988,7 +36641,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "57, 58"
+    "folio_or_doublepage": "57, 58",
+    "comment": null
   },
   "649": {
     "id": 649,
@@ -36038,7 +36692,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "59, 60"
+    "folio_or_doublepage": "59, 60",
+    "comment": null
   },
   "650": {
     "id": 650,
@@ -36088,7 +36743,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "61, 62"
+    "folio_or_doublepage": "61, 62",
+    "comment": null
   },
   "651": {
     "id": 651,
@@ -36138,7 +36794,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "63, 64"
+    "folio_or_doublepage": "63, 64",
+    "comment": null
   },
   "652": {
     "id": 652,
@@ -36188,7 +36845,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "65, 66"
+    "folio_or_doublepage": "65, 66",
+    "comment": null
   },
   "653": {
     "id": 653,
@@ -36238,7 +36896,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "67, 68"
+    "folio_or_doublepage": "67, 68",
+    "comment": null
   },
   "654": {
     "id": 654,
@@ -36288,7 +36947,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "69, 70"
+    "folio_or_doublepage": "69, 70",
+    "comment": null
   },
   "655": {
     "id": 655,
@@ -36338,7 +36998,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "71, 72"
+    "folio_or_doublepage": "71, 72",
+    "comment": null
   },
   "656": {
     "id": 656,
@@ -36388,7 +37049,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "73, 74"
+    "folio_or_doublepage": "73, 74",
+    "comment": null
   },
   "657": {
     "id": 657,
@@ -36438,7 +37100,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "75, 76"
+    "folio_or_doublepage": "75, 76",
+    "comment": null
   },
   "658": {
     "id": 658,
@@ -36488,7 +37151,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "77, 78"
+    "folio_or_doublepage": "77, 78",
+    "comment": null
   },
   "659": {
     "id": 659,
@@ -36538,7 +37202,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "79, 80"
+    "folio_or_doublepage": "79, 80",
+    "comment": null
   },
   "660": {
     "id": 660,
@@ -36588,7 +37253,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "81, 82"
+    "folio_or_doublepage": "81, 82",
+    "comment": null
   },
   "661": {
     "id": 661,
@@ -36638,7 +37304,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "83, 84"
+    "folio_or_doublepage": "83, 84",
+    "comment": null
   },
   "662": {
     "id": 662,
@@ -36688,7 +37355,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "85, 86"
+    "folio_or_doublepage": "85, 86",
+    "comment": null
   },
   "663": {
     "id": 663,
@@ -36738,7 +37406,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "87, 88"
+    "folio_or_doublepage": "87, 88",
+    "comment": null
   },
   "664": {
     "id": 664,
@@ -36788,7 +37457,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "89, 90"
+    "folio_or_doublepage": "89, 90",
+    "comment": null
   },
   "665": {
     "id": 665,
@@ -36838,7 +37508,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "91, 92"
+    "folio_or_doublepage": "91, 92",
+    "comment": null
   },
   "666": {
     "id": 666,
@@ -36885,7 +37556,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7"
+    "folio_or_doublepage": "7",
+    "comment": null
   },
   "667": {
     "id": 667,
@@ -36941,7 +37613,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5, 6"
+    "folio_or_doublepage": "5, 6",
+    "comment": null
   },
   "668": {
     "id": 668,
@@ -36983,7 +37656,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7"
+    "folio_or_doublepage": "7",
+    "comment": null
   },
   "669": {
     "id": 669,
@@ -37034,7 +37708,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "670": {
     "id": 670,
@@ -37079,7 +37754,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "671": {
     "id": 671,
@@ -37140,7 +37816,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3, 4"
+    "folio_or_doublepage": "3, 4",
+    "comment": null
   },
   "672": {
     "id": 672,
@@ -37196,7 +37873,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "673": {
     "id": 673,
@@ -37241,7 +37919,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3, 4"
+    "folio_or_doublepage": "3, 4",
+    "comment": null
   },
   "674": {
     "id": 674,
@@ -37286,7 +37965,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5, 6"
+    "folio_or_doublepage": "5, 6",
+    "comment": null
   },
   "675": {
     "id": 675,
@@ -37337,7 +38017,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7, 8"
+    "folio_or_doublepage": "7, 8",
+    "comment": null
   },
   "676": {
     "id": 676,
@@ -37379,7 +38060,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "9"
+    "folio_or_doublepage": "9",
+    "comment": null
   },
   "677": {
     "id": 677,
@@ -37430,7 +38112,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3, 4"
+    "folio_or_doublepage": "3, 4",
+    "comment": null
   },
   "678": {
     "id": 678,
@@ -37466,7 +38149,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "679": {
     "id": 679,
@@ -37517,7 +38201,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5, 6"
+    "folio_or_doublepage": "5, 6",
+    "comment": null
   },
   "680": {
     "id": 680,
@@ -37553,7 +38238,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7"
+    "folio_or_doublepage": "7",
+    "comment": null
   },
   "681": {
     "id": 681,
@@ -37604,7 +38290,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3, 4"
+    "folio_or_doublepage": "3, 4",
+    "comment": null
   },
   "682": {
     "id": 682,
@@ -37640,7 +38327,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "683": {
     "id": 683,
@@ -37691,7 +38379,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "684": {
     "id": 684,
@@ -37742,7 +38431,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "685": {
     "id": 685,
@@ -37784,7 +38474,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1"
+    "folio_or_doublepage": "1",
+    "comment": null
   },
   "686": {
     "id": 686,
@@ -37826,7 +38517,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "687": {
     "id": 687,
@@ -37868,7 +38560,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "9"
+    "folio_or_doublepage": "9",
+    "comment": null
   },
   "688": {
     "id": 688,
@@ -37910,7 +38603,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "4"
+    "folio_or_doublepage": "4",
+    "comment": null
   },
   "689": {
     "id": 689,
@@ -37957,7 +38651,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "690": {
     "id": 690,
@@ -37999,7 +38694,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7"
+    "folio_or_doublepage": "7",
+    "comment": null
   },
   "691": {
     "id": 691,
@@ -38035,7 +38731,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1"
+    "folio_or_doublepage": "1",
+    "comment": null
   },
   "692": {
     "id": 692,
@@ -38077,7 +38774,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "4"
+    "folio_or_doublepage": "4",
+    "comment": null
   },
   "693": {
     "id": 693,
@@ -38119,7 +38817,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "10"
+    "folio_or_doublepage": "10",
+    "comment": null
   },
   "694": {
     "id": 694,
@@ -38161,7 +38860,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "11"
+    "folio_or_doublepage": "11",
+    "comment": null
   },
   "695": {
     "id": 695,
@@ -38203,7 +38903,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "12"
+    "folio_or_doublepage": "12",
+    "comment": null
   },
   "696": {
     "id": 696,
@@ -38245,7 +38946,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "8"
+    "folio_or_doublepage": "8",
+    "comment": null
   },
   "697": {
     "id": 697,
@@ -38296,7 +38998,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7, 8"
+    "folio_or_doublepage": "7, 8",
+    "comment": null
   },
   "698": {
     "id": 698,
@@ -38338,7 +39041,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1"
+    "folio_or_doublepage": "1",
+    "comment": null
   },
   "699": {
     "id": 699,
@@ -38389,7 +39093,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7, 8"
+    "folio_or_doublepage": "7, 8",
+    "comment": null
   },
   "700": {
     "id": 700,
@@ -38431,7 +39136,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3"
+    "folio_or_doublepage": "3",
+    "comment": null
   },
   "701": {
     "id": 701,
@@ -38482,7 +39188,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "702": {
     "id": 702,
@@ -38518,7 +39225,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3"
+    "folio_or_doublepage": "3",
+    "comment": null
   },
   "703": {
     "id": 703,
@@ -38569,7 +39277,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7, 8"
+    "folio_or_doublepage": "7, 8",
+    "comment": null
   },
   "704": {
     "id": 704,
@@ -38611,7 +39320,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7"
+    "folio_or_doublepage": "7",
+    "comment": null
   },
   "705": {
     "id": 705,
@@ -38647,7 +39357,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "4"
+    "folio_or_doublepage": "4",
+    "comment": null
   },
   "706": {
     "id": 706,
@@ -38694,7 +39405,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "707": {
     "id": 707,
@@ -38736,7 +39448,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "708": {
     "id": 708,
@@ -38778,7 +39491,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3"
+    "folio_or_doublepage": "3",
+    "comment": null
   },
   "709": {
     "id": 709,
@@ -38820,7 +39534,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "710": {
     "id": 710,
@@ -38862,7 +39577,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "4"
+    "folio_or_doublepage": "4",
+    "comment": null
   },
   "711": {
     "id": 711,
@@ -38904,7 +39620,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "4"
+    "folio_or_doublepage": "4",
+    "comment": null
   },
   "712": {
     "id": 712,
@@ -38946,7 +39663,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "6"
+    "folio_or_doublepage": "6",
+    "comment": null
   },
   "714": {
     "id": 714,
@@ -38997,7 +39715,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7, 8"
+    "folio_or_doublepage": "7, 8",
+    "comment": null
   },
   "713": {
     "id": 713,
@@ -39039,7 +39758,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "2"
+    "folio_or_doublepage": "2",
+    "comment": null
   },
   "715": {
     "id": 715,
@@ -39081,7 +39801,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "716": {
     "id": 716,
@@ -39123,7 +39844,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "6"
+    "folio_or_doublepage": "6",
+    "comment": null
   },
   "717": {
     "id": 717,
@@ -39165,7 +39887,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "4"
+    "folio_or_doublepage": "4",
+    "comment": null
   },
   "718": {
     "id": 718,
@@ -39216,7 +39939,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "719": {
     "id": 719,
@@ -39267,7 +39991,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "720": {
     "id": 720,
@@ -39318,7 +40043,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "721": {
     "id": 721,
@@ -39369,7 +40095,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "722": {
     "id": 722,
@@ -39411,7 +40138,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7"
+    "folio_or_doublepage": "7",
+    "comment": null
   },
   "723": {
     "id": 723,
@@ -39456,7 +40184,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3, 4"
+    "folio_or_doublepage": "3, 4",
+    "comment": null
   },
   "724": {
     "id": 724,
@@ -39507,7 +40236,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5, 6"
+    "folio_or_doublepage": "5, 6",
+    "comment": null
   },
   "725": {
     "id": 725,
@@ -39552,7 +40282,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7, 8"
+    "folio_or_doublepage": "7, 8",
+    "comment": null
   },
   "726": {
     "id": 726,
@@ -39594,7 +40325,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "727": {
     "id": 727,
@@ -39636,7 +40368,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "6"
+    "folio_or_doublepage": "6",
+    "comment": null
   },
   "728": {
     "id": 728,
@@ -39678,7 +40411,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1"
+    "folio_or_doublepage": "1",
+    "comment": null
   },
   "729": {
     "id": 729,
@@ -39720,7 +40454,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7"
+    "folio_or_doublepage": "7",
+    "comment": null
   },
   "730": {
     "id": 730,
@@ -39762,7 +40497,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "731": {
     "id": 731,
@@ -39813,7 +40549,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "9, 10"
+    "folio_or_doublepage": "9, 10",
+    "comment": null
   },
   "732": {
     "id": 732,
@@ -39855,7 +40592,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "6"
+    "folio_or_doublepage": "6",
+    "comment": null
   },
   "733": {
     "id": 733,
@@ -39897,7 +40635,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1"
+    "folio_or_doublepage": "1",
+    "comment": null
   },
   "734": {
     "id": 734,
@@ -39939,7 +40678,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "4"
+    "folio_or_doublepage": "4",
+    "comment": null
   },
   "735": {
     "id": 735,
@@ -39981,7 +40721,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7"
+    "folio_or_doublepage": "7",
+    "comment": null
   },
   "736": {
     "id": 736,
@@ -40032,7 +40773,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3, 4"
+    "folio_or_doublepage": "3, 4",
+    "comment": null
   },
   "737": {
     "id": 737,
@@ -40083,7 +40825,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3, 4"
+    "folio_or_doublepage": "3, 4",
+    "comment": null
   },
   "738": {
     "id": 738,
@@ -40125,7 +40868,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "15"
+    "folio_or_doublepage": "15",
+    "comment": null
   },
   "739": {
     "id": 739,
@@ -40167,7 +40911,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "740": {
     "id": 740,
@@ -40209,7 +40954,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7"
+    "folio_or_doublepage": "7",
+    "comment": null
   },
   "741": {
     "id": 741,
@@ -40260,7 +41006,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "742": {
     "id": 742,
@@ -40302,7 +41049,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "9"
+    "folio_or_doublepage": "9",
+    "comment": null
   },
   "743": {
     "id": 743,
@@ -40353,7 +41101,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "9, 10"
+    "folio_or_doublepage": "9, 10",
+    "comment": null
   },
   "744": {
     "id": 744,
@@ -40389,7 +41138,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "0"
+    "folio_or_doublepage": "0",
+    "comment": null
   },
   "745": {
     "id": 745,
@@ -40434,7 +41184,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   },
   "746": {
     "id": 746,
@@ -40485,7 +41236,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3, 4"
+    "folio_or_doublepage": "3, 4",
+    "comment": null
   },
   "747": {
     "id": 747,
@@ -40536,7 +41288,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5, 6"
+    "folio_or_doublepage": "5, 6",
+    "comment": null
   },
   "748": {
     "id": 748,
@@ -40578,7 +41331,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "749": {
     "id": 749,
@@ -40620,7 +41374,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "6"
+    "folio_or_doublepage": "6",
+    "comment": null
   },
   "750": {
     "id": 750,
@@ -40662,7 +41417,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "7"
+    "folio_or_doublepage": "7",
+    "comment": null
   },
   "751": {
     "id": 751,
@@ -40709,7 +41465,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "4"
+    "folio_or_doublepage": "4",
+    "comment": null
   },
   "752": {
     "id": 752,
@@ -40756,7 +41513,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1"
+    "folio_or_doublepage": "1",
+    "comment": null
   },
   "753": {
     "id": 753,
@@ -40792,7 +41550,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "2"
+    "folio_or_doublepage": "2",
+    "comment": null
   },
   "754": {
     "id": 754,
@@ -40843,7 +41602,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "3, 4"
+    "folio_or_doublepage": "3, 4",
+    "comment": null
   },
   "755": {
     "id": 755,
@@ -40885,7 +41645,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "756": {
     "id": 756,
@@ -40936,7 +41697,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "9, 10"
+    "folio_or_doublepage": "9, 10",
+    "comment": null
   },
   "757": {
     "id": 757,
@@ -40978,7 +41740,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1"
+    "folio_or_doublepage": "1",
+    "comment": null
   },
   "758": {
     "id": 758,
@@ -41034,7 +41797,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "2, 1"
+    "folio_or_doublepage": "2, 1",
+    "comment": null
   },
   "759": {
     "id": 759,
@@ -41076,7 +41840,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "5"
+    "folio_or_doublepage": "5",
+    "comment": null
   },
   "760": {
     "id": 760,
@@ -41122,7 +41887,8 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "[192-000-193]"
+    "folio_or_doublepage": "[192-000-193]",
+    "comment": null
   },
   "761": {
     "id": 761,
@@ -41164,6 +41930,7 @@
     "dirt": [],
     "damage": [],
     "carrier_corresponding": [],
-    "folio_or_doublepage": "1, 2"
+    "folio_or_doublepage": "1, 2",
+    "comment": null
   }
 }
