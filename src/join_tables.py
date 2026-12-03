@@ -43,6 +43,9 @@ source_data = replace_linked_field(source_data, seed_file, "sub_dossier")
 seed_file = os.path.join(JSON_FOLDER, "carriers.json")
 source_data = replace_linked_field(source_data, seed_file, "carrier")
 
+seed_file = os.path.join(JSON_FOLDER, "carrier_classes.json")
+source_data = replace_linked_field(source_data, seed_file, "carrier_class")
+
 seed_file = os.path.join(JSON_FOLDER, "works.json")
 source_data = replace_linked_field(source_data, seed_file, "work")
 with open(source_file, "w") as f:
