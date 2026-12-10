@@ -23530,7 +23530,13 @@
     "id": 405,
     "order": "405.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0405",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 406,
+        "value": "hdr_carrier_id__0406",
+        "order": "406.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -23583,7 +23589,13 @@
     "id": 406,
     "order": "406.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0406",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 407,
+        "value": "hdr_carrier_id__0407",
+        "order": "407.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -23636,7 +23648,13 @@
     "id": 407,
     "order": "407.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0407",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 408,
+        "value": "hdr_carrier_id__0408",
+        "order": "408.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -23689,7 +23707,13 @@
     "id": 408,
     "order": "408.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0408",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 409,
+        "value": "hdr_carrier_id__0409",
+        "order": "409.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -23742,7 +23766,13 @@
     "id": 409,
     "order": "409.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0409",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 410,
+        "value": "hdr_carrier_id__0410",
+        "order": "410.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -23795,7 +23825,13 @@
     "id": 410,
     "order": "410.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0410",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 411,
+        "value": "hdr_carrier_id__0411",
+        "order": "411.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -23901,7 +23937,13 @@
     "id": 412,
     "order": "412.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0412",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 413,
+        "value": "hdr_carrier_id__0413",
+        "order": "413.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -24007,7 +24049,13 @@
     "id": 414,
     "order": "414.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0414",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 415,
+        "value": "hdr_carrier_id__0415",
+        "order": "415.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -24060,7 +24108,13 @@
     "id": 415,
     "order": "415.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0415",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 416,
+        "value": "hdr_carrier_id__0416",
+        "order": "416.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -24219,7 +24273,13 @@
     "id": 418,
     "order": "418.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0418",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 419,
+        "value": "hdr_carrier_id__0419",
+        "order": "419.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -24272,7 +24332,13 @@
     "id": 419,
     "order": "419.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0419",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 420,
+        "value": "hdr_carrier_id__0420",
+        "order": "420.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -24325,7 +24391,13 @@
     "id": 420,
     "order": "420.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0420",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 421,
+        "value": "hdr_carrier_id__0421",
+        "order": "421.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -24542,7 +24614,13 @@
     "id": 424,
     "order": "424.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0424",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 425,
+        "value": "hdr_carrier_id__0425",
+        "order": "425.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -24648,7 +24726,13 @@
     "id": 426,
     "order": "426.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0426",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 427,
+        "value": "hdr_carrier_id__0427",
+        "order": "427.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -24860,7 +24944,13 @@
     "id": 430,
     "order": "430.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0430",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 431,
+        "value": "hdr_carrier_id__0431",
+        "order": "431.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -24966,7 +25056,13 @@
     "id": 432,
     "order": "432.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0432",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 433,
+        "value": "hdr_carrier_id__0433",
+        "order": "433.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25024,7 +25120,13 @@
     "id": 433,
     "order": "433.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0433",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 434,
+        "value": "hdr_carrier_id__0434",
+        "order": "434.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25082,7 +25184,13 @@
     "id": 434,
     "order": "434.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0434",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 435,
+        "value": "hdr_carrier_id__0435",
+        "order": "435.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25140,7 +25248,13 @@
     "id": 435,
     "order": "435.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0435",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 436,
+        "value": "hdr_carrier_id__0436",
+        "order": "436.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25198,7 +25312,13 @@
     "id": 436,
     "order": "436.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0436",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 437,
+        "value": "hdr_carrier_id__0437",
+        "order": "437.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25256,7 +25376,13 @@
     "id": 437,
     "order": "437.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0437",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 438,
+        "value": "hdr_carrier_id__0438",
+        "order": "438.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25314,7 +25440,13 @@
     "id": 438,
     "order": "438.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0438",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 439,
+        "value": "hdr_carrier_id__0439",
+        "order": "439.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25372,7 +25504,13 @@
     "id": 439,
     "order": "439.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0439",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 440,
+        "value": "hdr_carrier_id__0440",
+        "order": "452.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25430,7 +25568,13 @@
     "id": 441,
     "order": "441.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0441",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 442,
+        "value": "hdr_carrier_id__0442",
+        "order": "442.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25488,7 +25632,13 @@
     "id": 442,
     "order": "442.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0442",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 443,
+        "value": "hdr_carrier_id__0443",
+        "order": "443.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25546,7 +25696,13 @@
     "id": 443,
     "order": "443.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0443",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 444,
+        "value": "hdr_carrier_id__0444",
+        "order": "444.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25609,7 +25765,13 @@
     "id": 444,
     "order": "444.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0444",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 445,
+        "value": "hdr_carrier_id__0445",
+        "order": "445.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25672,7 +25834,13 @@
     "id": 445,
     "order": "445.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0445",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 446,
+        "value": "hdr_carrier_id__0446",
+        "order": "446.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25730,7 +25898,13 @@
     "id": 446,
     "order": "446.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0446",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 447,
+        "value": "hdr_carrier_id__0447",
+        "order": "447.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25788,7 +25962,13 @@
     "id": 447,
     "order": "447.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0447",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 448,
+        "value": "hdr_carrier_id__0448",
+        "order": "448.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25846,7 +26026,13 @@
     "id": 448,
     "order": "448.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0448",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 449,
+        "value": "hdr_carrier_id__0449",
+        "order": "449.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25904,7 +26090,13 @@
     "id": 449,
     "order": "449.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0449",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 450,
+        "value": "hdr_carrier_id__0450",
+        "order": "450.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -25967,7 +26159,13 @@
     "id": 450,
     "order": "450.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0450",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 451,
+        "value": "hdr_carrier_id__0451",
+        "order": "451.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26025,7 +26223,13 @@
     "id": 451,
     "order": "451.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0451",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 452,
+        "value": "hdr_carrier_id__0452",
+        "order": "453.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26083,7 +26287,13 @@
     "id": 440,
     "order": "452.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0440",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 441,
+        "value": "hdr_carrier_id__0441",
+        "order": "441.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26141,7 +26351,13 @@
     "id": 452,
     "order": "453.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0452",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 453,
+        "value": "hdr_carrier_id__0453",
+        "order": "454.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26204,7 +26420,13 @@
     "id": 453,
     "order": "454.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0453",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 454,
+        "value": "hdr_carrier_id__0454",
+        "order": "455.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26262,7 +26484,13 @@
     "id": 454,
     "order": "455.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0454",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 455,
+        "value": "hdr_carrier_id__0455",
+        "order": "456.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26325,7 +26553,13 @@
     "id": 455,
     "order": "456.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0455",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 456,
+        "value": "hdr_carrier_id__0456",
+        "order": "457.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26441,7 +26675,13 @@
     "id": 457,
     "order": "458.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0457",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 458,
+        "value": "hdr_carrier_id__0458",
+        "order": "459.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26499,7 +26739,13 @@
     "id": 458,
     "order": "459.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0458",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 459,
+        "value": "hdr_carrier_id__0459",
+        "order": "460.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26552,7 +26798,13 @@
     "id": 459,
     "order": "460.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0459",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 460,
+        "value": "hdr_carrier_id__0460",
+        "order": "461.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26610,7 +26862,13 @@
     "id": 460,
     "order": "461.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0460",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 461,
+        "value": "hdr_carrier_id__0461",
+        "order": "462.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26663,7 +26921,13 @@
     "id": 461,
     "order": "462.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0461",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 462,
+        "value": "hdr_carrier_id__0462",
+        "order": "463.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26779,7 +27043,13 @@
     "id": 463,
     "order": "464.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0463",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 464,
+        "value": "hdr_carrier_id__0464",
+        "order": "465.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26832,7 +27102,13 @@
     "id": 464,
     "order": "465.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0464",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 465,
+        "value": "hdr_carrier_id__0465",
+        "order": "466.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26938,7 +27214,13 @@
     "id": 466,
     "order": "467.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0466",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 467,
+        "value": "hdr_carrier_id__0467",
+        "order": "468.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -26991,7 +27273,13 @@
     "id": 467,
     "order": "468.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0467",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 468,
+        "value": "hdr_carrier_id__0468",
+        "order": "469.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27049,7 +27337,13 @@
     "id": 468,
     "order": "469.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0468",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 469,
+        "value": "hdr_carrier_id__0469",
+        "order": "470.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27102,7 +27396,13 @@
     "id": 469,
     "order": "470.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0469",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 470,
+        "value": "hdr_carrier_id__0470",
+        "order": "471.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27155,7 +27455,13 @@
     "id": 470,
     "order": "471.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0470",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 471,
+        "value": "hdr_carrier_id__0471",
+        "order": "472.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27208,7 +27514,13 @@
     "id": 471,
     "order": "472.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0471",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 472,
+        "value": "hdr_carrier_id__0472",
+        "order": "473.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27261,7 +27573,13 @@
     "id": 472,
     "order": "473.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0472",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 473,
+        "value": "hdr_carrier_id__0473",
+        "order": "474.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27314,7 +27632,13 @@
     "id": 473,
     "order": "474.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0473",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 474,
+        "value": "hdr_carrier_id__0474",
+        "order": "475.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27367,7 +27691,13 @@
     "id": 474,
     "order": "475.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0474",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 475,
+        "value": "hdr_carrier_id__0475",
+        "order": "476.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27420,7 +27750,13 @@
     "id": 475,
     "order": "476.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0475",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 476,
+        "value": "hdr_carrier_id__0476",
+        "order": "477.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27526,7 +27862,13 @@
     "id": 477,
     "order": "478.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0477",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 478,
+        "value": "hdr_carrier_id__0478",
+        "order": "479.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27579,7 +27921,13 @@
     "id": 478,
     "order": "479.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0478",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 479,
+        "value": "hdr_carrier_id__0479",
+        "order": "480.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27632,7 +27980,13 @@
     "id": 479,
     "order": "480.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0479",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 480,
+        "value": "hdr_carrier_id__0480",
+        "order": "481.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27690,7 +28044,13 @@
     "id": 480,
     "order": "481.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0480",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 481,
+        "value": "hdr_carrier_id__0481",
+        "order": "482.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27748,7 +28108,13 @@
     "id": 481,
     "order": "482.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0481",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 482,
+        "value": "hdr_carrier_id__0482",
+        "order": "483.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27806,7 +28172,13 @@
     "id": 482,
     "order": "483.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0482",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 483,
+        "value": "hdr_carrier_id__0483",
+        "order": "484.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27864,7 +28236,13 @@
     "id": 483,
     "order": "484.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0483",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 484,
+        "value": "hdr_carrier_id__0484",
+        "order": "485.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -27917,7 +28295,13 @@
     "id": 484,
     "order": "485.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0484",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 485,
+        "value": "hdr_carrier_id__0485",
+        "order": "486.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28033,7 +28417,13 @@
     "id": 486,
     "order": "487.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0486",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 487,
+        "value": "hdr_carrier_id__0487",
+        "order": "488.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28086,7 +28476,13 @@
     "id": 487,
     "order": "488.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0487",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 488,
+        "value": "hdr_carrier_id__0488",
+        "order": "489.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28139,7 +28535,13 @@
     "id": 488,
     "order": "489.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0488",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 489,
+        "value": "hdr_carrier_id__0489",
+        "order": "490.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28192,7 +28594,13 @@
     "id": 489,
     "order": "490.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0489",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 490,
+        "value": "hdr_carrier_id__0490",
+        "order": "491.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28250,7 +28658,13 @@
     "id": 490,
     "order": "491.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0490",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 491,
+        "value": "hdr_carrier_id__0491",
+        "order": "492.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28303,7 +28717,13 @@
     "id": 491,
     "order": "492.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0491",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 492,
+        "value": "hdr_carrier_id__0492",
+        "order": "493.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28361,7 +28781,13 @@
     "id": 492,
     "order": "493.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0492",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 493,
+        "value": "hdr_carrier_id__0493",
+        "order": "494.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28414,7 +28840,13 @@
     "id": 493,
     "order": "494.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0493",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 494,
+        "value": "hdr_carrier_id__0494",
+        "order": "495.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28467,7 +28899,13 @@
     "id": 494,
     "order": "495.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0494",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 495,
+        "value": "hdr_carrier_id__0495",
+        "order": "496.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28520,7 +28958,13 @@
     "id": 495,
     "order": "496.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0495",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 496,
+        "value": "hdr_carrier_id__0496",
+        "order": "497.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28573,7 +29017,13 @@
     "id": 496,
     "order": "497.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0496",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 497,
+        "value": "hdr_carrier_id__0497",
+        "order": "498.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28626,7 +29076,13 @@
     "id": 497,
     "order": "498.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0497",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 498,
+        "value": "hdr_carrier_id__0498",
+        "order": "499.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28679,7 +29135,13 @@
     "id": 498,
     "order": "499.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0498",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 499,
+        "value": "hdr_carrier_id__0499",
+        "order": "500.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28732,7 +29194,13 @@
     "id": 499,
     "order": "500.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0499",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 500,
+        "value": "hdr_carrier_id__0500",
+        "order": "501.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28785,7 +29253,13 @@
     "id": 500,
     "order": "501.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0500",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 501,
+        "value": "hdr_carrier_id__0501",
+        "order": "502.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28838,7 +29312,13 @@
     "id": 501,
     "order": "502.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0501",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 502,
+        "value": "hdr_carrier_id__0502",
+        "order": "503.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28891,7 +29371,13 @@
     "id": 502,
     "order": "503.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0502",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 503,
+        "value": "hdr_carrier_id__0503",
+        "order": "504.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28944,7 +29430,13 @@
     "id": 503,
     "order": "504.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0503",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 504,
+        "value": "hdr_carrier_id__0504",
+        "order": "505.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -28997,7 +29489,13 @@
     "id": 504,
     "order": "505.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0504",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 505,
+        "value": "hdr_carrier_id__0505",
+        "order": "506.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29050,7 +29548,13 @@
     "id": 505,
     "order": "506.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0505",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 506,
+        "value": "hdr_carrier_id__0506",
+        "order": "507.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29103,7 +29607,13 @@
     "id": 506,
     "order": "507.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0506",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 507,
+        "value": "hdr_carrier_id__0507",
+        "order": "508.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29156,7 +29666,13 @@
     "id": 507,
     "order": "508.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0507",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 508,
+        "value": "hdr_carrier_id__0508",
+        "order": "509.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29209,7 +29725,13 @@
     "id": 508,
     "order": "509.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0508",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 509,
+        "value": "hdr_carrier_id__0509",
+        "order": "510.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29267,7 +29789,13 @@
     "id": 509,
     "order": "510.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0509",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 510,
+        "value": "hdr_carrier_id__0510",
+        "order": "511.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29320,7 +29848,13 @@
     "id": 510,
     "order": "511.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0510",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 511,
+        "value": "hdr_carrier_id__0511",
+        "order": "512.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29373,7 +29907,13 @@
     "id": 511,
     "order": "512.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0511",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 512,
+        "value": "hdr_carrier_id__0512",
+        "order": "513.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29426,7 +29966,13 @@
     "id": 512,
     "order": "513.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0512",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 513,
+        "value": "hdr_carrier_id__0513",
+        "order": "514.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29479,7 +30025,13 @@
     "id": 513,
     "order": "514.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0513",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 514,
+        "value": "hdr_carrier_id__0514",
+        "order": "515.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29532,7 +30084,13 @@
     "id": 514,
     "order": "515.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0514",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 515,
+        "value": "hdr_carrier_id__0515",
+        "order": "516.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29585,7 +30143,13 @@
     "id": 515,
     "order": "516.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0515",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 516,
+        "value": "hdr_carrier_id__0516",
+        "order": "517.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29638,7 +30202,13 @@
     "id": 516,
     "order": "517.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0516",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 517,
+        "value": "hdr_carrier_id__0517",
+        "order": "518.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29691,7 +30261,13 @@
     "id": 517,
     "order": "518.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0517",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 518,
+        "value": "hdr_carrier_id__0518",
+        "order": "519.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29744,7 +30320,13 @@
     "id": 518,
     "order": "519.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0518",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 519,
+        "value": "hdr_carrier_id__0519",
+        "order": "520.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29797,7 +30379,13 @@
     "id": 519,
     "order": "520.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0519",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 520,
+        "value": "hdr_carrier_id__0520",
+        "order": "521.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29850,7 +30438,13 @@
     "id": 520,
     "order": "521.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0520",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 521,
+        "value": "hdr_carrier_id__0521",
+        "order": "522.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29908,7 +30502,13 @@
     "id": 521,
     "order": "522.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0521",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 522,
+        "value": "hdr_carrier_id__0522",
+        "order": "523.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -29961,7 +30561,13 @@
     "id": 522,
     "order": "523.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0522",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 523,
+        "value": "hdr_carrier_id__0523",
+        "order": "524.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30014,7 +30620,13 @@
     "id": 523,
     "order": "524.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0523",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 524,
+        "value": "hdr_carrier_id__0524",
+        "order": "525.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30067,7 +30679,13 @@
     "id": 524,
     "order": "525.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0524",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 525,
+        "value": "hdr_carrier_id__0525",
+        "order": "526.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30120,7 +30738,13 @@
     "id": 525,
     "order": "526.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0525",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 526,
+        "value": "hdr_carrier_id__0526",
+        "order": "527.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30173,7 +30797,13 @@
     "id": 526,
     "order": "527.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0526",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 527,
+        "value": "hdr_carrier_id__0527",
+        "order": "528.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30226,7 +30856,13 @@
     "id": 527,
     "order": "528.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0527",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 528,
+        "value": "hdr_carrier_id__0528",
+        "order": "529.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30279,7 +30915,13 @@
     "id": 528,
     "order": "529.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0528",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 529,
+        "value": "hdr_carrier_id__0529",
+        "order": "530.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30337,7 +30979,13 @@
     "id": 529,
     "order": "530.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0529",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 530,
+        "value": "hdr_carrier_id__0530",
+        "order": "531.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30390,7 +31038,13 @@
     "id": 530,
     "order": "531.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0530",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 531,
+        "value": "hdr_carrier_id__0531",
+        "order": "532.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30448,7 +31102,13 @@
     "id": 531,
     "order": "532.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0531",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 532,
+        "value": "hdr_carrier_id__0532",
+        "order": "533.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30506,7 +31166,13 @@
     "id": 532,
     "order": "533.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0532",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 533,
+        "value": "hdr_carrier_id__0533",
+        "order": "534.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30606,13 +31272,19 @@
     "damage": [],
     "carrier_corresponding": [],
     "folio_or_doublepage": "533",
-    "comment": null
+    "comment": "untere Blattseite ist überklebt mit einem halben leeren Blatt"
   },
   "534": {
     "id": 534,
     "order": "535.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0534",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 535,
+        "value": "hdr_carrier_id__0535",
+        "order": "536.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30665,7 +31337,13 @@
     "id": 535,
     "order": "536.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0535",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 536,
+        "value": "hdr_carrier_id__0536",
+        "order": "537.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30718,7 +31396,13 @@
     "id": 536,
     "order": "537.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0536",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 537,
+        "value": "hdr_carrier_id__0537",
+        "order": "538.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30771,7 +31455,13 @@
     "id": 537,
     "order": "538.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0537",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 538,
+        "value": "hdr_carrier_id__0538",
+        "order": "539.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30824,7 +31514,13 @@
     "id": 538,
     "order": "539.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0538",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 539,
+        "value": "hdr_carrier_id__0539",
+        "order": "540.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30877,7 +31573,13 @@
     "id": 539,
     "order": "540.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0539",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 540,
+        "value": "hdr_carrier_id__0540",
+        "order": "541.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30930,7 +31632,13 @@
     "id": 540,
     "order": "541.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0540",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 541,
+        "value": "hdr_carrier_id__0541",
+        "order": "542.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -30983,7 +31691,13 @@
     "id": 541,
     "order": "542.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0541",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 542,
+        "value": "hdr_carrier_id__0542",
+        "order": "543.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31036,7 +31750,13 @@
     "id": 542,
     "order": "543.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0542",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 543,
+        "value": "hdr_carrier_id__0543",
+        "order": "544.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31089,7 +31809,13 @@
     "id": 543,
     "order": "544.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0543",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 544,
+        "value": "hdr_carrier_id__0544",
+        "order": "545.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31142,7 +31868,13 @@
     "id": 544,
     "order": "545.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0544",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 545,
+        "value": "hdr_carrier_id__0545",
+        "order": "546.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31195,7 +31927,13 @@
     "id": 545,
     "order": "546.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0545",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 546,
+        "value": "hdr_carrier_id__0546",
+        "order": "547.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31248,7 +31986,13 @@
     "id": 546,
     "order": "547.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0546",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 547,
+        "value": "hdr_carrier_id__0547",
+        "order": "548.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31301,7 +32045,13 @@
     "id": 547,
     "order": "548.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0547",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 548,
+        "value": "hdr_carrier_id__0548",
+        "order": "549.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31354,7 +32104,13 @@
     "id": 548,
     "order": "549.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0548",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 549,
+        "value": "hdr_carrier_id__0549",
+        "order": "550.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31460,7 +32216,13 @@
     "id": 550,
     "order": "551.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0550",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 551,
+        "value": "hdr_carrier_id__0551",
+        "order": "552.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31513,7 +32275,13 @@
     "id": 551,
     "order": "552.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0551",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 552,
+        "value": "hdr_carrier_id__0552",
+        "order": "553.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31566,7 +32334,13 @@
     "id": 552,
     "order": "553.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0552",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 553,
+        "value": "hdr_carrier_id__0553",
+        "order": "554.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31619,7 +32393,13 @@
     "id": 553,
     "order": "554.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0553",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 554,
+        "value": "hdr_carrier_id__0554",
+        "order": "555.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31672,7 +32452,13 @@
     "id": 554,
     "order": "555.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0554",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 555,
+        "value": "hdr_carrier_id__0555",
+        "order": "556.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31725,7 +32511,13 @@
     "id": 555,
     "order": "556.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0555",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 556,
+        "value": "hdr_carrier_id__0556",
+        "order": "557.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31778,7 +32570,13 @@
     "id": 556,
     "order": "557.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0556",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 557,
+        "value": "hdr_carrier_id__0557",
+        "order": "558.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31831,7 +32629,13 @@
     "id": 557,
     "order": "558.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0557",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 558,
+        "value": "hdr_carrier_id__0558",
+        "order": "559.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31884,7 +32688,13 @@
     "id": 558,
     "order": "559.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0558",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 559,
+        "value": "hdr_carrier_id__0559",
+        "order": "560.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31937,7 +32747,13 @@
     "id": 559,
     "order": "560.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0559",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 560,
+        "value": "hdr_carrier_id__0560",
+        "order": "561.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -31990,7 +32806,13 @@
     "id": 560,
     "order": "561.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0560",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 561,
+        "value": "hdr_carrier_id__0561",
+        "order": "562.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32043,7 +32865,13 @@
     "id": 561,
     "order": "562.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0561",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 562,
+        "value": "hdr_carrier_id__0562",
+        "order": "563.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32096,7 +32924,13 @@
     "id": 562,
     "order": "563.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0562",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 563,
+        "value": "hdr_carrier_id__0563",
+        "order": "564.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32154,7 +32988,13 @@
     "id": 563,
     "order": "564.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0563",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 564,
+        "value": "hdr_carrier_id__0564",
+        "order": "565.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32254,7 +33094,7 @@
     "damage": [],
     "carrier_corresponding": [],
     "folio_or_doublepage": "564",
-    "comment": null
+    "comment": "nach 564 2 rückseiten, folio 565 fehlt"
   },
   "565": {
     "id": 565,
@@ -32307,7 +33147,13 @@
     "id": 566,
     "order": "567.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0566",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 567,
+        "value": "hdr_carrier_id__0567",
+        "order": "568.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32354,13 +33200,19 @@
     "damage": [],
     "carrier_corresponding": [],
     "folio_or_doublepage": "566",
-    "comment": null
+    "comment": "ab hier durchlaufender Text, schon gebunden, aber teils ohne Folierung, teils ohne Rückseite dazwischen ..."
   },
   "567": {
     "id": 567,
     "order": "568.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0567",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 568,
+        "value": "hdr_carrier_id__0568",
+        "order": "569.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32413,7 +33265,13 @@
     "id": 568,
     "order": "569.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0568",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 569,
+        "value": "hdr_carrier_id__0569",
+        "order": "570.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32466,7 +33324,13 @@
     "id": 569,
     "order": "570.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0569",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 570,
+        "value": "hdr_carrier_id__0570",
+        "order": "571.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32519,7 +33383,13 @@
     "id": 570,
     "order": "571.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0570",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 571,
+        "value": "hdr_carrier_id__0571",
+        "order": "572.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32572,7 +33442,13 @@
     "id": 571,
     "order": "572.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0571",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 572,
+        "value": "hdr_carrier_id__0572",
+        "order": "573.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32625,7 +33501,13 @@
     "id": 572,
     "order": "573.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0572",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 573,
+        "value": "hdr_carrier_id__0573",
+        "order": "574.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32678,7 +33560,13 @@
     "id": 573,
     "order": "574.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0573",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 574,
+        "value": "hdr_carrier_id__0574",
+        "order": "575.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32731,7 +33619,13 @@
     "id": 574,
     "order": "575.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0574",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 575,
+        "value": "hdr_carrier_id__0575",
+        "order": "576.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32778,13 +33672,19 @@
     "damage": [],
     "carrier_corresponding": [],
     "folio_or_doublepage": "574",
-    "comment": null
+    "comment": "Neuer Bogen. Imprimatur erbeten"
   },
   "575": {
     "id": 575,
     "order": "576.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0575",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 576,
+        "value": "hdr_carrier_id__0576",
+        "order": "577.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32837,7 +33737,13 @@
     "id": 576,
     "order": "577.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0576",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 577,
+        "value": "hdr_carrier_id__0577",
+        "order": "578.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32890,7 +33796,13 @@
     "id": 577,
     "order": "578.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0577",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 578,
+        "value": "hdr_carrier_id__0578",
+        "order": "579.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32943,7 +33855,13 @@
     "id": 578,
     "order": "579.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0578",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 579,
+        "value": "hdr_carrier_id__0579",
+        "order": "580.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -32996,7 +33914,13 @@
     "id": 579,
     "order": "580.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0579",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 580,
+        "value": "hdr_carrier_id__0580",
+        "order": "581.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33049,7 +33973,13 @@
     "id": 580,
     "order": "581.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0580",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 581,
+        "value": "hdr_carrier_id__0581",
+        "order": "582.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33102,7 +34032,13 @@
     "id": 581,
     "order": "582.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0581",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 582,
+        "value": "hdr_carrier_id__0582",
+        "order": "583.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33155,7 +34091,13 @@
     "id": 582,
     "order": "583.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0582",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 583,
+        "value": "hdr_carrier_id__0583",
+        "order": "584.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33202,13 +34144,19 @@
     "damage": [],
     "carrier_corresponding": [],
     "folio_or_doublepage": "582",
-    "comment": null
+    "comment": "Neuer Bogen. Imprimatur erbeten"
   },
   "583": {
     "id": 583,
     "order": "584.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0583",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 584,
+        "value": "hdr_carrier_id__0584",
+        "order": "585.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33261,7 +34209,13 @@
     "id": 584,
     "order": "585.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0584",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 585,
+        "value": "hdr_carrier_id__0585",
+        "order": "586.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33314,7 +34268,13 @@
     "id": 585,
     "order": "586.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0585",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 586,
+        "value": "hdr_carrier_id__0586",
+        "order": "587.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33367,7 +34327,13 @@
     "id": 586,
     "order": "587.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0586",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 587,
+        "value": "hdr_carrier_id__0587",
+        "order": "588.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33420,7 +34386,13 @@
     "id": 587,
     "order": "588.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0587",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 588,
+        "value": "hdr_carrier_id__0588",
+        "order": "589.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33473,7 +34445,13 @@
     "id": 588,
     "order": "589.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0588",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 589,
+        "value": "hdr_carrier_id__0589",
+        "order": "590.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33526,7 +34504,13 @@
     "id": 589,
     "order": "590.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0589",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 590,
+        "value": "hdr_carrier_id__0590",
+        "order": "591.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33579,7 +34563,13 @@
     "id": 590,
     "order": "591.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0590",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 591,
+        "value": "hdr_carrier_id__0591",
+        "order": "592.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33626,13 +34616,19 @@
     "damage": [],
     "carrier_corresponding": [],
     "folio_or_doublepage": "590",
-    "comment": null
+    "comment": "Hier bis 605 immer 2 gedruckte und zwei leere Seiten hintereinander. Imprimatur erbeten."
   },
   "591": {
     "id": 591,
     "order": "592.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0591",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 592,
+        "value": "hdr_carrier_id__0592",
+        "order": "593.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33685,7 +34681,13 @@
     "id": 592,
     "order": "593.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0592",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 593,
+        "value": "hdr_carrier_id__0593",
+        "order": "594.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33738,7 +34740,13 @@
     "id": 593,
     "order": "594.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0593",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 594,
+        "value": "hdr_carrier_id__0594",
+        "order": "595.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33791,7 +34799,13 @@
     "id": 594,
     "order": "595.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0594",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 595,
+        "value": "hdr_carrier_id__0595",
+        "order": "596.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33844,7 +34858,13 @@
     "id": 595,
     "order": "596.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0595",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 596,
+        "value": "hdr_carrier_id__0596",
+        "order": "597.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33897,7 +34917,13 @@
     "id": 596,
     "order": "597.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0596",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 597,
+        "value": "hdr_carrier_id__0597",
+        "order": "598.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -33950,7 +34976,13 @@
     "id": 597,
     "order": "598.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0597",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 598,
+        "value": "hdr_carrier_id__0598",
+        "order": "599.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34003,7 +35035,13 @@
     "id": 598,
     "order": "599.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0598",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 599,
+        "value": "hdr_carrier_id__0599",
+        "order": "600.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34056,7 +35094,13 @@
     "id": 599,
     "order": "600.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0599",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 600,
+        "value": "hdr_carrier_id__0600",
+        "order": "601.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34109,7 +35153,13 @@
     "id": 600,
     "order": "601.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0600",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 601,
+        "value": "hdr_carrier_id__0601",
+        "order": "602.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34162,7 +35212,13 @@
     "id": 601,
     "order": "602.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0601",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 602,
+        "value": "hdr_carrier_id__0602",
+        "order": "603.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34215,7 +35271,13 @@
     "id": 602,
     "order": "603.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0602",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 603,
+        "value": "hdr_carrier_id__0603",
+        "order": "604.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34268,7 +35330,13 @@
     "id": 603,
     "order": "604.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0603",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 604,
+        "value": "hdr_carrier_id__0604",
+        "order": "605.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34321,7 +35389,13 @@
     "id": 604,
     "order": "605.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0604",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 605,
+        "value": "hdr_carrier_id__0605",
+        "order": "606.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34374,7 +35448,13 @@
     "id": 605,
     "order": "606.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0605",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 606,
+        "value": "hdr_carrier_id__0606",
+        "order": "607.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34427,7 +35507,13 @@
     "id": 606,
     "order": "607.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0606",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 607,
+        "value": "hdr_carrier_id__0607",
+        "order": "608.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34474,13 +35560,19 @@
     "damage": [],
     "carrier_corresponding": [],
     "folio_or_doublepage": "606",
-    "comment": null
+    "comment": "Neuer Bogen. Imprimatur erbeten"
   },
   "607": {
     "id": 607,
     "order": "608.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0607",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 608,
+        "value": "hdr_carrier_id__0608",
+        "order": "609.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34533,7 +35625,13 @@
     "id": 608,
     "order": "609.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0608",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 609,
+        "value": "hdr_carrier_id__0609",
+        "order": "610.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34586,7 +35684,13 @@
     "id": 609,
     "order": "610.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0609",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 610,
+        "value": "hdr_carrier_id__0610",
+        "order": "611.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34639,7 +35743,13 @@
     "id": 610,
     "order": "611.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0610",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 611,
+        "value": "hdr_carrier_id__0611",
+        "order": "612.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34692,7 +35802,13 @@
     "id": 611,
     "order": "612.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0611",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 612,
+        "value": "hdr_carrier_id__0612",
+        "order": "613.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34745,7 +35861,13 @@
     "id": 612,
     "order": "613.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0612",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 613,
+        "value": "hdr_carrier_id__0613",
+        "order": "614.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34798,7 +35920,13 @@
     "id": 613,
     "order": "614.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0613",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 614,
+        "value": "hdr_carrier_id__0614",
+        "order": "615.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34851,7 +35979,13 @@
     "id": 614,
     "order": "615.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0614",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 615,
+        "value": "hdr_carrier_id__0615",
+        "order": "616.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34898,13 +36032,19 @@
     "damage": [],
     "carrier_corresponding": [],
     "folio_or_doublepage": "614",
-    "comment": null
+    "comment": "Einzelblatt - Imprimatur erbeten"
   },
   "615": {
     "id": 615,
     "order": "616.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0615",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 616,
+        "value": "hdr_carrier_id__0616",
+        "order": "617.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -34951,13 +36091,19 @@
     "damage": [],
     "carrier_corresponding": [],
     "folio_or_doublepage": "615",
-    "comment": null
+    "comment": "Neuer Bogen bzw. letzte Blätter. Imprimatur erbeten"
   },
   "616": {
     "id": 616,
     "order": "617.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0616",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 617,
+        "value": "hdr_carrier_id__0617",
+        "order": "618.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -35010,7 +36156,13 @@
     "id": 617,
     "order": "618.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0617",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 618,
+        "value": "hdr_carrier_id__0618",
+        "order": "619.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -35063,7 +36215,13 @@
     "id": 618,
     "order": "619.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0618",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 619,
+        "value": "hdr_carrier_id__0619",
+        "order": "620.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [
       {
@@ -35169,7 +36327,13 @@
     "id": 620,
     "order": "621.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0620",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 621,
+        "value": "hdr_carrier_id__0621",
+        "order": "622.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35220,7 +36384,13 @@
     "id": 621,
     "order": "622.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0621",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 622,
+        "value": "hdr_carrier_id__0622",
+        "order": "623.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35271,7 +36441,13 @@
     "id": 622,
     "order": "623.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0622",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 623,
+        "value": "hdr_carrier_id__0623",
+        "order": "624.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35322,7 +36498,13 @@
     "id": 623,
     "order": "624.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0623",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 624,
+        "value": "hdr_carrier_id__0624",
+        "order": "625.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35373,7 +36555,13 @@
     "id": 624,
     "order": "625.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0624",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 625,
+        "value": "hdr_carrier_id__0625",
+        "order": "626.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35424,7 +36612,13 @@
     "id": 625,
     "order": "626.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0625",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 626,
+        "value": "hdr_carrier_id__0626",
+        "order": "627.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35475,7 +36669,13 @@
     "id": 626,
     "order": "627.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0626",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 627,
+        "value": "hdr_carrier_id__0627",
+        "order": "628.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35526,7 +36726,13 @@
     "id": 627,
     "order": "628.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0627",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 628,
+        "value": "hdr_carrier_id__0628",
+        "order": "629.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35577,7 +36783,13 @@
     "id": 628,
     "order": "629.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0628",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 629,
+        "value": "hdr_carrier_id__0629",
+        "order": "630.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35628,7 +36840,13 @@
     "id": 629,
     "order": "630.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0629",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 630,
+        "value": "hdr_carrier_id__0630",
+        "order": "631.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35679,7 +36897,13 @@
     "id": 630,
     "order": "631.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0630",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 631,
+        "value": "hdr_carrier_id__0631",
+        "order": "632.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35730,7 +36954,13 @@
     "id": 631,
     "order": "632.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0631",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 632,
+        "value": "hdr_carrier_id__0632",
+        "order": "633.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35781,7 +37011,13 @@
     "id": 632,
     "order": "633.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0632",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 633,
+        "value": "hdr_carrier_id__0633",
+        "order": "634.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35832,7 +37068,13 @@
     "id": 633,
     "order": "634.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0633",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 634,
+        "value": "hdr_carrier_id__0634",
+        "order": "635.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35883,7 +37125,13 @@
     "id": 634,
     "order": "635.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0634",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 635,
+        "value": "hdr_carrier_id__0635",
+        "order": "636.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35934,7 +37182,13 @@
     "id": 635,
     "order": "636.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0635",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 636,
+        "value": "hdr_carrier_id__0636",
+        "order": "637.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -35985,7 +37239,13 @@
     "id": 636,
     "order": "637.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0636",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 637,
+        "value": "hdr_carrier_id__0637",
+        "order": "638.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36036,7 +37296,13 @@
     "id": 637,
     "order": "638.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0637",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 638,
+        "value": "hdr_carrier_id__0638",
+        "order": "639.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36087,7 +37353,13 @@
     "id": 638,
     "order": "639.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0638",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 639,
+        "value": "hdr_carrier_id__0639",
+        "order": "640.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36138,7 +37410,13 @@
     "id": 639,
     "order": "640.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0639",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 640,
+        "value": "hdr_carrier_id__0640",
+        "order": "641.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36189,7 +37467,13 @@
     "id": 640,
     "order": "641.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0640",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 641,
+        "value": "hdr_carrier_id__0641",
+        "order": "642.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36240,7 +37524,13 @@
     "id": 641,
     "order": "642.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0641",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 642,
+        "value": "hdr_carrier_id__0642",
+        "order": "643.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36291,7 +37581,13 @@
     "id": 642,
     "order": "643.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0642",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 643,
+        "value": "hdr_carrier_id__0643",
+        "order": "644.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36342,7 +37638,13 @@
     "id": 643,
     "order": "644.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0643",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 644,
+        "value": "hdr_carrier_id__0644",
+        "order": "645.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36393,7 +37695,13 @@
     "id": 644,
     "order": "645.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0644",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 645,
+        "value": "hdr_carrier_id__0645",
+        "order": "646.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36444,7 +37752,13 @@
     "id": 645,
     "order": "646.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0645",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 646,
+        "value": "hdr_carrier_id__0646",
+        "order": "647.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36495,7 +37809,13 @@
     "id": 646,
     "order": "647.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0646",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 647,
+        "value": "hdr_carrier_id__0647",
+        "order": "648.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36546,7 +37866,13 @@
     "id": 647,
     "order": "648.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0647",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 648,
+        "value": "hdr_carrier_id__0648",
+        "order": "649.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36597,7 +37923,13 @@
     "id": 648,
     "order": "649.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0648",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 649,
+        "value": "hdr_carrier_id__0649",
+        "order": "650.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36648,7 +37980,13 @@
     "id": 649,
     "order": "650.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0649",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 650,
+        "value": "hdr_carrier_id__0650",
+        "order": "651.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36699,7 +38037,13 @@
     "id": 650,
     "order": "651.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0650",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 651,
+        "value": "hdr_carrier_id__0651",
+        "order": "652.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36750,7 +38094,13 @@
     "id": 651,
     "order": "652.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0651",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 652,
+        "value": "hdr_carrier_id__0652",
+        "order": "653.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36801,7 +38151,13 @@
     "id": 652,
     "order": "653.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0652",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 653,
+        "value": "hdr_carrier_id__0653",
+        "order": "654.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36852,7 +38208,13 @@
     "id": 653,
     "order": "654.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0653",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 654,
+        "value": "hdr_carrier_id__0654",
+        "order": "655.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36903,7 +38265,13 @@
     "id": 654,
     "order": "655.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0654",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 655,
+        "value": "hdr_carrier_id__0655",
+        "order": "656.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -36954,7 +38322,13 @@
     "id": 655,
     "order": "656.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0655",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 656,
+        "value": "hdr_carrier_id__0656",
+        "order": "657.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -37005,7 +38379,13 @@
     "id": 656,
     "order": "657.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0656",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 657,
+        "value": "hdr_carrier_id__0657",
+        "order": "658.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -37056,7 +38436,13 @@
     "id": 657,
     "order": "658.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0657",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 658,
+        "value": "hdr_carrier_id__0658",
+        "order": "659.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -37107,7 +38493,13 @@
     "id": 658,
     "order": "659.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0658",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 659,
+        "value": "hdr_carrier_id__0659",
+        "order": "660.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -37158,7 +38550,13 @@
     "id": 659,
     "order": "660.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0659",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 660,
+        "value": "hdr_carrier_id__0660",
+        "order": "661.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -37209,7 +38607,13 @@
     "id": 660,
     "order": "661.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0660",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 661,
+        "value": "hdr_carrier_id__0661",
+        "order": "662.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -37260,7 +38664,13 @@
     "id": 661,
     "order": "662.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0661",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 662,
+        "value": "hdr_carrier_id__0662",
+        "order": "663.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -37311,7 +38721,13 @@
     "id": 662,
     "order": "663.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0662",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 663,
+        "value": "hdr_carrier_id__0663",
+        "order": "664.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -37362,7 +38778,13 @@
     "id": 663,
     "order": "664.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0663",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 664,
+        "value": "hdr_carrier_id__0664",
+        "order": "665.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
@@ -37413,7 +38835,13 @@
     "id": 664,
     "order": "665.00000000000000000000",
     "hdr_id": "hdr_carrier_id__0664",
-    "carrier_next": [],
+    "carrier_next": [
+      {
+        "id": 665,
+        "value": "hdr_carrier_id__0665",
+        "order": "666.00000000000000000000"
+      }
+    ],
     "sub_dossier": [],
     "carrier_later": [],
     "carrier_class": [
