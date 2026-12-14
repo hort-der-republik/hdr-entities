@@ -3,7 +3,7 @@
     "id": 1,
     "order": "1.00000000000000000000",
     "label": "ab",
-    "hdr_id": "hdr_carrier_class_id__0001",
+    "hdr_id": "hdr_carrier_class__0001",
     "description": "andere Drucksorte, bearbeitet (zb. Flugblatt)",
     "ontological_status": {
       "id": 23836,
@@ -15,7 +15,7 @@
     "id": 2,
     "order": "2.00000000000000000000",
     "label": "f",
-    "hdr_id": "hdr_carrier_class_id__0002",
+    "hdr_id": "hdr_carrier_class__0002",
     "description": "Fahne",
     "ontological_status": {
       "id": 23836,
@@ -27,7 +27,7 @@
     "id": 3,
     "order": "3.00000000000000000000",
     "label": "fdb",
-    "hdr_id": "hdr_carrier_class_id__0003",
+    "hdr_id": "hdr_carrier_class__0003",
     "description": "Fahne, Doppelblatt, beidseitig bedruckt",
     "ontological_status": {
       "id": 23836,
@@ -39,7 +39,7 @@
     "id": 4,
     "order": "4.00000000000000000000",
     "label": "fde",
-    "hdr_id": "hdr_carrier_class_id__0004",
+    "hdr_id": "hdr_carrier_class__0004",
     "description": "Fahne, Doppelblatt, einseitig bedruckt",
     "ontological_status": {
       "id": 23836,
@@ -51,7 +51,7 @@
     "id": 5,
     "order": "5.00000000000000000000",
     "label": "fmf",
-    "hdr_id": "hdr_carrier_class_id__0005",
+    "hdr_id": "hdr_carrier_class__0005",
     "description": "Fahne auf Makulatur der \"Fackel\"",
     "ontological_status": {
       "id": 23836,
@@ -63,7 +63,7 @@
     "id": 6,
     "order": "6.00000000000000000000",
     "label": "fmfd",
-    "hdr_id": "hdr_carrier_class_id__0006",
+    "hdr_id": "hdr_carrier_class__0006",
     "description": "Fahne auf Makulatur der \"Fackel\", Doppelblatt",
     "ontological_status": {
       "id": 23836,
@@ -75,7 +75,7 @@
     "id": 7,
     "order": "7.00000000000000000000",
     "label": "fmfda",
-    "hdr_id": "hdr_carrier_class_id__0007",
+    "hdr_id": "hdr_carrier_class__0007",
     "description": "Fahne auf Makulatur der \"Fackel\", Doppelblatt, Ausschnitt",
     "ontological_status": {
       "id": 23836,
@@ -87,7 +87,7 @@
     "id": 8,
     "order": "8.00000000000000000000",
     "label": "fmp",
-    "hdr_id": "hdr_carrier_class_id__0008",
+    "hdr_id": "hdr_carrier_class__0008",
     "description": "Fahne auf Plakatmakulatur",
     "ontological_status": {
       "id": 23836,
@@ -99,7 +99,7 @@
     "id": 9,
     "order": "9.00000000000000000000",
     "label": "fmpa",
-    "hdr_id": "hdr_carrier_class_id__0009",
+    "hdr_id": "hdr_carrier_class__0009",
     "description": "Fahne auf Plakatmakulatur, Ausschnitt",
     "ontological_status": {
       "id": 23836,
@@ -111,7 +111,7 @@
     "id": 10,
     "order": "10.00000000000000000000",
     "label": "kefmfd",
-    "hdr_id": "hdr_carrier_class_id__0010",
+    "hdr_id": "hdr_carrier_class__0010",
     "description": "Komposittextträger: Erweiterung einer Fahne auf Makulatur der \"Fackel\"; Doppelblatt",
     "ontological_status": {
       "id": 23836,
@@ -123,7 +123,7 @@
     "id": 11,
     "order": "11.00000000000000000000",
     "label": "kf",
-    "hdr_id": "hdr_carrier_class_id__0011",
+    "hdr_id": "hdr_carrier_class__0011",
     "description": "Komposittextträger, Basis Fahne",
     "ontological_status": {
       "id": 23836,
@@ -135,7 +135,7 @@
     "id": 12,
     "order": "12.00000000000000000000",
     "label": "kfmf",
-    "hdr_id": "hdr_carrier_class_id__0012",
+    "hdr_id": "hdr_carrier_class__0012",
     "description": "Komposittextträger, Basis Fahne auf Makulatur der \"Fackel\"",
     "ontological_status": {
       "id": 23836,
@@ -147,7 +147,7 @@
     "id": 13,
     "order": "13.00000000000000000000",
     "label": "kfmfa",
-    "hdr_id": "hdr_carrier_class_id__0013",
+    "hdr_id": "hdr_carrier_class__0013",
     "description": "Komposittextträger, Basis Fahne",
     "ontological_status": {
       "id": 23836,
@@ -159,7 +159,7 @@
     "id": 14,
     "order": "14.00000000000000000000",
     "label": "kfmfd",
-    "hdr_id": "hdr_carrier_class_id__0014",
+    "hdr_id": "hdr_carrier_class__0014",
     "description": "Komposittextträger: Fahne auf Makulatur der \"Fackel\", Doppelblatt",
     "ontological_status": {
       "id": 23836,
@@ -171,7 +171,7 @@
     "id": 15,
     "order": "15.00000000000000000000",
     "label": "km",
-    "hdr_id": "hdr_carrier_class_id__0015",
+    "hdr_id": "hdr_carrier_class__0015",
     "description": "Komposittextträger, Basis Manuskript",
     "ontological_status": {
       "id": 23836,
@@ -183,7 +183,7 @@
     "id": 16,
     "order": "16.00000000000000000000",
     "label": "kza",
-    "hdr_id": "hdr_carrier_class_id__0016",
+    "hdr_id": "hdr_carrier_class__0016",
     "description": "Komposittextträger, Basis Zeitungsausschnitt (weniger als 75 % einer Seite)",
     "ontological_status": {
       "id": 23836,
@@ -195,7 +195,7 @@
     "id": 17,
     "order": "17.00000000000000000000",
     "label": "m",
-    "hdr_id": "hdr_carrier_class_id__0017",
+    "hdr_id": "hdr_carrier_class__0017",
     "description": "Manuskript auf Konzeptpapier",
     "ontological_status": {
       "id": 23836,
@@ -207,7 +207,7 @@
     "id": 18,
     "order": "18.00000000000000000000",
     "label": "z",
-    "hdr_id": "hdr_carrier_class_id__0018",
+    "hdr_id": "hdr_carrier_class__0018",
     "description": "Zeitungsblatt",
     "ontological_status": {
       "id": 23836,
@@ -219,7 +219,7 @@
     "id": 19,
     "order": "19.00000000000000000000",
     "label": "za",
-    "hdr_id": "hdr_carrier_class_id__0019",
+    "hdr_id": "hdr_carrier_class__0019",
     "description": "Zeitungsausschnitt (weniger als 75% einer Seite)",
     "ontological_status": {
       "id": 23836,
@@ -231,7 +231,7 @@
     "id": 20,
     "order": "20.00000000000000000000",
     "label": "zb",
-    "hdr_id": "hdr_carrier_class_id__0020",
+    "hdr_id": "hdr_carrier_class__0020",
     "description": "Zeitungsblatt, bearbeitet (75% oder mehr vorhanden)",
     "ontological_status": {
       "id": 23836,
@@ -243,7 +243,7 @@
     "id": 21,
     "order": "21.00000000000000000000",
     "label": "dsf",
-    "hdr_id": "hdr_carrier_class_id__0021",
+    "hdr_id": "hdr_carrier_class__0021",
     "description": "Druckseite (Fackel)",
     "ontological_status": {
       "id": 23837,
@@ -255,7 +255,7 @@
     "id": 22,
     "order": "22.00000000000000000000",
     "label": "fmfa",
-    "hdr_id": "hdr_carrier_class_id__0022",
+    "hdr_id": "hdr_carrier_class__0022",
     "description": "Fahne auf Makulatur der \"Fackel\", Ausschnitt",
     "ontological_status": {
       "id": 23836,
@@ -267,7 +267,7 @@
     "id": 23,
     "order": "23.00000000000000000000",
     "label": "dsz",
-    "hdr_id": "hdr_carrier_class_id__0023",
+    "hdr_id": "hdr_carrier_class__0023",
     "description": "Druckseite (Zeitung)",
     "ontological_status": {
       "id": 23837,
@@ -279,7 +279,7 @@
     "id": 24,
     "order": "24.00000000000000000000",
     "label": "",
-    "hdr_id": "hdr_carrier_class_id__0024",
+    "hdr_id": "hdr_carrier_class__0024",
     "description": "",
     "ontological_status": null
   }

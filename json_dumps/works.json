@@ -2,17 +2,17 @@
   "1": {
     "id": 1,
     "order": "1.00000000000000000000",
-    "hdr_id": "hdr_work_id__0001",
+    "hdr_id": "hdr_work__0001",
     "label": "Karl Kraus: Der Hort der Republik",
     "stage": [
       {
         "id": 1,
-        "value": "hdr_text_stage_id__0001",
+        "value": "hdr_text_stage__0001",
         "order": "1.00000000000000000000"
       },
       {
         "id": 2,
-        "value": "hdr_text_stage_id__0002",
+        "value": "hdr_text_stage__0002",
         "order": "2.00000000000000000000"
       }
     ]
@@ -20,12 +20,12 @@
   "2": {
     "id": 2,
     "order": "2.00000000000000000000",
-    "hdr_id": "hdr_work_id__0002",
+    "hdr_id": "hdr_work__0002",
     "label": "[Ein Schreiben des Bundeskanzlers an Polizeipräsident Schober.]",
     "stage": [
       {
         "id": 3,
-        "value": "hdr_text_stage_id__0003",
+        "value": "hdr_text_stage__0003",
         "order": "3.00000000000000000000"
       }
     ]
@@ -33,12 +33,12 @@
   "3": {
     "id": 3,
     "order": "3.00000000000000000000",
-    "hdr_id": "hdr_work_id__0003",
+    "hdr_id": "hdr_work__0003",
     "label": "[Die Debatte über die Bluttage im Nationalrat.]",
     "stage": [
       {
         "id": 4,
-        "value": "hdr_text_stage_id__0004",
+        "value": "hdr_text_stage__0004",
         "order": "4.00000000000000000000"
       }
     ]
@@ -46,12 +46,12 @@
   "4": {
     "id": 4,
     "order": "4.00000000000000000000",
-    "hdr_id": "hdr_work_id__0004",
+    "hdr_id": "hdr_work__0004",
     "label": "[Die große Sitzung des Nationalrates. Der Bundeskanzler über die Unruhen und über die Gemeindeschutzwache.]",
     "stage": [
       {
         "id": 5,
-        "value": "hdr_text_stage_id__0005",
+        "value": "hdr_text_stage__0005",
         "order": "5.00000000000000000000"
       }
     ]
@@ -59,12 +59,12 @@
   "5": {
     "id": 5,
     "order": "5.00000000000000000000",
-    "hdr_id": "hdr_work_id__0005",
+    "hdr_id": "hdr_work__0005",
     "label": "[Klage und Anklage. Bauers Rede über die Bluttage im Nationalrat.]",
     "stage": [
       {
         "id": 6,
-        "value": "hdr_text_stage_id__0006",
+        "value": "hdr_text_stage__0006",
         "order": "6.00000000000000000000"
       }
     ]
@@ -72,12 +72,12 @@
   "6": {
     "id": 6,
     "order": "6.00000000000000000000",
-    "hdr_id": "hdr_work_id__0006",
+    "hdr_id": "hdr_work__0006",
     "label": "[Es ist ruhig beraten worden. Reden des Bundeskanzlers, des Vizekanzlers Hartleb und Dr. Otto Bauers.]",
     "stage": [
       {
         "id": 7,
-        "value": "hdr_text_stage_id__0007",
+        "value": "hdr_text_stage__0007",
         "order": "7.00000000000000000000"
       }
     ]
@@ -85,12 +85,12 @@
   "7": {
     "id": 7,
     "order": "7.00000000000000000000",
-    "hdr_id": "hdr_work_id__0007",
+    "hdr_id": "hdr_work__0007",
     "label": "[Die große Debatte im Nationalrat. Fortsetzung der Debatte am heutigen Vormittag. (Die Opfer der Unruhen).]",
     "stage": [
       {
         "id": 8,
-        "value": "hdr_text_stage_id__0008",
+        "value": "hdr_text_stage__0008",
         "order": "8.00000000000000000000"
       }
     ]
@@ -98,12 +98,12 @@
   "8": {
     "id": 8,
     "order": "8.00000000000000000000",
-    "hdr_id": "hdr_work_id__0008",
+    "hdr_id": "hdr_work__0008",
     "label": "[Der Verlauf der Schreckenstage.]",
     "stage": [
       {
         "id": 9,
-        "value": "hdr_text_stage_id__0009",
+        "value": "hdr_text_stage__0009",
         "order": "9.00000000000000000000"
       }
     ]
@@ -111,12 +111,12 @@
   "9": {
     "id": 9,
     "order": "9.00000000000000000000",
-    "hdr_id": "hdr_work_id__0009",
+    "hdr_id": "hdr_work__0009",
     "label": "[Was wir gesehen haben!]",
     "stage": [
       {
         "id": 10,
-        "value": "hdr_text_stage_id__0010",
+        "value": "hdr_text_stage__0010",
         "order": "10.00000000000000000000"
       }
     ]
@@ -124,12 +124,12 @@
   "10": {
     "id": 10,
     "order": "10.00000000000000000000",
-    "hdr_id": "hdr_work_id__0010",
+    "hdr_id": "hdr_work__0010",
     "label": "[Tagesneuigkeiten.]",
     "stage": [
       {
         "id": 11,
-        "value": "hdr_text_stage_id__0011",
+        "value": "hdr_text_stage__0011",
         "order": "11.00000000000000000000"
       }
     ]
@@ -137,12 +137,12 @@
   "11": {
     "id": 11,
     "order": "11.00000000000000000000",
-    "hdr_id": "hdr_work_id__0011",
+    "hdr_id": "hdr_work__0011",
     "label": "[Der Tag der Toten. Gegen das Evangelium des Hasses.]",
     "stage": [
       {
         "id": 12,
-        "value": "hdr_text_stage_id__0012",
+        "value": "hdr_text_stage__0012",
         "order": "12.00000000000000000000"
       }
     ]
@@ -150,12 +150,12 @@
   "12": {
     "id": 12,
     "order": "12.00000000000000000000",
-    "hdr_id": "hdr_work_id__0012",
+    "hdr_id": "hdr_work__0012",
     "label": "[Wengraf, Edmund: Im Kampf gegen den Umsturz.]",
     "stage": [
       {
         "id": 13,
-        "value": "hdr_text_stage_id__0013",
+        "value": "hdr_text_stage__0013",
         "order": "13.00000000000000000000"
       }
     ]
@@ -163,12 +163,12 @@
   "13": {
     "id": 13,
     "order": "13.00000000000000000000",
-    "hdr_id": "hdr_work_id__0013",
+    "hdr_id": "hdr_work__0013",
     "label": "[Wie Sacco und Vanzetti starben.]",
     "stage": [
       {
         "id": 14,
-        "value": "hdr_text_stage_id__0014",
+        "value": "hdr_text_stage__0014",
         "order": "14.00000000000000000000"
       }
     ]
@@ -176,12 +176,12 @@
   "14": {
     "id": 14,
     "order": "14.00000000000000000000",
-    "hdr_id": "hdr_work_id__0014",
+    "hdr_id": "hdr_work__0014",
     "label": "[Deutschösterreich.]",
     "stage": [
       {
         "id": 15,
-        "value": "hdr_text_stage_id__0015",
+        "value": "hdr_text_stage__0015",
         "order": "15.00000000000000000000"
       }
     ]
@@ -189,12 +189,12 @@
   "15": {
     "id": 15,
     "order": "15.00000000000000000000",
-    "hdr_id": "hdr_work_id__0015",
+    "hdr_id": "hdr_work__0015",
     "label": "[Anhaltung privater Automobile durch Demonstranten.]",
     "stage": [
       {
         "id": 16,
-        "value": "hdr_text_stage_id__0016",
+        "value": "hdr_text_stage__0016",
         "order": "16.00000000000000000000"
       }
     ]
@@ -202,12 +202,12 @@
   "16": {
     "id": 16,
     "order": "16.00000000000000000000",
-    "hdr_id": "hdr_work_id__0016",
+    "hdr_id": "hdr_work__0016",
     "label": "[Was das Ausland wirklich sagt.]",
     "stage": [
       {
         "id": 17,
-        "value": "hdr_text_stage_id__0017",
+        "value": "hdr_text_stage__0017",
         "order": "17.00000000000000000000"
       }
     ]
@@ -215,12 +215,12 @@
   "17": {
     "id": 17,
     "order": "17.00000000000000000000",
-    "hdr_id": "hdr_work_id__0017",
+    "hdr_id": "hdr_work__0017",
     "label": "[Der Tagesbefehl des Präsidenten Schober.]",
     "stage": [
       {
         "id": 18,
-        "value": "hdr_text_stage_id__0018",
+        "value": "hdr_text_stage__0018",
         "order": "18.00000000000000000000"
       }
     ]
@@ -228,12 +228,12 @@
   "18": {
     "id": 18,
     "order": "18.00000000000000000000",
-    "hdr_id": "hdr_work_id__0018",
+    "hdr_id": "hdr_work__0018",
     "label": "[Tabarin [Werbung].]",
     "stage": [
       {
         "id": 19,
-        "value": "hdr_text_stage_id__0019",
+        "value": "hdr_text_stage__0019",
         "order": "19.00000000000000000000"
       }
     ]
@@ -241,12 +241,12 @@
   "19": {
     "id": 19,
     "order": "19.00000000000000000000",
-    "hdr_id": "hdr_work_id__0019",
+    "hdr_id": "hdr_work__0019",
     "label": "[Der Fremdenverkehr. Mitteilungen der Wiener Fremdenverkehrskomission.]",
     "stage": [
       {
         "id": 20,
-        "value": "hdr_text_stage_id__0020",
+        "value": "hdr_text_stage__0020",
         "order": "20.00000000000000000000"
       }
     ]
@@ -254,12 +254,12 @@
   "20": {
     "id": 20,
     "order": "20.00000000000000000000",
-    "hdr_id": "hdr_work_id__0020",
+    "hdr_id": "hdr_work__0020",
     "label": "[Kleine Chronik.]",
     "stage": [
       {
         "id": 21,
-        "value": "hdr_text_stage_id__0021",
+        "value": "hdr_text_stage__0021",
         "order": "21.00000000000000000000"
       }
     ]
@@ -267,12 +267,12 @@
   "21": {
     "id": 21,
     "order": "21.00000000000000000000",
-    "hdr_id": "hdr_work_id__0021",
+    "hdr_id": "hdr_work__0021",
     "label": "[Die holländischen Gäste in Wien.]",
     "stage": [
       {
         "id": 22,
-        "value": "hdr_text_stage_id__0022",
+        "value": "hdr_text_stage__0022",
         "order": "22.00000000000000000000"
       }
     ]
@@ -280,12 +280,12 @@
   "22": {
     "id": 22,
     "order": "22.00000000000000000000",
-    "hdr_id": "hdr_work_id__0022",
+    "hdr_id": "hdr_work__0022",
     "label": "[Dank und Anerkennung der Polizei!]",
     "stage": [
       {
         "id": 23,
-        "value": "hdr_text_stage_id__0023",
+        "value": "hdr_text_stage__0023",
         "order": "23.00000000000000000000"
       }
     ]
@@ -293,12 +293,12 @@
   "23": {
     "id": 23,
     "order": "23.00000000000000000000",
-    "hdr_id": "hdr_work_id__0023",
+    "hdr_id": "hdr_work__0023",
     "label": "[Was wir gesehen haben.]",
     "stage": [
       {
         "id": 24,
-        "value": "hdr_text_stage_id__0024",
+        "value": "hdr_text_stage__0024",
         "order": "24.00000000000000000000"
       }
     ]
@@ -306,12 +306,12 @@
   "24": {
     "id": 24,
     "order": "24.00000000000000000000",
-    "hdr_id": "hdr_work_id__0024",
+    "hdr_id": "hdr_work__0024",
     "label": "[eventuell: Friedrich Funder: Die Revolte in Wien abgewehrt. [oder: Wir bleiben fest?].]",
     "stage": [
       {
         "id": 25,
-        "value": "hdr_text_stage_id__0025",
+        "value": "hdr_text_stage__0025",
         "order": "25.00000000000000000000"
       }
     ]
@@ -319,12 +319,12 @@
   "25": {
     "id": 25,
     "order": "25.00000000000000000000",
-    "hdr_id": "hdr_work_id__0025",
+    "hdr_id": "hdr_work__0025",
     "label": "[Was wir gesehen haben.]",
     "stage": [
       {
         "id": 26,
-        "value": "hdr_text_stage_id__0026",
+        "value": "hdr_text_stage__0026",
         "order": "26.00000000000000000000"
       }
     ]
@@ -332,12 +332,12 @@
   "26": {
     "id": 26,
     "order": "26.00000000000000000000",
-    "hdr_id": "hdr_work_id__0026",
+    "hdr_id": "hdr_work__0026",
     "label": "[Ein Ausländer über die Wiener Sicherheitswache.]",
     "stage": [
       {
         "id": 27,
-        "value": "hdr_text_stage_id__0027",
+        "value": "hdr_text_stage__0027",
         "order": "27.00000000000000000000"
       }
     ]
@@ -345,12 +345,12 @@
   "27": {
     "id": 27,
     "order": "27.00000000000000000000",
-    "hdr_id": "hdr_work_id__0027",
+    "hdr_id": "hdr_work__0027",
     "label": "[Feuilleton. Der Aufruhr in Wien. Schilderung eines Reichsdeutschen.]",
     "stage": [
       {
         "id": 28,
-        "value": "hdr_text_stage_id__0028",
+        "value": "hdr_text_stage__0028",
         "order": "28.00000000000000000000"
       }
     ]
@@ -358,12 +358,12 @@
   "28": {
     "id": 28,
     "order": "28.00000000000000000000",
-    "hdr_id": "hdr_work_id__0028",
+    "hdr_id": "hdr_work__0028",
     "label": "[Was wir gesehen haben.]",
     "stage": [
       {
         "id": 29,
-        "value": "hdr_text_stage_id__0029",
+        "value": "hdr_text_stage__0029",
         "order": "29.00000000000000000000"
       }
     ]
@@ -371,12 +371,12 @@
   "29": {
     "id": 29,
     "order": "29.00000000000000000000",
-    "hdr_id": "hdr_work_id__0029",
+    "hdr_id": "hdr_work__0029",
     "label": "[\"Der Wiederaufbaufondes der \"\"Reichspost\"\".]",
     "stage": [
       {
         "id": 30,
-        "value": "hdr_text_stage_id__0030",
+        "value": "hdr_text_stage__0030",
         "order": "30.00000000000000000000"
       }
     ]
@@ -384,12 +384,12 @@
   "30": {
     "id": 30,
     "order": "30.00000000000000000000",
-    "hdr_id": "hdr_work_id__0030",
+    "hdr_id": "hdr_work__0030",
     "label": "[Deutschösterreich.]",
     "stage": [
       {
         "id": 31,
-        "value": "hdr_text_stage_id__0031",
+        "value": "hdr_text_stage__0031",
         "order": "31.00000000000000000000"
       }
     ]
@@ -397,12 +397,12 @@
   "31": {
     "id": 31,
     "order": "31.00000000000000000000",
-    "hdr_id": "hdr_work_id__0031",
+    "hdr_id": "hdr_work__0031",
     "label": "[Herr Schober sammelt Ausreden.]",
     "stage": [
       {
         "id": 32,
-        "value": "hdr_text_stage_id__0032",
+        "value": "hdr_text_stage__0032",
         "order": "32.00000000000000000000"
       }
     ]
@@ -410,12 +410,12 @@
   "32": {
     "id": 32,
     "order": "32.00000000000000000000",
-    "hdr_id": "hdr_work_id__0032",
+    "hdr_id": "hdr_work__0032",
     "label": "[Verbrecherische Leichtfertigkeit.]",
     "stage": [
       {
         "id": 33,
-        "value": "hdr_text_stage_id__0033",
+        "value": "hdr_text_stage__0033",
         "order": "33.00000000000000000000"
       }
     ]
@@ -423,12 +423,12 @@
   "33": {
     "id": 33,
     "order": "33.00000000000000000000",
-    "hdr_id": "hdr_work_id__0033",
+    "hdr_id": "hdr_work__0033",
     "label": "[Deutschösterreich.]",
     "stage": [
       {
         "id": 34,
-        "value": "hdr_text_stage_id__0034",
+        "value": "hdr_text_stage__0034",
         "order": "34.00000000000000000000"
       }
     ]
@@ -436,12 +436,12 @@
   "34": {
     "id": 34,
     "order": "34.00000000000000000000",
-    "hdr_id": "hdr_work_id__0034",
+    "hdr_id": "hdr_work__0034",
     "label": "[Noch ein unbefangenes Urteil über den 15. Juli.]",
     "stage": [
       {
         "id": 35,
-        "value": "hdr_text_stage_id__0035",
+        "value": "hdr_text_stage__0035",
         "order": "35.00000000000000000000"
       }
     ]
@@ -449,12 +449,12 @@
   "35": {
     "id": 35,
     "order": "35.00000000000000000000",
-    "hdr_id": "hdr_work_id__0035",
+    "hdr_id": "hdr_work__0035",
     "label": "[Wieder eine Schober-Lüge entlarvt.]",
     "stage": [
       {
         "id": 36,
-        "value": "hdr_text_stage_id__0036",
+        "value": "hdr_text_stage__0036",
         "order": "36.00000000000000000000"
       }
     ]
@@ -462,12 +462,12 @@
   "36": {
     "id": 36,
     "order": "36.00000000000000000000",
-    "hdr_id": "hdr_work_id__0036",
+    "hdr_id": "hdr_work__0036",
     "label": "[Ein Schreiben des österreichischen Gesandten in London.]",
     "stage": [
       {
         "id": 37,
-        "value": "hdr_text_stage_id__0037",
+        "value": "hdr_text_stage__0037",
         "order": "37.00000000000000000000"
       }
     ]
@@ -475,12 +475,12 @@
   "37": {
     "id": 37,
     "order": "37.00000000000000000000",
-    "hdr_id": "hdr_work_id__0037",
+    "hdr_id": "hdr_work__0037",
     "label": "[Amerika und die Unruhen in Wien.]",
     "stage": [
       {
         "id": 38,
-        "value": "hdr_text_stage_id__0038",
+        "value": "hdr_text_stage__0038",
         "order": "38.00000000000000000000"
       }
     ]
@@ -488,12 +488,12 @@
   "38": {
     "id": 38,
     "order": "38.00000000000000000000",
-    "hdr_id": "hdr_work_id__0038",
+    "hdr_id": "hdr_work__0038",
     "label": "[Das friedliche Wien. Aufrufe an die Ausländer.]",
     "stage": [
       {
         "id": 39,
-        "value": "hdr_text_stage_id__0039",
+        "value": "hdr_text_stage__0039",
         "order": "39.00000000000000000000"
       }
     ]
@@ -501,12 +501,12 @@
   "39": {
     "id": 39,
     "order": "39.00000000000000000000",
-    "hdr_id": "hdr_work_id__0039",
+    "hdr_id": "hdr_work__0039",
     "label": "[Die Wiener Alarmnachrichten in den Sommerfrischen.]",
     "stage": [
       {
         "id": 40,
-        "value": "hdr_text_stage_id__0040",
+        "value": "hdr_text_stage__0040",
         "order": "40.00000000000000000000"
       }
     ]
@@ -514,12 +514,12 @@
   "40": {
     "id": 40,
     "order": "40.00000000000000000000",
-    "hdr_id": "hdr_work_id__0040",
+    "hdr_id": "hdr_work__0040",
     "label": "[Was wir gesehen haben.]",
     "stage": [
       {
         "id": 41,
-        "value": "hdr_text_stage_id__0041",
+        "value": "hdr_text_stage__0041",
         "order": "41.00000000000000000000"
       }
     ]
@@ -527,12 +527,12 @@
   "41": {
     "id": 41,
     "order": "41.00000000000000000000",
-    "hdr_id": "hdr_work_id__0041",
+    "hdr_id": "hdr_work__0041",
     "label": "[Im brennenden Hause belagert. Die Erzählung eines Polizeioffiziers.]",
     "stage": [
       {
         "id": 42,
-        "value": "hdr_text_stage_id__0042",
+        "value": "hdr_text_stage__0042",
         "order": "42.00000000000000000000"
       }
     ]
@@ -540,12 +540,12 @@
   "42": {
     "id": 42,
     "order": "42.00000000000000000000",
-    "hdr_id": "hdr_work_id__0042",
+    "hdr_id": "hdr_work__0042",
     "label": "[Wie auf die Wiener Jagd gemacht wurde.]",
     "stage": [
       {
         "id": 43,
-        "value": "hdr_text_stage_id__0043",
+        "value": "hdr_text_stage__0043",
         "order": "43.00000000000000000000"
       }
     ]
@@ -553,12 +553,12 @@
   "43": {
     "id": 43,
     "order": "43.00000000000000000000",
-    "hdr_id": "hdr_work_id__0043",
+    "hdr_id": "hdr_work__0043",
     "label": "[Ungewöhnliche Roheit.]",
     "stage": [
       {
         "id": 44,
-        "value": "hdr_text_stage_id__0044",
+        "value": "hdr_text_stage__0044",
         "order": "44.00000000000000000000"
       }
     ]
@@ -566,12 +566,12 @@
   "44": {
     "id": 44,
     "order": "44.00000000000000000000",
-    "hdr_id": "hdr_work_id__0044",
+    "hdr_id": "hdr_work__0044",
     "label": "[Die Begnadigung Saccos und Vanzettis abgelehnt. Die Gefahr eines Justizmordes.]",
     "stage": [
       {
         "id": 45,
-        "value": "hdr_text_stage_id__0045",
+        "value": "hdr_text_stage__0045",
         "order": "45.00000000000000000000"
       }
     ]
@@ -579,12 +579,12 @@
   "45": {
     "id": 45,
     "order": "45.00000000000000000000",
-    "hdr_id": "hdr_work_id__0045",
+    "hdr_id": "hdr_work__0045",
     "label": "[Sacco und Vanzetti hingerichtet. Die Entscheidung gegen das Weltgewissen.]",
     "stage": [
       {
         "id": 46,
-        "value": "hdr_text_stage_id__0046",
+        "value": "hdr_text_stage__0046",
         "order": "46.00000000000000000000"
       }
     ]
@@ -592,12 +592,12 @@
   "46": {
     "id": 46,
     "order": "46.00000000000000000000",
-    "hdr_id": "hdr_work_id__0046",
+    "hdr_id": "hdr_work__0046",
     "label": "[Strafaufschub für Sacco und Vanzetti.]",
     "stage": [
       {
         "id": 47,
-        "value": "hdr_text_stage_id__0047",
+        "value": "hdr_text_stage__0047",
         "order": "47.00000000000000000000"
       }
     ]
@@ -605,12 +605,12 @@
   "47": {
     "id": 47,
     "order": "47.00000000000000000000",
-    "hdr_id": "hdr_work_id__0047",
+    "hdr_id": "hdr_work__0047",
     "label": "[Prestigejustiz. Sacco und Vanzetti vor der Hinrichtung.]",
     "stage": [
       {
         "id": 48,
-        "value": "hdr_text_stage_id__0048",
+        "value": "hdr_text_stage__0048",
         "order": "48.00000000000000000000"
       }
     ]
@@ -618,12 +618,12 @@
   "48": {
     "id": 48,
     "order": "48.00000000000000000000",
-    "hdr_id": "hdr_work_id__0048",
+    "hdr_id": "hdr_work__0048",
     "label": "[Lokalbericht.]",
     "stage": [
       {
         "id": 49,
-        "value": "hdr_text_stage_id__0049",
+        "value": "hdr_text_stage__0049",
         "order": "49.00000000000000000000"
       }
     ]
@@ -631,12 +631,12 @@
   "49": {
     "id": 49,
     "order": "49.00000000000000000000",
-    "hdr_id": "hdr_work_id__0049",
+    "hdr_id": "hdr_work__0049",
     "label": "[Der Brand des Justizpalastes.]",
     "stage": [
       {
         "id": 50,
-        "value": "hdr_text_stage_id__0050",
+        "value": "hdr_text_stage__0050",
         "order": "50.00000000000000000000"
       }
     ]
@@ -644,12 +644,12 @@
   "50": {
     "id": 50,
     "order": "50.00000000000000000000",
-    "hdr_id": "hdr_work_id__0050",
+    "hdr_id": "hdr_work__0050",
     "label": "[Sinclair Lewis in Wien.]",
     "stage": [
       {
         "id": 51,
-        "value": "hdr_text_stage_id__0051",
+        "value": "hdr_text_stage__0051",
         "order": "51.00000000000000000000"
       }
     ]
@@ -657,12 +657,12 @@
   "51": {
     "id": 51,
     "order": "51.00000000000000000000",
-    "hdr_id": "hdr_work_id__0051",
+    "hdr_id": "hdr_work__0051",
     "label": "[Unsere Reise nach Ostende.]",
     "stage": [
       {
         "id": 52,
-        "value": "hdr_text_stage_id__0052",
+        "value": "hdr_text_stage__0052",
         "order": "52.00000000000000000000"
       }
     ]
@@ -670,12 +670,12 @@
   "52": {
     "id": 52,
     "order": "52.00000000000000000000",
-    "hdr_id": "hdr_work_id__0052",
+    "hdr_id": "hdr_work__0052",
     "label": "[Zweihunderfünfzig Personen dem Landesgericht eingeliefert.]",
     "stage": [
       {
         "id": 53,
-        "value": "hdr_text_stage_id__0053",
+        "value": "hdr_text_stage__0053",
         "order": "53.00000000000000000000"
       }
     ]
@@ -683,12 +683,12 @@
   "53": {
     "id": 53,
     "order": "53.00000000000000000000",
-    "hdr_id": "hdr_work_id__0053",
+    "hdr_id": "hdr_work__0053",
     "label": "[Staßenexzesse und Sicherheitswache. Ein Gespräch mit Polizeipräsidenten Schober.]",
     "stage": [
       {
         "id": 54,
-        "value": "hdr_text_stage_id__0054",
+        "value": "hdr_text_stage__0054",
         "order": "54.00000000000000000000"
       }
     ]
@@ -696,12 +696,12 @@
   "54": {
     "id": 54,
     "order": "54.00000000000000000000",
-    "hdr_id": "hdr_work_id__0054",
+    "hdr_id": "hdr_work__0054",
     "label": "[Die Juliverhafteten vor Gericht.]",
     "stage": [
       {
         "id": 55,
-        "value": "hdr_text_stage_id__0055",
+        "value": "hdr_text_stage__0055",
         "order": "55.00000000000000000000"
       }
     ]
@@ -709,12 +709,12 @@
   "55": {
     "id": 55,
     "order": "55.00000000000000000000",
-    "hdr_id": "hdr_work_id__0055",
+    "hdr_id": "hdr_work__0055",
     "label": "[Erwiderung des Polizeipräsidenten Schober auf die sozialdemokratischen Presseangriffe.]",
     "stage": [
       {
         "id": 56,
-        "value": "hdr_text_stage_id__0056",
+        "value": "hdr_text_stage__0056",
         "order": "56.00000000000000000000"
       }
     ]
@@ -722,12 +722,12 @@
   "56": {
     "id": 56,
     "order": "56.00000000000000000000",
-    "hdr_id": "hdr_work_id__0056",
+    "hdr_id": "hdr_work__0056",
     "label": "[Was wir gesehen haben.]",
     "stage": [
       {
         "id": 57,
-        "value": "hdr_text_stage_id__0057",
+        "value": "hdr_text_stage__0057",
         "order": "57.00000000000000000000"
       }
     ]
@@ -735,12 +735,12 @@
   "57": {
     "id": 57,
     "order": "57.00000000000000000000",
-    "hdr_id": "hdr_work_id__0057",
+    "hdr_id": "hdr_work__0057",
     "label": "[Ein kräftiges Wort der Soldaten aus Neusiedl.]",
     "stage": [
       {
         "id": 58,
-        "value": "hdr_text_stage_id__0058",
+        "value": "hdr_text_stage__0058",
         "order": "58.00000000000000000000"
       }
     ]
@@ -748,12 +748,12 @@
   "58": {
     "id": 58,
     "order": "58.00000000000000000000",
-    "hdr_id": "hdr_work_id__0058",
+    "hdr_id": "hdr_work__0058",
     "label": "[\"Für den Wiederaufbau der \"\"Reichspost\"\".]",
     "stage": [
       {
         "id": 59,
-        "value": "hdr_text_stage_id__0059",
+        "value": "hdr_text_stage__0059",
         "order": "59.00000000000000000000"
       }
     ]
@@ -761,12 +761,12 @@
   "59": {
     "id": 59,
     "order": "59.00000000000000000000",
-    "hdr_id": "hdr_work_id__0059",
+    "hdr_id": "hdr_work__0059",
     "label": "[Herr Schober rüstet zu Kämpfen.]",
     "stage": [
       {
         "id": 60,
-        "value": "hdr_text_stage_id__0060",
+        "value": "hdr_text_stage__0060",
         "order": "60.00000000000000000000"
       }
     ]
@@ -774,12 +774,12 @@
   "60": {
     "id": 60,
     "order": "60.00000000000000000000",
-    "hdr_id": "hdr_work_id__0060",
+    "hdr_id": "hdr_work__0060",
     "label": "[Der Sonntag im Bundeskanzleramt.]",
     "stage": [
       {
         "id": 61,
-        "value": "hdr_text_stage_id__0061",
+        "value": "hdr_text_stage__0061",
         "order": "61.00000000000000000000"
       }
     ]
@@ -787,12 +787,12 @@
   "61": {
     "id": 61,
     "order": "61.00000000000000000000",
-    "hdr_id": "hdr_work_id__0061",
+    "hdr_id": "hdr_work__0061",
     "label": "[Die Preßreform der Regierung.]",
     "stage": [
       {
         "id": 62,
-        "value": "hdr_text_stage_id__0062",
+        "value": "hdr_text_stage__0062",
         "order": "62.00000000000000000000"
       }
     ]
@@ -800,12 +800,12 @@
   "62": {
     "id": 62,
     "order": "62.00000000000000000000",
-    "hdr_id": "hdr_work_id__0062",
+    "hdr_id": "hdr_work__0062",
     "label": "[Der Angeklagte leugnet.]",
     "stage": [
       {
         "id": 63,
-        "value": "hdr_text_stage_id__0063",
+        "value": "hdr_text_stage__0063",
         "order": "63.00000000000000000000"
       }
     ]
@@ -813,12 +813,12 @@
   "63": {
     "id": 63,
     "order": "63.00000000000000000000",
-    "hdr_id": "hdr_work_id__0063",
+    "hdr_id": "hdr_work__0063",
     "label": "[Recht und Gericht.]",
     "stage": [
       {
         "id": 64,
-        "value": "hdr_text_stage_id__0064",
+        "value": "hdr_text_stage__0064",
         "order": "64.00000000000000000000"
       }
     ]
@@ -826,12 +826,12 @@
   "64": {
     "id": 64,
     "order": "64.00000000000000000000",
-    "hdr_id": "hdr_work_id__0064",
+    "hdr_id": "hdr_work__0064",
     "label": "[Das Grand Hotel teilt mit:.]",
     "stage": [
       {
         "id": 65,
-        "value": "hdr_text_stage_id__0065",
+        "value": "hdr_text_stage__0065",
         "order": "65.00000000000000000000"
       }
     ]
@@ -839,12 +839,12 @@
   "65": {
     "id": 65,
     "order": "65.00000000000000000000",
-    "hdr_id": "hdr_work_id__0065",
+    "hdr_id": "hdr_work__0065",
     "label": "[Die Polizei hat aus Autos herausgeschossen! Was Herr Hartlieb abzuleugnen wagt.]",
     "stage": [
       {
         "id": 66,
-        "value": "hdr_text_stage_id__0066",
+        "value": "hdr_text_stage__0066",
         "order": "66.00000000000000000000"
       }
     ]
@@ -852,12 +852,12 @@
   "66": {
     "id": 66,
     "order": "66.00000000000000000000",
-    "hdr_id": "hdr_work_id__0066",
+    "hdr_id": "hdr_work__0066",
     "label": "[Von allen Morden der feigste.]",
     "stage": [
       {
         "id": 67,
-        "value": "hdr_text_stage_id__0067",
+        "value": "hdr_text_stage__0067",
         "order": "67.00000000000000000000"
       }
     ]
@@ -865,12 +865,12 @@
   "67": {
     "id": 67,
     "order": "67.00000000000000000000",
-    "hdr_id": "hdr_work_id__0067",
+    "hdr_id": "hdr_work__0067",
     "label": "[Der Bürgermeister beschimpft die Polizei.]",
     "stage": [
       {
         "id": 68,
-        "value": "hdr_text_stage_id__0068",
+        "value": "hdr_text_stage__0068",
         "order": "68.00000000000000000000"
       }
     ]
@@ -878,12 +878,12 @@
   "68": {
     "id": 68,
     "order": "68.00000000000000000000",
-    "hdr_id": "hdr_work_id__0068",
+    "hdr_id": "hdr_work__0068",
     "label": "[Eysler-Premiere im Theater an der Wien.]",
     "stage": [
       {
         "id": 69,
-        "value": "hdr_text_stage_id__0069",
+        "value": "hdr_text_stage__0069",
         "order": "69.00000000000000000000"
       }
     ]
@@ -891,12 +891,12 @@
   "69": {
     "id": 69,
     "order": "69.00000000000000000000",
-    "hdr_id": "hdr_work_id__0069",
+    "hdr_id": "hdr_work__0069",
     "label": "[Karl Marilaun: Blick auf die Esplanade. Ischler Hochsommerbrief.]",
     "stage": [
       {
         "id": 70,
-        "value": "hdr_text_stage_id__0070",
+        "value": "hdr_text_stage__0070",
         "order": "70.00000000000000000000"
       }
     ]
@@ -904,12 +904,12 @@
   "70": {
     "id": 70,
     "order": "70.00000000000000000000",
-    "hdr_id": "hdr_work_id__0070",
+    "hdr_id": "hdr_work__0070",
     "label": "[Eysler-Premiere im Theater a.d. Wien.]",
     "stage": [
       {
         "id": 71,
-        "value": "hdr_text_stage_id__0071",
+        "value": "hdr_text_stage__0071",
         "order": "71.00000000000000000000"
       }
     ]
@@ -917,12 +917,12 @@
   "71": {
     "id": 71,
     "order": "71.00000000000000000000",
-    "hdr_id": "hdr_work_id__0071",
+    "hdr_id": "hdr_work__0071",
     "label": "[\"Die Wahrheit über die \"\"Polizeiaktion\"\" am 15. Juli.]",
     "stage": [
       {
         "id": 72,
-        "value": "hdr_text_stage_id__0072",
+        "value": "hdr_text_stage__0072",
         "order": "72.00000000000000000000"
       }
     ]
@@ -930,12 +930,12 @@
   "72": {
     "id": 72,
     "order": "72.00000000000000000000",
-    "hdr_id": "hdr_work_id__0072",
+    "hdr_id": "hdr_work__0072",
     "label": "[Dank  für \"ideelle Taten\".]",
     "stage": [
       {
         "id": 73,
-        "value": "hdr_text_stage_id__0073",
+        "value": "hdr_text_stage__0073",
         "order": "73.00000000000000000000"
       }
     ]
@@ -943,12 +943,12 @@
   "73": {
     "id": 73,
     "order": "73.00000000000000000000",
-    "hdr_id": "hdr_work_id__0073",
+    "hdr_id": "hdr_work__0073",
     "label": "[Allerlei Beobachter.]",
     "stage": [
       {
         "id": 74,
-        "value": "hdr_text_stage_id__0074",
+        "value": "hdr_text_stage__0074",
         "order": "74.00000000000000000000"
       }
     ]
@@ -956,12 +956,12 @@
   "74": {
     "id": 74,
     "order": "74.00000000000000000000",
-    "hdr_id": "hdr_work_id__0074",
+    "hdr_id": "hdr_work__0074",
     "label": "[Auszeichnungen bei der Polizeidirektion.]",
     "stage": [
       {
         "id": 75,
-        "value": "hdr_text_stage_id__0075",
+        "value": "hdr_text_stage__0075",
         "order": "75.00000000000000000000"
       }
     ]
@@ -969,12 +969,12 @@
   "75": {
     "id": 75,
     "order": "75.00000000000000000000",
-    "hdr_id": "hdr_work_id__0075",
+    "hdr_id": "hdr_work__0075",
     "label": "[Die Wiener Polizei in den Aufruhrtagen.]",
     "stage": [
       {
         "id": 76,
-        "value": "hdr_text_stage_id__0076",
+        "value": "hdr_text_stage__0076",
         "order": "76.00000000000000000000"
       }
     ]
@@ -982,12 +982,12 @@
   "76": {
     "id": 76,
     "order": "76.00000000000000000000",
-    "hdr_id": "hdr_work_id__0076",
+    "hdr_id": "hdr_work__0076",
     "label": "[\"Schobers Ausreden widerlegt. Der süddeutsche Polizeifachmann über die \"\"beste Polizei der Welt.\"\".]",
     "stage": [
       {
         "id": 77,
-        "value": "hdr_text_stage_id__0077",
+        "value": "hdr_text_stage__0077",
         "order": "77.00000000000000000000"
       }
     ]
@@ -995,12 +995,12 @@
   "77": {
     "id": 77,
     "order": "77.00000000000000000000",
-    "hdr_id": "hdr_work_id__0077",
+    "hdr_id": "hdr_work__0077",
     "label": "[Die Amnestiedebatte im Justizausschuß.]",
     "stage": [
       {
         "id": 78,
-        "value": "hdr_text_stage_id__0078",
+        "value": "hdr_text_stage__0078",
         "order": "78.00000000000000000000"
       }
     ]
@@ -1008,12 +1008,12 @@
   "78": {
     "id": 78,
     "order": "78.00000000000000000000",
-    "hdr_id": "hdr_work_id__0078",
+    "hdr_id": "hdr_work__0078",
     "label": "[Schnell fertig ist der Staatsanwalt mit Strafanzeigen wegen polizeilicher Verbrechen!]",
     "stage": [
       {
         "id": 79,
-        "value": "hdr_text_stage_id__0079",
+        "value": "hdr_text_stage__0079",
         "order": "79.00000000000000000000"
       }
     ]
@@ -1021,12 +1021,12 @@
   "79": {
     "id": 79,
     "order": "79.00000000000000000000",
-    "hdr_id": "hdr_work_id__0079",
+    "hdr_id": "hdr_work__0079",
     "label": "[Tagesneuigkeiten.]",
     "stage": [
       {
         "id": 80,
-        "value": "hdr_text_stage_id__0080",
+        "value": "hdr_text_stage__0080",
         "order": "80.00000000000000000000"
       }
     ]
@@ -1034,12 +1034,12 @@
   "80": {
     "id": 80,
     "order": "80.00000000000000000000",
-    "hdr_id": "hdr_work_id__0080",
+    "hdr_id": "hdr_work__0080",
     "label": "[Hetze statt Beruhigung. Die sozialdemokratische Kampagne gegen die Polizei.]",
     "stage": [
       {
         "id": 81,
-        "value": "hdr_text_stage_id__0081",
+        "value": "hdr_text_stage__0081",
         "order": "81.00000000000000000000"
       }
     ]
@@ -1047,12 +1047,12 @@
   "81": {
     "id": 81,
     "order": "81.00000000000000000000",
-    "hdr_id": "hdr_work_id__0081",
+    "hdr_id": "hdr_work__0081",
     "label": "[Das abgelehnte Demissiongesuch Schobers.]",
     "stage": [
       {
         "id": 82,
-        "value": "hdr_text_stage_id__0082",
+        "value": "hdr_text_stage__0082",
         "order": "82.00000000000000000000"
       }
     ]
@@ -1060,12 +1060,12 @@
   "82": {
     "id": 82,
     "order": "82.00000000000000000000",
-    "hdr_id": "hdr_work_id__0082",
+    "hdr_id": "hdr_work__0082",
     "label": "[Ablehung des Demissionsgesuches des Präsidenten Schober.]",
     "stage": [
       {
         "id": 83,
-        "value": "hdr_text_stage_id__0083",
+        "value": "hdr_text_stage__0083",
         "order": "83.00000000000000000000"
       }
     ]
@@ -1073,12 +1073,12 @@
   "83": {
     "id": 83,
     "order": "83.00000000000000000000",
-    "hdr_id": "hdr_work_id__0083",
+    "hdr_id": "hdr_work__0083",
     "label": "[Weihburg-Bar [Werbung].]",
     "stage": [
       {
         "id": 84,
-        "value": "hdr_text_stage_id__0084",
+        "value": "hdr_text_stage__0084",
         "order": "84.00000000000000000000"
       }
     ]
@@ -1086,12 +1086,12 @@
   "84": {
     "id": 84,
     "order": "84.00000000000000000000",
-    "hdr_id": "hdr_work_id__0084",
+    "hdr_id": "hdr_work__0084",
     "label": "[Capua [Werbung].]",
     "stage": [
       {
         "id": 85,
-        "value": "hdr_text_stage_id__0085",
+        "value": "hdr_text_stage__0085",
         "order": "85.00000000000000000000"
       }
     ]
@@ -1099,12 +1099,12 @@
   "85": {
     "id": 85,
     "order": "85.00000000000000000000",
-    "hdr_id": "hdr_work_id__0085",
+    "hdr_id": "hdr_work__0085",
     "label": "[Femina [Werbung].]",
     "stage": [
       {
         "id": 86,
-        "value": "hdr_text_stage_id__0086",
+        "value": "hdr_text_stage__0086",
         "order": "86.00000000000000000000"
       }
     ]
@@ -1112,12 +1112,12 @@
   "86": {
     "id": 86,
     "order": "86.00000000000000000000",
-    "hdr_id": "hdr_work_id__0086",
+    "hdr_id": "hdr_work__0086",
     "label": "[Bisher 99 Tote.]",
     "stage": [
       {
         "id": 87,
-        "value": "hdr_text_stage_id__0087",
+        "value": "hdr_text_stage__0087",
         "order": "87.00000000000000000000"
       }
     ]
@@ -1125,12 +1125,12 @@
   "87": {
     "id": 87,
     "order": "87.00000000000000000000",
-    "hdr_id": "hdr_work_id__0087",
+    "hdr_id": "hdr_work__0087",
     "label": "[An das / Dreck Schwein / Karl Krauß [Brief]. ]",
     "stage": [
       {
         "id": 88,
-        "value": "hdr_text_stage_id__0088",
+        "value": "hdr_text_stage__0088",
         "order": "88.00000000000000000000"
       }
     ]
@@ -1138,12 +1138,12 @@
   "88": {
     "id": 88,
     "order": "88.00000000000000000000",
-    "hdr_id": "hdr_work_id__0088",
+    "hdr_id": "hdr_work__0088",
     "label": "[Verehrter Herr Kraus! [Brief]]",
     "stage": [
       {
         "id": 89,
-        "value": "hdr_text_stage_id__0089",
+        "value": "hdr_text_stage__0089",
         "order": "89.00000000000000000000"
       }
     ]
@@ -1151,12 +1151,12 @@
   "89": {
     "id": 89,
     "order": "89.00000000000000000000",
-    "hdr_id": "hdr_work_id__0089",
+    "hdr_id": "hdr_work__0089",
     "label": "[Der Obmann der Vereinigung der Konzeptsbeamten ... [Zeitungsartikel]]",
     "stage": [
       {
         "id": 90,
-        "value": "hdr_text_stage_id__0090",
+        "value": "hdr_text_stage__0090",
         "order": "90.00000000000000000000"
       }
     ]
@@ -1164,12 +1164,12 @@
   "90": {
     "id": 90,
     "order": "90.00000000000000000000",
-    "hdr_id": "hdr_work_id__0090",
+    "hdr_id": "hdr_work__0090",
     "label": "[Zuschrift eines Staatsbeamten: / Sehr geehrter Herr! [Brief]]",
     "stage": [
       {
         "id": 91,
-        "value": "hdr_text_stage_id__0091",
+        "value": "hdr_text_stage__0091",
         "order": "91.00000000000000000000"
       }
     ]
@@ -1177,12 +1177,12 @@
   "91": {
     "id": 91,
     "order": "91.00000000000000000000",
-    "hdr_id": "hdr_work_id__0091",
+    "hdr_id": "hdr_work__0091",
     "label": "[An den Polizeipräsidenten von Wien [Plakat vom 17. bis 19. September 1927].]",
     "stage": [
       {
         "id": 92,
-        "value": "hdr_text_stage_id__0092",
+        "value": "hdr_text_stage__0092",
         "order": "92.00000000000000000000"
       }
     ]
@@ -1190,12 +1190,12 @@
   "92": {
     "id": 92,
     "order": "92.00000000000000000000",
-    "hdr_id": "hdr_work_id__0092",
+    "hdr_id": "hdr_work__0092",
     "label": "[Einstellung des Strafverfahrens gegen Leon Sklarz und Siegfried Neuhöfer.]",
     "stage": [
       {
         "id": 93,
-        "value": "hdr_text_stage_id__0093",
+        "value": "hdr_text_stage__0093",
         "order": "93.00000000000000000000"
       }
     ]

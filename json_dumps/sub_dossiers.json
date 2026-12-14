@@ -2,12 +2,243 @@
   "1": {
     "id": 1,
     "order": "1.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier_id__0001",
+    "hdr_id": "hdr_sub_dossier__0001",
     "label": "f766_set",
     "description_en": "published issue of \"Die Fackel\"",
     "sub_dossier_next": [],
     "sub_dossier_later": [],
-    "carriers": [],
+    "carriers": [
+      {
+        "id": 620,
+        "value": "hdr_carrier__0620",
+        "order": "621.00000000000000000000"
+      },
+      {
+        "id": 621,
+        "value": "hdr_carrier__0621",
+        "order": "622.00000000000000000000"
+      },
+      {
+        "id": 622,
+        "value": "hdr_carrier__0622",
+        "order": "623.00000000000000000000"
+      },
+      {
+        "id": 623,
+        "value": "hdr_carrier__0623",
+        "order": "624.00000000000000000000"
+      },
+      {
+        "id": 624,
+        "value": "hdr_carrier__0624",
+        "order": "625.00000000000000000000"
+      },
+      {
+        "id": 625,
+        "value": "hdr_carrier__0625",
+        "order": "626.00000000000000000000"
+      },
+      {
+        "id": 626,
+        "value": "hdr_carrier__0626",
+        "order": "627.00000000000000000000"
+      },
+      {
+        "id": 627,
+        "value": "hdr_carrier__0627",
+        "order": "628.00000000000000000000"
+      },
+      {
+        "id": 628,
+        "value": "hdr_carrier__0628",
+        "order": "629.00000000000000000000"
+      },
+      {
+        "id": 629,
+        "value": "hdr_carrier__0629",
+        "order": "630.00000000000000000000"
+      },
+      {
+        "id": 630,
+        "value": "hdr_carrier__0630",
+        "order": "631.00000000000000000000"
+      },
+      {
+        "id": 631,
+        "value": "hdr_carrier__0631",
+        "order": "632.00000000000000000000"
+      },
+      {
+        "id": 632,
+        "value": "hdr_carrier__0632",
+        "order": "633.00000000000000000000"
+      },
+      {
+        "id": 633,
+        "value": "hdr_carrier__0633",
+        "order": "634.00000000000000000000"
+      },
+      {
+        "id": 634,
+        "value": "hdr_carrier__0634",
+        "order": "635.00000000000000000000"
+      },
+      {
+        "id": 635,
+        "value": "hdr_carrier__0635",
+        "order": "636.00000000000000000000"
+      },
+      {
+        "id": 636,
+        "value": "hdr_carrier__0636",
+        "order": "637.00000000000000000000"
+      },
+      {
+        "id": 637,
+        "value": "hdr_carrier__0637",
+        "order": "638.00000000000000000000"
+      },
+      {
+        "id": 638,
+        "value": "hdr_carrier__0638",
+        "order": "639.00000000000000000000"
+      },
+      {
+        "id": 639,
+        "value": "hdr_carrier__0639",
+        "order": "640.00000000000000000000"
+      },
+      {
+        "id": 640,
+        "value": "hdr_carrier__0640",
+        "order": "641.00000000000000000000"
+      },
+      {
+        "id": 641,
+        "value": "hdr_carrier__0641",
+        "order": "642.00000000000000000000"
+      },
+      {
+        "id": 642,
+        "value": "hdr_carrier__0642",
+        "order": "643.00000000000000000000"
+      },
+      {
+        "id": 643,
+        "value": "hdr_carrier__0643",
+        "order": "644.00000000000000000000"
+      },
+      {
+        "id": 644,
+        "value": "hdr_carrier__0644",
+        "order": "645.00000000000000000000"
+      },
+      {
+        "id": 645,
+        "value": "hdr_carrier__0645",
+        "order": "646.00000000000000000000"
+      },
+      {
+        "id": 646,
+        "value": "hdr_carrier__0646",
+        "order": "647.00000000000000000000"
+      },
+      {
+        "id": 647,
+        "value": "hdr_carrier__0647",
+        "order": "648.00000000000000000000"
+      },
+      {
+        "id": 648,
+        "value": "hdr_carrier__0648",
+        "order": "649.00000000000000000000"
+      },
+      {
+        "id": 649,
+        "value": "hdr_carrier__0649",
+        "order": "650.00000000000000000000"
+      },
+      {
+        "id": 650,
+        "value": "hdr_carrier__0650",
+        "order": "651.00000000000000000000"
+      },
+      {
+        "id": 651,
+        "value": "hdr_carrier__0651",
+        "order": "652.00000000000000000000"
+      },
+      {
+        "id": 652,
+        "value": "hdr_carrier__0652",
+        "order": "653.00000000000000000000"
+      },
+      {
+        "id": 653,
+        "value": "hdr_carrier__0653",
+        "order": "654.00000000000000000000"
+      },
+      {
+        "id": 654,
+        "value": "hdr_carrier__0654",
+        "order": "655.00000000000000000000"
+      },
+      {
+        "id": 655,
+        "value": "hdr_carrier__0655",
+        "order": "656.00000000000000000000"
+      },
+      {
+        "id": 656,
+        "value": "hdr_carrier__0656",
+        "order": "657.00000000000000000000"
+      },
+      {
+        "id": 657,
+        "value": "hdr_carrier__0657",
+        "order": "658.00000000000000000000"
+      },
+      {
+        "id": 658,
+        "value": "hdr_carrier__0658",
+        "order": "659.00000000000000000000"
+      },
+      {
+        "id": 659,
+        "value": "hdr_carrier__0659",
+        "order": "660.00000000000000000000"
+      },
+      {
+        "id": 660,
+        "value": "hdr_carrier__0660",
+        "order": "661.00000000000000000000"
+      },
+      {
+        "id": 661,
+        "value": "hdr_carrier__0661",
+        "order": "662.00000000000000000000"
+      },
+      {
+        "id": 662,
+        "value": "hdr_carrier__0662",
+        "order": "663.00000000000000000000"
+      },
+      {
+        "id": 663,
+        "value": "hdr_carrier__0663",
+        "order": "664.00000000000000000000"
+      },
+      {
+        "id": 664,
+        "value": "hdr_carrier__0664",
+        "order": "665.00000000000000000000"
+      },
+      {
+        "id": 665,
+        "value": "hdr_carrier__0665",
+        "order": "666.00000000000000000000"
+      }
+    ],
     "stages": [],
     "sub_dossier_sometime_later": [],
     "sub_dossier_group_en": {
@@ -28,12 +259,17 @@
       "id": 24561,
       "value": "Publizierte Textstufe von „Der Hort der Republik“",
       "color": "darker-red"
+    },
+    "carrier_order": {
+      "id": 25864,
+      "value": "yes",
+      "color": "orange"
     }
   },
   "2": {
     "id": 2,
     "order": "2.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier_id__0002",
+    "hdr_id": "hdr_sub_dossier__0002",
     "label": "1st_qm_onb",
     "description_en": "first carriers of the quotation montage",
     "sub_dossier_next": [],
@@ -41,487 +277,487 @@
     "carriers": [
       {
         "id": 5,
-        "value": "hdr_carrier_id__0005",
+        "value": "hdr_carrier__0005",
         "order": "5.00000000000000000000"
       },
       {
         "id": 6,
-        "value": "hdr_carrier_id__0006",
+        "value": "hdr_carrier__0006",
         "order": "6.00000000000000000000"
       },
       {
         "id": 8,
-        "value": "hdr_carrier_id__0008",
+        "value": "hdr_carrier__0008",
         "order": "8.00000000000000000000"
       },
       {
         "id": 9,
-        "value": "hdr_carrier_id__0009",
+        "value": "hdr_carrier__0009",
         "order": "9.00000000000000000000"
       },
       {
         "id": 10,
-        "value": "hdr_carrier_id__0010",
+        "value": "hdr_carrier__0010",
         "order": "10.00000000000000000000"
       },
       {
         "id": 11,
-        "value": "hdr_carrier_id__0011",
+        "value": "hdr_carrier__0011",
         "order": "11.00000000000000000000"
       },
       {
         "id": 12,
-        "value": "hdr_carrier_id__0012",
+        "value": "hdr_carrier__0012",
         "order": "12.00000000000000000000"
       },
       {
         "id": 13,
-        "value": "hdr_carrier_id__0013",
+        "value": "hdr_carrier__0013",
         "order": "13.00000000000000000000"
       },
       {
         "id": 14,
-        "value": "hdr_carrier_id__0014",
+        "value": "hdr_carrier__0014",
         "order": "14.00000000000000000000"
       },
       {
         "id": 15,
-        "value": "hdr_carrier_id__0015",
+        "value": "hdr_carrier__0015",
         "order": "15.00000000000000000000"
       },
       {
         "id": 16,
-        "value": "hdr_carrier_id__0016",
+        "value": "hdr_carrier__0016",
         "order": "16.00000000000000000000"
       },
       {
         "id": 17,
-        "value": "hdr_carrier_id__0017",
+        "value": "hdr_carrier__0017",
         "order": "17.00000000000000000000"
       },
       {
         "id": 18,
-        "value": "hdr_carrier_id__0018",
+        "value": "hdr_carrier__0018",
         "order": "18.00000000000000000000"
       },
       {
         "id": 19,
-        "value": "hdr_carrier_id__0019",
+        "value": "hdr_carrier__0019",
         "order": "19.00000000000000000000"
       },
       {
         "id": 20,
-        "value": "hdr_carrier_id__0020",
+        "value": "hdr_carrier__0020",
         "order": "20.00000000000000000000"
       },
       {
         "id": 21,
-        "value": "hdr_carrier_id__0021",
+        "value": "hdr_carrier__0021",
         "order": "21.00000000000000000000"
       },
       {
         "id": 22,
-        "value": "hdr_carrier_id__0022",
+        "value": "hdr_carrier__0022",
         "order": "22.00000000000000000000"
       },
       {
         "id": 23,
-        "value": "hdr_carrier_id__0023",
+        "value": "hdr_carrier__0023",
         "order": "23.00000000000000000000"
       },
       {
         "id": 24,
-        "value": "hdr_carrier_id__0024",
+        "value": "hdr_carrier__0024",
         "order": "24.00000000000000000000"
       },
       {
         "id": 25,
-        "value": "hdr_carrier_id__0025",
+        "value": "hdr_carrier__0025",
         "order": "25.00000000000000000000"
       },
       {
         "id": 26,
-        "value": "hdr_carrier_id__0026",
+        "value": "hdr_carrier__0026",
         "order": "26.00000000000000000000"
       },
       {
         "id": 27,
-        "value": "hdr_carrier_id__0027",
+        "value": "hdr_carrier__0027",
         "order": "27.00000000000000000000"
       },
       {
         "id": 28,
-        "value": "hdr_carrier_id__0028",
+        "value": "hdr_carrier__0028",
         "order": "28.00000000000000000000"
       },
       {
         "id": 29,
-        "value": "hdr_carrier_id__0029",
+        "value": "hdr_carrier__0029",
         "order": "29.00000000000000000000"
       },
       {
         "id": 30,
-        "value": "hdr_carrier_id__0030",
+        "value": "hdr_carrier__0030",
         "order": "30.00000000000000000000"
       },
       {
         "id": 31,
-        "value": "hdr_carrier_id__0031",
+        "value": "hdr_carrier__0031",
         "order": "31.00000000000000000000"
       },
       {
         "id": 32,
-        "value": "hdr_carrier_id__0032",
+        "value": "hdr_carrier__0032",
         "order": "32.00000000000000000000"
       },
       {
         "id": 33,
-        "value": "hdr_carrier_id__0033",
+        "value": "hdr_carrier__0033",
         "order": "33.00000000000000000000"
       },
       {
         "id": 34,
-        "value": "hdr_carrier_id__0034",
+        "value": "hdr_carrier__0034",
         "order": "34.00000000000000000000"
       },
       {
         "id": 35,
-        "value": "hdr_carrier_id__0035",
+        "value": "hdr_carrier__0035",
         "order": "35.00000000000000000000"
       },
       {
         "id": 36,
-        "value": "hdr_carrier_id__0036",
+        "value": "hdr_carrier__0036",
         "order": "36.00000000000000000000"
       },
       {
         "id": 37,
-        "value": "hdr_carrier_id__0037",
+        "value": "hdr_carrier__0037",
         "order": "37.00000000000000000000"
       },
       {
         "id": 38,
-        "value": "hdr_carrier_id__0038",
+        "value": "hdr_carrier__0038",
         "order": "38.00000000000000000000"
       },
       {
         "id": 39,
-        "value": "hdr_carrier_id__0039",
+        "value": "hdr_carrier__0039",
         "order": "39.00000000000000000000"
       },
       {
         "id": 40,
-        "value": "hdr_carrier_id__0040",
+        "value": "hdr_carrier__0040",
         "order": "40.00000000000000000000"
       },
       {
         "id": 41,
-        "value": "hdr_carrier_id__0041",
+        "value": "hdr_carrier__0041",
         "order": "41.00000000000000000000"
       },
       {
         "id": 42,
-        "value": "hdr_carrier_id__0042",
+        "value": "hdr_carrier__0042",
         "order": "42.00000000000000000000"
       },
       {
         "id": 43,
-        "value": "hdr_carrier_id__0043",
+        "value": "hdr_carrier__0043",
         "order": "43.00000000000000000000"
       },
       {
         "id": 44,
-        "value": "hdr_carrier_id__0044",
+        "value": "hdr_carrier__0044",
         "order": "44.00000000000000000000"
       },
       {
         "id": 45,
-        "value": "hdr_carrier_id__0045",
+        "value": "hdr_carrier__0045",
         "order": "45.00000000000000000000"
       },
       {
         "id": 46,
-        "value": "hdr_carrier_id__0046",
+        "value": "hdr_carrier__0046",
         "order": "46.00000000000000000000"
       },
       {
         "id": 47,
-        "value": "hdr_carrier_id__0047",
+        "value": "hdr_carrier__0047",
         "order": "47.00000000000000000000"
       },
       {
         "id": 48,
-        "value": "hdr_carrier_id__0048",
+        "value": "hdr_carrier__0048",
         "order": "48.00000000000000000000"
       },
       {
         "id": 49,
-        "value": "hdr_carrier_id__0049",
+        "value": "hdr_carrier__0049",
         "order": "49.00000000000000000000"
       },
       {
         "id": 50,
-        "value": "hdr_carrier_id__0050",
+        "value": "hdr_carrier__0050",
         "order": "50.00000000000000000000"
       },
       {
         "id": 51,
-        "value": "hdr_carrier_id__0051",
+        "value": "hdr_carrier__0051",
         "order": "51.00000000000000000000"
       },
       {
         "id": 52,
-        "value": "hdr_carrier_id__0052",
+        "value": "hdr_carrier__0052",
         "order": "52.00000000000000000000"
       },
       {
         "id": 53,
-        "value": "hdr_carrier_id__0053",
+        "value": "hdr_carrier__0053",
         "order": "53.00000000000000000000"
       },
       {
         "id": 54,
-        "value": "hdr_carrier_id__0054",
+        "value": "hdr_carrier__0054",
         "order": "54.00000000000000000000"
       },
       {
         "id": 55,
-        "value": "hdr_carrier_id__0055",
+        "value": "hdr_carrier__0055",
         "order": "55.00000000000000000000"
       },
       {
         "id": 56,
-        "value": "hdr_carrier_id__0056",
+        "value": "hdr_carrier__0056",
         "order": "56.00000000000000000000"
       },
       {
         "id": 57,
-        "value": "hdr_carrier_id__0057",
+        "value": "hdr_carrier__0057",
         "order": "57.00000000000000000000"
       },
       {
         "id": 58,
-        "value": "hdr_carrier_id__0058",
+        "value": "hdr_carrier__0058",
         "order": "58.00000000000000000000"
       },
       {
         "id": 59,
-        "value": "hdr_carrier_id__0059",
+        "value": "hdr_carrier__0059",
         "order": "59.00000000000000000000"
       },
       {
         "id": 60,
-        "value": "hdr_carrier_id__0060",
+        "value": "hdr_carrier__0060",
         "order": "60.00000000000000000000"
       },
       {
         "id": 61,
-        "value": "hdr_carrier_id__0061",
+        "value": "hdr_carrier__0061",
         "order": "61.00000000000000000000"
       },
       {
         "id": 62,
-        "value": "hdr_carrier_id__0062",
+        "value": "hdr_carrier__0062",
         "order": "62.00000000000000000000"
       },
       {
         "id": 63,
-        "value": "hdr_carrier_id__0063",
+        "value": "hdr_carrier__0063",
         "order": "63.00000000000000000000"
       },
       {
         "id": 64,
-        "value": "hdr_carrier_id__0064",
+        "value": "hdr_carrier__0064",
         "order": "64.00000000000000000000"
       },
       {
         "id": 65,
-        "value": "hdr_carrier_id__0065",
+        "value": "hdr_carrier__0065",
         "order": "65.00000000000000000000"
       },
       {
         "id": 66,
-        "value": "hdr_carrier_id__0066",
+        "value": "hdr_carrier__0066",
         "order": "66.00000000000000000000"
       },
       {
         "id": 67,
-        "value": "hdr_carrier_id__0067",
+        "value": "hdr_carrier__0067",
         "order": "67.00000000000000000000"
       },
       {
         "id": 68,
-        "value": "hdr_carrier_id__0068",
+        "value": "hdr_carrier__0068",
         "order": "68.00000000000000000000"
       },
       {
         "id": 69,
-        "value": "hdr_carrier_id__0069",
+        "value": "hdr_carrier__0069",
         "order": "69.00000000000000000000"
       },
       {
         "id": 70,
-        "value": "hdr_carrier_id__0070",
+        "value": "hdr_carrier__0070",
         "order": "70.00000000000000000000"
       },
       {
         "id": 71,
-        "value": "hdr_carrier_id__0071",
+        "value": "hdr_carrier__0071",
         "order": "71.00000000000000000000"
       },
       {
         "id": 72,
-        "value": "hdr_carrier_id__0072",
+        "value": "hdr_carrier__0072",
         "order": "72.00000000000000000000"
       },
       {
         "id": 73,
-        "value": "hdr_carrier_id__0073",
+        "value": "hdr_carrier__0073",
         "order": "73.00000000000000000000"
       },
       {
         "id": 74,
-        "value": "hdr_carrier_id__0074",
+        "value": "hdr_carrier__0074",
         "order": "74.00000000000000000000"
       },
       {
         "id": 75,
-        "value": "hdr_carrier_id__0075",
+        "value": "hdr_carrier__0075",
         "order": "75.00000000000000000000"
       },
       {
         "id": 76,
-        "value": "hdr_carrier_id__0076",
+        "value": "hdr_carrier__0076",
         "order": "76.00000000000000000000"
       },
       {
         "id": 77,
-        "value": "hdr_carrier_id__0077",
+        "value": "hdr_carrier__0077",
         "order": "77.00000000000000000000"
       },
       {
         "id": 78,
-        "value": "hdr_carrier_id__0078",
+        "value": "hdr_carrier__0078",
         "order": "78.00000000000000000000"
       },
       {
         "id": 79,
-        "value": "hdr_carrier_id__0079",
+        "value": "hdr_carrier__0079",
         "order": "79.00000000000000000000"
       },
       {
         "id": 80,
-        "value": "hdr_carrier_id__0080",
+        "value": "hdr_carrier__0080",
         "order": "80.00000000000000000000"
       },
       {
         "id": 81,
-        "value": "hdr_carrier_id__0081",
+        "value": "hdr_carrier__0081",
         "order": "81.00000000000000000000"
       },
       {
         "id": 82,
-        "value": "hdr_carrier_id__0082",
+        "value": "hdr_carrier__0082",
         "order": "82.00000000000000000000"
       },
       {
         "id": 83,
-        "value": "hdr_carrier_id__0083",
+        "value": "hdr_carrier__0083",
         "order": "83.00000000000000000000"
       },
       {
         "id": 84,
-        "value": "hdr_carrier_id__0084",
+        "value": "hdr_carrier__0084",
         "order": "84.00000000000000000000"
       },
       {
         "id": 85,
-        "value": "hdr_carrier_id__0085",
+        "value": "hdr_carrier__0085",
         "order": "85.00000000000000000000"
       },
       {
         "id": 86,
-        "value": "hdr_carrier_id__0086",
+        "value": "hdr_carrier__0086",
         "order": "86.00000000000000000000"
       },
       {
         "id": 87,
-        "value": "hdr_carrier_id__0087",
+        "value": "hdr_carrier__0087",
         "order": "87.00000000000000000000"
       },
       {
         "id": 88,
-        "value": "hdr_carrier_id__0088",
+        "value": "hdr_carrier__0088",
         "order": "88.00000000000000000000"
       },
       {
         "id": 89,
-        "value": "hdr_carrier_id__0089",
+        "value": "hdr_carrier__0089",
         "order": "89.00000000000000000000"
       },
       {
         "id": 90,
-        "value": "hdr_carrier_id__0090",
+        "value": "hdr_carrier__0090",
         "order": "90.00000000000000000000"
       },
       {
         "id": 91,
-        "value": "hdr_carrier_id__0091",
+        "value": "hdr_carrier__0091",
         "order": "91.00000000000000000000"
       },
       {
         "id": 92,
-        "value": "hdr_carrier_id__0092",
+        "value": "hdr_carrier__0092",
         "order": "92.00000000000000000000"
       },
       {
         "id": 93,
-        "value": "hdr_carrier_id__0093",
+        "value": "hdr_carrier__0093",
         "order": "93.00000000000000000000"
       },
       {
         "id": 94,
-        "value": "hdr_carrier_id__0094",
+        "value": "hdr_carrier__0094",
         "order": "94.00000000000000000000"
       },
       {
         "id": 95,
-        "value": "hdr_carrier_id__0095",
+        "value": "hdr_carrier__0095",
         "order": "95.00000000000000000000"
       },
       {
         "id": 96,
-        "value": "hdr_carrier_id__0096",
+        "value": "hdr_carrier__0096",
         "order": "96.00000000000000000000"
       },
       {
         "id": 97,
-        "value": "hdr_carrier_id__0097",
+        "value": "hdr_carrier__0097",
         "order": "97.00000000000000000000"
       },
       {
         "id": 98,
-        "value": "hdr_carrier_id__0098",
+        "value": "hdr_carrier__0098",
         "order": "98.00000000000000000000"
       },
       {
         "id": 99,
-        "value": "hdr_carrier_id__0099",
+        "value": "hdr_carrier__0099",
         "order": "99.00000000000000000000"
       },
       {
         "id": 100,
-        "value": "hdr_carrier_id__0100",
+        "value": "hdr_carrier__0100",
         "order": "100.00000000000000000000"
       },
       {
         "id": 101,
-        "value": "hdr_carrier_id__0101",
+        "value": "hdr_carrier__0101",
         "order": "101.00000000000000000000"
       },
       {
         "id": 205,
-        "value": "hdr_carrier_id__0205",
+        "value": "hdr_carrier__0205",
         "order": "205.00000000000000000000"
       }
     ],
@@ -529,7 +765,7 @@
     "sub_dossier_sometime_later": [
       {
         "id": 1,
-        "value": "hdr_sub_dossier_id__0001",
+        "value": "hdr_sub_dossier__0001",
         "order": "1.00000000000000000000"
       }
     ],
@@ -551,17 +787,274 @@
       "id": 24560,
       "value": "Avant-texte von „Der Hort der Republik“",
       "color": "light-brown"
+    },
+    "carrier_order": {
+      "id": 25865,
+      "value": "partial",
+      "color": "light-blue"
     }
   },
   "3": {
     "id": 3,
     "order": "3.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier_id__0003",
+    "hdr_id": "hdr_sub_dossier__0003",
     "label": "1st_ct_onb",
     "description_en": "first carriers of the continuous text, manuscript",
-    "sub_dossier_next": [],
+    "sub_dossier_next": [
+      {
+        "id": 5,
+        "value": "hdr_sub_dossier__0005",
+        "order": "5.00000000000000000000"
+      }
+    ],
     "sub_dossier_later": [],
-    "carriers": [],
+    "carriers": [
+      {
+        "id": 218,
+        "value": "hdr_carrier__0218",
+        "order": "218.00000000000000000000"
+      },
+      {
+        "id": 219,
+        "value": "hdr_carrier__0219",
+        "order": "219.00000000000000000000"
+      },
+      {
+        "id": 220,
+        "value": "hdr_carrier__0220",
+        "order": "220.00000000000000000000"
+      },
+      {
+        "id": 221,
+        "value": "hdr_carrier__0221",
+        "order": "221.00000000000000000000"
+      },
+      {
+        "id": 222,
+        "value": "hdr_carrier__0222",
+        "order": "222.00000000000000000000"
+      },
+      {
+        "id": 223,
+        "value": "hdr_carrier__0223",
+        "order": "223.00000000000000000000"
+      },
+      {
+        "id": 224,
+        "value": "hdr_carrier__0224",
+        "order": "224.00000000000000000000"
+      },
+      {
+        "id": 225,
+        "value": "hdr_carrier__0225",
+        "order": "225.00000000000000000000"
+      },
+      {
+        "id": 226,
+        "value": "hdr_carrier__0226",
+        "order": "226.00000000000000000000"
+      },
+      {
+        "id": 227,
+        "value": "hdr_carrier__0227",
+        "order": "227.00000000000000000000"
+      },
+      {
+        "id": 228,
+        "value": "hdr_carrier__0228",
+        "order": "228.00000000000000000000"
+      },
+      {
+        "id": 229,
+        "value": "hdr_carrier__0229",
+        "order": "229.00000000000000000000"
+      },
+      {
+        "id": 230,
+        "value": "hdr_carrier__0230",
+        "order": "230.00000000000000000000"
+      },
+      {
+        "id": 231,
+        "value": "hdr_carrier__0231",
+        "order": "231.00000000000000000000"
+      },
+      {
+        "id": 232,
+        "value": "hdr_carrier__0232",
+        "order": "232.00000000000000000000"
+      },
+      {
+        "id": 233,
+        "value": "hdr_carrier__0233",
+        "order": "233.00000000000000000000"
+      },
+      {
+        "id": 234,
+        "value": "hdr_carrier__0234",
+        "order": "234.00000000000000000000"
+      },
+      {
+        "id": 235,
+        "value": "hdr_carrier__0235",
+        "order": "235.00000000000000000000"
+      },
+      {
+        "id": 236,
+        "value": "hdr_carrier__0236",
+        "order": "236.00000000000000000000"
+      },
+      {
+        "id": 237,
+        "value": "hdr_carrier__0237",
+        "order": "237.00000000000000000000"
+      },
+      {
+        "id": 238,
+        "value": "hdr_carrier__0238",
+        "order": "238.00000000000000000000"
+      },
+      {
+        "id": 239,
+        "value": "hdr_carrier__0239",
+        "order": "239.00000000000000000000"
+      },
+      {
+        "id": 240,
+        "value": "hdr_carrier__0240",
+        "order": "240.00000000000000000000"
+      },
+      {
+        "id": 241,
+        "value": "hdr_carrier__0241",
+        "order": "241.00000000000000000000"
+      },
+      {
+        "id": 242,
+        "value": "hdr_carrier__0242",
+        "order": "242.00000000000000000000"
+      },
+      {
+        "id": 243,
+        "value": "hdr_carrier__0243",
+        "order": "243.00000000000000000000"
+      },
+      {
+        "id": 244,
+        "value": "hdr_carrier__0244",
+        "order": "244.00000000000000000000"
+      },
+      {
+        "id": 245,
+        "value": "hdr_carrier__0245",
+        "order": "245.00000000000000000000"
+      },
+      {
+        "id": 246,
+        "value": "hdr_carrier__0246",
+        "order": "246.00000000000000000000"
+      },
+      {
+        "id": 247,
+        "value": "hdr_carrier__0247",
+        "order": "247.00000000000000000000"
+      },
+      {
+        "id": 248,
+        "value": "hdr_carrier__0248",
+        "order": "248.00000000000000000000"
+      },
+      {
+        "id": 249,
+        "value": "hdr_carrier__0249",
+        "order": "249.00000000000000000000"
+      },
+      {
+        "id": 250,
+        "value": "hdr_carrier__0250",
+        "order": "250.00000000000000000000"
+      },
+      {
+        "id": 251,
+        "value": "hdr_carrier__0251",
+        "order": "251.00000000000000000000"
+      },
+      {
+        "id": 252,
+        "value": "hdr_carrier__0252",
+        "order": "252.00000000000000000000"
+      },
+      {
+        "id": 253,
+        "value": "hdr_carrier__0253",
+        "order": "253.00000000000000000000"
+      },
+      {
+        "id": 254,
+        "value": "hdr_carrier__0254",
+        "order": "254.00000000000000000000"
+      },
+      {
+        "id": 255,
+        "value": "hdr_carrier__0255",
+        "order": "255.00000000000000000000"
+      },
+      {
+        "id": 256,
+        "value": "hdr_carrier__0256",
+        "order": "256.00000000000000000000"
+      },
+      {
+        "id": 257,
+        "value": "hdr_carrier__0257",
+        "order": "257.00000000000000000000"
+      },
+      {
+        "id": 258,
+        "value": "hdr_carrier__0258",
+        "order": "258.00000000000000000000"
+      },
+      {
+        "id": 259,
+        "value": "hdr_carrier__0259",
+        "order": "259.00000000000000000000"
+      },
+      {
+        "id": 260,
+        "value": "hdr_carrier__0260",
+        "order": "260.00000000000000000000"
+      },
+      {
+        "id": 261,
+        "value": "hdr_carrier__0261",
+        "order": "261.00000000000000000000"
+      },
+      {
+        "id": 262,
+        "value": "hdr_carrier__0262",
+        "order": "262.00000000000000000000"
+      },
+      {
+        "id": 263,
+        "value": "hdr_carrier__0263",
+        "order": "263.00000000000000000000"
+      },
+      {
+        "id": 264,
+        "value": "hdr_carrier__0264",
+        "order": "264.00000000000000000000"
+      },
+      {
+        "id": 265,
+        "value": "hdr_carrier__0265",
+        "order": "265.00000000000000000000"
+      },
+      {
+        "id": 266,
+        "value": "hdr_carrier__0266",
+        "order": "266.00000000000000000000"
+      }
+    ],
     "stages": [],
     "sub_dossier_sometime_later": [],
     "sub_dossier_group_en": {
@@ -582,490 +1075,501 @@
       "id": 24560,
       "value": "Avant-texte von „Der Hort der Republik“",
       "color": "light-brown"
+    },
+    "carrier_order": {
+      "id": 25864,
+      "value": "yes",
+      "color": "orange"
     }
   },
   "4": {
     "id": 4,
     "order": "4.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier_id__0004",
+    "hdr_id": "hdr_sub_dossier__0004",
     "label": "src_newsp",
     "description_en": "newspapers as sources for \"Der Hort der Republik\"",
-    "sub_dossier_next": [],
+    "sub_dossier_next": [
+      {
+        "id": 2,
+        "value": "hdr_sub_dossier__0002",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "sub_dossier_later": [],
     "carriers": [
       {
         "id": 666,
-        "value": "hdr_carrier_id__0666",
+        "value": "hdr_carrier__0666",
         "order": "667.00000000000000000000"
       },
       {
         "id": 667,
-        "value": "hdr_carrier_id__0667",
+        "value": "hdr_carrier__0667",
         "order": "668.00000000000000000000"
       },
       {
         "id": 668,
-        "value": "hdr_carrier_id__0668",
+        "value": "hdr_carrier__0668",
         "order": "669.00000000000000000000"
       },
       {
         "id": 669,
-        "value": "hdr_carrier_id__0669",
+        "value": "hdr_carrier__0669",
         "order": "670.00000000000000000000"
       },
       {
         "id": 670,
-        "value": "hdr_carrier_id__0670",
+        "value": "hdr_carrier__0670",
         "order": "671.00000000000000000000"
       },
       {
         "id": 671,
-        "value": "hdr_carrier_id__0671",
+        "value": "hdr_carrier__0671",
         "order": "672.00000000000000000000"
       },
       {
         "id": 672,
-        "value": "hdr_carrier_id__0672",
+        "value": "hdr_carrier__0672",
         "order": "673.00000000000000000000"
       },
       {
         "id": 673,
-        "value": "hdr_carrier_id__0673",
+        "value": "hdr_carrier__0673",
         "order": "674.00000000000000000000"
       },
       {
         "id": 674,
-        "value": "hdr_carrier_id__0674",
+        "value": "hdr_carrier__0674",
         "order": "675.00000000000000000000"
       },
       {
         "id": 675,
-        "value": "hdr_carrier_id__0675",
+        "value": "hdr_carrier__0675",
         "order": "676.00000000000000000000"
       },
       {
         "id": 676,
-        "value": "hdr_carrier_id__0676",
+        "value": "hdr_carrier__0676",
         "order": "677.00000000000000000000"
       },
       {
         "id": 677,
-        "value": "hdr_carrier_id__0677",
+        "value": "hdr_carrier__0677",
         "order": "678.00000000000000000000"
       },
       {
         "id": 678,
-        "value": "hdr_carrier_id__0678",
+        "value": "hdr_carrier__0678",
         "order": "679.00000000000000000000"
       },
       {
         "id": 679,
-        "value": "hdr_carrier_id__0679",
+        "value": "hdr_carrier__0679",
         "order": "680.00000000000000000000"
       },
       {
         "id": 680,
-        "value": "hdr_carrier_id__0680",
+        "value": "hdr_carrier__0680",
         "order": "681.00000000000000000000"
       },
       {
         "id": 681,
-        "value": "hdr_carrier_id__0681",
+        "value": "hdr_carrier__0681",
         "order": "682.00000000000000000000"
       },
       {
         "id": 682,
-        "value": "hdr_carrier_id__0682",
+        "value": "hdr_carrier__0682",
         "order": "683.00000000000000000000"
       },
       {
         "id": 683,
-        "value": "hdr_carrier_id__0683",
+        "value": "hdr_carrier__0683",
         "order": "684.00000000000000000000"
       },
       {
         "id": 684,
-        "value": "hdr_carrier_id__0684",
+        "value": "hdr_carrier__0684",
         "order": "685.00000000000000000000"
       },
       {
         "id": 685,
-        "value": "hdr_carrier_id__0685",
+        "value": "hdr_carrier__0685",
         "order": "686.00000000000000000000"
       },
       {
         "id": 686,
-        "value": "hdr_carrier_id__0686",
+        "value": "hdr_carrier__0686",
         "order": "687.00000000000000000000"
       },
       {
         "id": 687,
-        "value": "hdr_carrier_id__0687",
+        "value": "hdr_carrier__0687",
         "order": "688.00000000000000000000"
       },
       {
         "id": 688,
-        "value": "hdr_carrier_id__0688",
+        "value": "hdr_carrier__0688",
         "order": "689.00000000000000000000"
       },
       {
         "id": 689,
-        "value": "hdr_carrier_id__0689",
+        "value": "hdr_carrier__0689",
         "order": "690.00000000000000000000"
       },
       {
         "id": 690,
-        "value": "hdr_carrier_id__0690",
+        "value": "hdr_carrier__0690",
         "order": "691.00000000000000000000"
       },
       {
         "id": 691,
-        "value": "hdr_carrier_id__0691",
+        "value": "hdr_carrier__0691",
         "order": "692.00000000000000000000"
       },
       {
         "id": 692,
-        "value": "hdr_carrier_id__0692",
+        "value": "hdr_carrier__0692",
         "order": "693.00000000000000000000"
       },
       {
         "id": 693,
-        "value": "hdr_carrier_id__0693",
+        "value": "hdr_carrier__0693",
         "order": "694.00000000000000000000"
       },
       {
         "id": 694,
-        "value": "hdr_carrier_id__0694",
+        "value": "hdr_carrier__0694",
         "order": "695.00000000000000000000"
       },
       {
         "id": 695,
-        "value": "hdr_carrier_id__0695",
+        "value": "hdr_carrier__0695",
         "order": "696.00000000000000000000"
       },
       {
         "id": 696,
-        "value": "hdr_carrier_id__0696",
+        "value": "hdr_carrier__0696",
         "order": "697.00000000000000000000"
       },
       {
         "id": 697,
-        "value": "hdr_carrier_id__0697",
+        "value": "hdr_carrier__0697",
         "order": "698.00000000000000000000"
       },
       {
         "id": 698,
-        "value": "hdr_carrier_id__0698",
+        "value": "hdr_carrier__0698",
         "order": "699.00000000000000000000"
       },
       {
         "id": 699,
-        "value": "hdr_carrier_id__0699",
+        "value": "hdr_carrier__0699",
         "order": "700.00000000000000000000"
       },
       {
         "id": 700,
-        "value": "hdr_carrier_id__0700",
+        "value": "hdr_carrier__0700",
         "order": "701.00000000000000000000"
       },
       {
         "id": 701,
-        "value": "hdr_carrier_id__0701",
+        "value": "hdr_carrier__0701",
         "order": "702.00000000000000000000"
       },
       {
         "id": 702,
-        "value": "hdr_carrier_id__0702",
+        "value": "hdr_carrier__0702",
         "order": "703.00000000000000000000"
       },
       {
         "id": 703,
-        "value": "hdr_carrier_id__0703",
+        "value": "hdr_carrier__0703",
         "order": "704.00000000000000000000"
       },
       {
         "id": 704,
-        "value": "hdr_carrier_id__0704",
+        "value": "hdr_carrier__0704",
         "order": "705.00000000000000000000"
       },
       {
         "id": 705,
-        "value": "hdr_carrier_id__0705",
+        "value": "hdr_carrier__0705",
         "order": "706.00000000000000000000"
       },
       {
         "id": 706,
-        "value": "hdr_carrier_id__0706",
+        "value": "hdr_carrier__0706",
         "order": "707.00000000000000000000"
       },
       {
         "id": 707,
-        "value": "hdr_carrier_id__0707",
+        "value": "hdr_carrier__0707",
         "order": "708.00000000000000000000"
       },
       {
         "id": 708,
-        "value": "hdr_carrier_id__0708",
+        "value": "hdr_carrier__0708",
         "order": "709.00000000000000000000"
       },
       {
         "id": 709,
-        "value": "hdr_carrier_id__0709",
+        "value": "hdr_carrier__0709",
         "order": "710.00000000000000000000"
       },
       {
         "id": 710,
-        "value": "hdr_carrier_id__0710",
+        "value": "hdr_carrier__0710",
         "order": "711.00000000000000000000"
       },
       {
         "id": 711,
-        "value": "hdr_carrier_id__0711",
+        "value": "hdr_carrier__0711",
         "order": "712.00000000000000000000"
       },
       {
         "id": 712,
-        "value": "hdr_carrier_id__0712",
+        "value": "hdr_carrier__0712",
         "order": "713.00000000000000000000"
       },
       {
         "id": 714,
-        "value": "hdr_carrier_id__0714",
+        "value": "hdr_carrier__0714",
         "order": "713.00000000000000000000"
       },
       {
         "id": 713,
-        "value": "hdr_carrier_id__0713",
+        "value": "hdr_carrier__0713",
         "order": "714.00000000000000000000"
       },
       {
         "id": 715,
-        "value": "hdr_carrier_id__0715",
+        "value": "hdr_carrier__0715",
         "order": "715.00000000000000000000"
       },
       {
         "id": 716,
-        "value": "hdr_carrier_id__0716",
+        "value": "hdr_carrier__0716",
         "order": "716.00000000000000000000"
       },
       {
         "id": 717,
-        "value": "hdr_carrier_id__0717",
+        "value": "hdr_carrier__0717",
         "order": "717.00000000000000000000"
       },
       {
         "id": 718,
-        "value": "hdr_carrier_id__0718",
+        "value": "hdr_carrier__0718",
         "order": "718.00000000000000000000"
       },
       {
         "id": 719,
-        "value": "hdr_carrier_id__0719",
+        "value": "hdr_carrier__0719",
         "order": "719.00000000000000000000"
       },
       {
         "id": 720,
-        "value": "hdr_carrier_id__0720",
+        "value": "hdr_carrier__0720",
         "order": "720.00000000000000000000"
       },
       {
         "id": 721,
-        "value": "hdr_carrier_id__0721",
+        "value": "hdr_carrier__0721",
         "order": "721.00000000000000000000"
       },
       {
         "id": 722,
-        "value": "hdr_carrier_id__0722",
+        "value": "hdr_carrier__0722",
         "order": "722.00000000000000000000"
       },
       {
         "id": 723,
-        "value": "hdr_carrier_id__0723",
+        "value": "hdr_carrier__0723",
         "order": "723.00000000000000000000"
       },
       {
         "id": 724,
-        "value": "hdr_carrier_id__0724",
+        "value": "hdr_carrier__0724",
         "order": "724.00000000000000000000"
       },
       {
         "id": 725,
-        "value": "hdr_carrier_id__0725",
+        "value": "hdr_carrier__0725",
         "order": "725.00000000000000000000"
       },
       {
         "id": 726,
-        "value": "hdr_carrier_id__0726",
+        "value": "hdr_carrier__0726",
         "order": "726.00000000000000000000"
       },
       {
         "id": 727,
-        "value": "hdr_carrier_id__0727",
+        "value": "hdr_carrier__0727",
         "order": "727.00000000000000000000"
       },
       {
         "id": 728,
-        "value": "hdr_carrier_id__0728",
+        "value": "hdr_carrier__0728",
         "order": "728.00000000000000000000"
       },
       {
         "id": 729,
-        "value": "hdr_carrier_id__0729",
+        "value": "hdr_carrier__0729",
         "order": "729.00000000000000000000"
       },
       {
         "id": 730,
-        "value": "hdr_carrier_id__0730",
+        "value": "hdr_carrier__0730",
         "order": "730.00000000000000000000"
       },
       {
         "id": 731,
-        "value": "hdr_carrier_id__0731",
+        "value": "hdr_carrier__0731",
         "order": "731.00000000000000000000"
       },
       {
         "id": 732,
-        "value": "hdr_carrier_id__0732",
+        "value": "hdr_carrier__0732",
         "order": "732.00000000000000000000"
       },
       {
         "id": 733,
-        "value": "hdr_carrier_id__0733",
+        "value": "hdr_carrier__0733",
         "order": "733.00000000000000000000"
       },
       {
         "id": 734,
-        "value": "hdr_carrier_id__0734",
+        "value": "hdr_carrier__0734",
         "order": "734.00000000000000000000"
       },
       {
         "id": 735,
-        "value": "hdr_carrier_id__0735",
+        "value": "hdr_carrier__0735",
         "order": "735.00000000000000000000"
       },
       {
         "id": 736,
-        "value": "hdr_carrier_id__0736",
+        "value": "hdr_carrier__0736",
         "order": "736.00000000000000000000"
       },
       {
         "id": 737,
-        "value": "hdr_carrier_id__0737",
+        "value": "hdr_carrier__0737",
         "order": "737.00000000000000000000"
       },
       {
         "id": 738,
-        "value": "hdr_carrier_id__0738",
+        "value": "hdr_carrier__0738",
         "order": "738.00000000000000000000"
       },
       {
         "id": 739,
-        "value": "hdr_carrier_id__0739",
+        "value": "hdr_carrier__0739",
         "order": "739.00000000000000000000"
       },
       {
         "id": 740,
-        "value": "hdr_carrier_id__0740",
+        "value": "hdr_carrier__0740",
         "order": "740.00000000000000000000"
       },
       {
         "id": 741,
-        "value": "hdr_carrier_id__0741",
+        "value": "hdr_carrier__0741",
         "order": "741.00000000000000000000"
       },
       {
         "id": 742,
-        "value": "hdr_carrier_id__0742",
+        "value": "hdr_carrier__0742",
         "order": "742.00000000000000000000"
       },
       {
         "id": 743,
-        "value": "hdr_carrier_id__0743",
+        "value": "hdr_carrier__0743",
         "order": "743.00000000000000000000"
       },
       {
         "id": 744,
-        "value": "hdr_carrier_id__0744",
+        "value": "hdr_carrier__0744",
         "order": "744.00000000000000000000"
       },
       {
         "id": 745,
-        "value": "hdr_carrier_id__0745",
+        "value": "hdr_carrier__0745",
         "order": "745.00000000000000000000"
       },
       {
         "id": 746,
-        "value": "hdr_carrier_id__0746",
+        "value": "hdr_carrier__0746",
         "order": "746.00000000000000000000"
       },
       {
         "id": 747,
-        "value": "hdr_carrier_id__0747",
+        "value": "hdr_carrier__0747",
         "order": "747.00000000000000000000"
       },
       {
         "id": 748,
-        "value": "hdr_carrier_id__0748",
+        "value": "hdr_carrier__0748",
         "order": "748.00000000000000000000"
       },
       {
         "id": 749,
-        "value": "hdr_carrier_id__0749",
+        "value": "hdr_carrier__0749",
         "order": "749.00000000000000000000"
       },
       {
         "id": 750,
-        "value": "hdr_carrier_id__0750",
+        "value": "hdr_carrier__0750",
         "order": "750.00000000000000000000"
       },
       {
         "id": 751,
-        "value": "hdr_carrier_id__0751",
+        "value": "hdr_carrier__0751",
         "order": "751.00000000000000000000"
       },
       {
         "id": 752,
-        "value": "hdr_carrier_id__0752",
+        "value": "hdr_carrier__0752",
         "order": "752.00000000000000000000"
       },
       {
         "id": 753,
-        "value": "hdr_carrier_id__0753",
+        "value": "hdr_carrier__0753",
         "order": "753.00000000000000000000"
       },
       {
         "id": 754,
-        "value": "hdr_carrier_id__0754",
+        "value": "hdr_carrier__0754",
         "order": "754.00000000000000000000"
       },
       {
         "id": 755,
-        "value": "hdr_carrier_id__0755",
+        "value": "hdr_carrier__0755",
         "order": "755.00000000000000000000"
       },
       {
         "id": 756,
-        "value": "hdr_carrier_id__0756",
+        "value": "hdr_carrier__0756",
         "order": "756.00000000000000000000"
       },
       {
         "id": 757,
-        "value": "hdr_carrier_id__0757",
+        "value": "hdr_carrier__0757",
         "order": "757.00000000000000000000"
       },
       {
         "id": 758,
-        "value": "hdr_carrier_id__0758",
+        "value": "hdr_carrier__0758",
         "order": "758.00000000000000000000"
       },
       {
         "id": 759,
-        "value": "hdr_carrier_id__0759",
+        "value": "hdr_carrier__0759",
         "order": "759.00000000000000000000"
       },
       {
         "id": 761,
-        "value": "hdr_carrier_id__0761",
+        "value": "hdr_carrier__0761",
         "order": "761.00000000000000000000"
       }
     ],
@@ -1089,6 +1593,237 @@
       "id": 24564,
       "value": "Erweiterter Avant-texte von „Der Hort der Republik“",
       "color": "gray"
+    },
+    "carrier_order": {
+      "id": 25865,
+      "value": "partial",
+      "color": "light-blue"
     }
+  },
+  "5": {
+    "id": 5,
+    "order": "5.00000000000000000000",
+    "hdr_id": "hdr_sub_dossier__0005",
+    "label": "2nd_ct_onb",
+    "description_en": "second carriers of the continuous text, proof (pre layout)",
+    "sub_dossier_next": [],
+    "sub_dossier_later": [],
+    "carriers": [
+      {
+        "id": 267,
+        "value": "hdr_carrier__0267",
+        "order": "267.00000000000000000000"
+      },
+      {
+        "id": 268,
+        "value": "hdr_carrier__0268",
+        "order": "268.00000000000000000000"
+      },
+      {
+        "id": 269,
+        "value": "hdr_carrier__0269",
+        "order": "269.00000000000000000000"
+      },
+      {
+        "id": 270,
+        "value": "hdr_carrier__0270",
+        "order": "270.00000000000000000000"
+      },
+      {
+        "id": 271,
+        "value": "hdr_carrier__0271",
+        "order": "271.00000000000000000000"
+      },
+      {
+        "id": 272,
+        "value": "hdr_carrier__0272",
+        "order": "272.00000000000000000000"
+      },
+      {
+        "id": 273,
+        "value": "hdr_carrier__0273",
+        "order": "273.00000000000000000000"
+      },
+      {
+        "id": 274,
+        "value": "hdr_carrier__0274",
+        "order": "274.00000000000000000000"
+      },
+      {
+        "id": 275,
+        "value": "hdr_carrier__0275",
+        "order": "275.00000000000000000000"
+      },
+      {
+        "id": 276,
+        "value": "hdr_carrier__0276",
+        "order": "276.00000000000000000000"
+      },
+      {
+        "id": 277,
+        "value": "hdr_carrier__0277",
+        "order": "277.00000000000000000000"
+      },
+      {
+        "id": 278,
+        "value": "hdr_carrier__0278",
+        "order": "278.00000000000000000000"
+      },
+      {
+        "id": 279,
+        "value": "hdr_carrier__0279",
+        "order": "279.00000000000000000000"
+      },
+      {
+        "id": 280,
+        "value": "hdr_carrier__0280",
+        "order": "280.00000000000000000000"
+      },
+      {
+        "id": 281,
+        "value": "hdr_carrier__0281",
+        "order": "281.00000000000000000000"
+      },
+      {
+        "id": 282,
+        "value": "hdr_carrier__0282",
+        "order": "282.00000000000000000000"
+      },
+      {
+        "id": 283,
+        "value": "hdr_carrier__0283",
+        "order": "283.00000000000000000000"
+      },
+      {
+        "id": 284,
+        "value": "hdr_carrier__0284",
+        "order": "284.00000000000000000000"
+      },
+      {
+        "id": 285,
+        "value": "hdr_carrier__0285",
+        "order": "285.00000000000000000000"
+      },
+      {
+        "id": 286,
+        "value": "hdr_carrier__0286",
+        "order": "286.00000000000000000000"
+      },
+      {
+        "id": 287,
+        "value": "hdr_carrier__0287",
+        "order": "287.00000000000000000000"
+      },
+      {
+        "id": 288,
+        "value": "hdr_carrier__0288",
+        "order": "288.00000000000000000000"
+      },
+      {
+        "id": 289,
+        "value": "hdr_carrier__0289",
+        "order": "289.00000000000000000000"
+      }
+    ],
+    "stages": [],
+    "sub_dossier_sometime_later": [],
+    "sub_dossier_group_en": null,
+    "sub_dossier_provenance": [],
+    "sub_dossier_condition": "",
+    "decription_de": "erste Textträger des kontinuierlichen Texts, Druckfahnen (vor dem Umbruch)",
+    "sub_dossier_group_de": null,
+    "carrier_order": {
+      "id": 25864,
+      "value": "yes",
+      "color": "orange"
+    }
+  },
+  "6": {
+    "id": 6,
+    "order": "6.00000000000000000000",
+    "hdr_id": "hdr_sub_dossier__0006",
+    "label": "nth_ct_onb",
+    "description_en": "",
+    "sub_dossier_next": [],
+    "sub_dossier_later": [],
+    "carriers": [
+      {
+        "id": 290,
+        "value": "hdr_carrier__0290",
+        "order": "290.00000000000000000000"
+      },
+      {
+        "id": 291,
+        "value": "hdr_carrier__0291",
+        "order": "291.00000000000000000000"
+      }
+    ],
+    "stages": [],
+    "sub_dossier_sometime_later": [],
+    "sub_dossier_group_en": null,
+    "sub_dossier_provenance": [],
+    "sub_dossier_condition": "",
+    "decription_de": "",
+    "sub_dossier_group_de": null,
+    "carrier_order": null
+  },
+  "7": {
+    "id": 7,
+    "order": "7.00000000000000000000",
+    "hdr_id": "hdr_sub_dossier__0007",
+    "label": "nth_ct_onb",
+    "description_en": "",
+    "sub_dossier_next": [],
+    "sub_dossier_later": [],
+    "carriers": [
+      {
+        "id": 292,
+        "value": "hdr_carrier__0292",
+        "order": "292.00000000000000000000"
+      },
+      {
+        "id": 293,
+        "value": "hdr_carrier__0293",
+        "order": "293.00000000000000000000"
+      },
+      {
+        "id": 294,
+        "value": "hdr_carrier__0294",
+        "order": "294.00000000000000000000"
+      },
+      {
+        "id": 295,
+        "value": "hdr_carrier__0295",
+        "order": "295.00000000000000000000"
+      },
+      {
+        "id": 296,
+        "value": "hdr_carrier__0296",
+        "order": "296.00000000000000000000"
+      },
+      {
+        "id": 297,
+        "value": "hdr_carrier__0297",
+        "order": "297.00000000000000000000"
+      },
+      {
+        "id": 298,
+        "value": "hdr_carrier__0298",
+        "order": "298.00000000000000000000"
+      },
+      {
+        "id": 299,
+        "value": "hdr_carrier__0299",
+        "order": "299.00000000000000000000"
+      }
+    ],
+    "stages": [],
+    "sub_dossier_sometime_later": [],
+    "sub_dossier_group_en": null,
+    "sub_dossier_provenance": [],
+    "sub_dossier_condition": "",
+    "decription_de": "",
+    "sub_dossier_group_de": null,
+    "carrier_order": null
   }
 }

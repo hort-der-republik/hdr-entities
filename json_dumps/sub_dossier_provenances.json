@@ -4,16 +4,16 @@
     "order": "1.00000000000000000000",
     "Name": "archive_material_onb",
     "definition": "",
-    "hdr_id": "hdr_set_source_id__0001",
+    "hdr_id": "hdr_set_source__0001",
     "sets": [
       {
         "id": 2,
-        "value": "hdr_sub_dossier_id__0002",
+        "value": "hdr_sub_dossier__0002",
         "order": "2.00000000000000000000"
       },
       {
         "id": 3,
-        "value": "hdr_sub_dossier_id__0003",
+        "value": "hdr_sub_dossier__0003",
         "order": "3.00000000000000000000"
       }
     ],
@@ -27,7 +27,7 @@
     "order": "2.00000000000000000000",
     "Name": "archive_material_wbr",
     "definition": "",
-    "hdr_id": "hdr_set_source_id__0002",
+    "hdr_id": "hdr_set_source__0002",
     "sets": [],
     "signature": null,
     "link": "",
@@ -39,11 +39,11 @@
     "order": "3.00000000000000000000",
     "Name": "published_fackel",
     "definition": "",
-    "hdr_id": "hdr_set_source_id__0003",
+    "hdr_id": "hdr_set_source__0003",
     "sets": [
       {
         "id": 1,
-        "value": "hdr_sub_dossier_id__0001",
+        "value": "hdr_sub_dossier__0001",
         "order": "1.00000000000000000000"
       }
     ],
@@ -57,11 +57,11 @@
     "order": "4.00000000000000000000",
     "Name": "newspaper_anno",
     "definition": "",
-    "hdr_id": "hdr_set_source_id__0004",
+    "hdr_id": "hdr_set_source__0004",
     "sets": [
       {
         "id": 4,
-        "value": "hdr_sub_dossier_id__0004",
+        "value": "hdr_sub_dossier__0004",
         "order": "4.00000000000000000000"
       }
     ],

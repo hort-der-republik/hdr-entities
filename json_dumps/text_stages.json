@@ -2,638 +2,638 @@
   "1": {
     "id": 1,
     "order": "1.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0001",
+    "hdr_id": "hdr_text_stage__0001",
     "stage_description": "Published (in Die Fackel)",
     "stage_label": "[published] Der Hort der Republik. In: Die Fackel Nr. 766-770 (Oktober 1927).",
     "macro_segments": [
       {
         "id": 1,
-        "value": "hdr_segment_id__0001",
+        "value": "hdr_segment__0001",
         "order": "1.00000000000000000000"
       },
       {
         "id": 2,
-        "value": "hdr_segment_id__0002",
+        "value": "hdr_segment__0002",
         "order": "2.00000000000000000000"
       },
       {
         "id": 3,
-        "value": "hdr_segment_id__0003",
+        "value": "hdr_segment__0003",
         "order": "3.00000000000000000000"
       },
       {
         "id": 4,
-        "value": "hdr_segment_id__0004",
+        "value": "hdr_segment__0004",
         "order": "4.00000000000000000000"
       },
       {
         "id": 5,
-        "value": "hdr_segment_id__0005",
+        "value": "hdr_segment__0005",
         "order": "5.00000000000000000000"
       },
       {
         "id": 6,
-        "value": "hdr_segment_id__0006",
+        "value": "hdr_segment__0006",
         "order": "6.00000000000000000000"
       },
       {
         "id": 7,
-        "value": "hdr_segment_id__0007",
+        "value": "hdr_segment__0007",
         "order": "7.00000000000000000000"
       },
       {
         "id": 8,
-        "value": "hdr_segment_id__0008",
+        "value": "hdr_segment__0008",
         "order": "8.00000000000000000000"
       },
       {
         "id": 9,
-        "value": "hdr_segment_id__0009",
+        "value": "hdr_segment__0009",
         "order": "9.00000000000000000000"
       },
       {
         "id": 10,
-        "value": "hdr_segment_id__0010",
+        "value": "hdr_segment__0010",
         "order": "10.00000000000000000000"
       },
       {
         "id": 11,
-        "value": "hdr_segment_id__0011",
+        "value": "hdr_segment__0011",
         "order": "11.00000000000000000000"
       },
       {
         "id": 12,
-        "value": "hdr_segment_id__0012",
+        "value": "hdr_segment__0012",
         "order": "12.00000000000000000000"
       },
       {
         "id": 13,
-        "value": "hdr_segment_id__0013",
+        "value": "hdr_segment__0013",
         "order": "13.00000000000000000000"
       },
       {
         "id": 14,
-        "value": "hdr_segment_id__0014",
+        "value": "hdr_segment__0014",
         "order": "14.00000000000000000000"
       },
       {
         "id": 15,
-        "value": "hdr_segment_id__0015",
+        "value": "hdr_segment__0015",
         "order": "15.00000000000000000000"
       },
       {
         "id": 16,
-        "value": "hdr_segment_id__0016",
+        "value": "hdr_segment__0016",
         "order": "16.00000000000000000000"
       },
       {
         "id": 17,
-        "value": "hdr_segment_id__0017",
+        "value": "hdr_segment__0017",
         "order": "17.00000000000000000000"
       },
       {
         "id": 18,
-        "value": "hdr_segment_id__0018",
+        "value": "hdr_segment__0018",
         "order": "18.00000000000000000000"
       },
       {
         "id": 19,
-        "value": "hdr_segment_id__0019",
+        "value": "hdr_segment__0019",
         "order": "19.00000000000000000000"
       },
       {
         "id": 20,
-        "value": "hdr_segment_id__0020",
+        "value": "hdr_segment__0020",
         "order": "20.00000000000000000000"
       },
       {
         "id": 21,
-        "value": "hdr_segment_id__0021",
+        "value": "hdr_segment__0021",
         "order": "21.00000000000000000000"
       },
       {
         "id": 22,
-        "value": "hdr_segment_id__0022",
+        "value": "hdr_segment__0022",
         "order": "22.00000000000000000000"
       },
       {
         "id": 23,
-        "value": "hdr_segment_id__0023",
+        "value": "hdr_segment__0023",
         "order": "23.00000000000000000000"
       },
       {
         "id": 24,
-        "value": "hdr_segment_id__0024",
+        "value": "hdr_segment__0024",
         "order": "24.00000000000000000000"
       },
       {
         "id": 25,
-        "value": "hdr_segment_id__0025",
+        "value": "hdr_segment__0025",
         "order": "25.00000000000000000000"
       },
       {
         "id": 26,
-        "value": "hdr_segment_id__0026",
+        "value": "hdr_segment__0026",
         "order": "26.00000000000000000000"
       },
       {
         "id": 27,
-        "value": "hdr_segment_id__0027",
+        "value": "hdr_segment__0027",
         "order": "27.00000000000000000000"
       },
       {
         "id": 28,
-        "value": "hdr_segment_id__0028",
+        "value": "hdr_segment__0028",
         "order": "28.00000000000000000000"
       },
       {
         "id": 29,
-        "value": "hdr_segment_id__0029",
+        "value": "hdr_segment__0029",
         "order": "29.00000000000000000000"
       },
       {
         "id": 30,
-        "value": "hdr_segment_id__0030",
+        "value": "hdr_segment__0030",
         "order": "30.00000000000000000000"
       },
       {
         "id": 31,
-        "value": "hdr_segment_id__0031",
+        "value": "hdr_segment__0031",
         "order": "31.00000000000000000000"
       },
       {
         "id": 32,
-        "value": "hdr_segment_id__0032",
+        "value": "hdr_segment__0032",
         "order": "32.00000000000000000000"
       },
       {
         "id": 33,
-        "value": "hdr_segment_id__0033",
+        "value": "hdr_segment__0033",
         "order": "33.00000000000000000000"
       },
       {
         "id": 34,
-        "value": "hdr_segment_id__0034",
+        "value": "hdr_segment__0034",
         "order": "34.00000000000000000000"
       },
       {
         "id": 35,
-        "value": "hdr_segment_id__0035",
+        "value": "hdr_segment__0035",
         "order": "35.00000000000000000000"
       },
       {
         "id": 36,
-        "value": "hdr_segment_id__0036",
+        "value": "hdr_segment__0036",
         "order": "36.00000000000000000000"
       },
       {
         "id": 37,
-        "value": "hdr_segment_id__0037",
+        "value": "hdr_segment__0037",
         "order": "37.00000000000000000000"
       },
       {
         "id": 38,
-        "value": "hdr_segment_id__0038",
+        "value": "hdr_segment__0038",
         "order": "38.00000000000000000000"
       },
       {
         "id": 39,
-        "value": "hdr_segment_id__0039",
+        "value": "hdr_segment__0039",
         "order": "39.00000000000000000000"
       },
       {
         "id": 40,
-        "value": "hdr_segment_id__0040",
+        "value": "hdr_segment__0040",
         "order": "40.00000000000000000000"
       },
       {
         "id": 41,
-        "value": "hdr_segment_id__0041",
+        "value": "hdr_segment__0041",
         "order": "41.00000000000000000000"
       },
       {
         "id": 42,
-        "value": "hdr_segment_id__0042",
+        "value": "hdr_segment__0042",
         "order": "42.00000000000000000000"
       },
       {
         "id": 43,
-        "value": "hdr_segment_id__0043",
+        "value": "hdr_segment__0043",
         "order": "43.00000000000000000000"
       },
       {
         "id": 44,
-        "value": "hdr_segment_id__0044",
+        "value": "hdr_segment__0044",
         "order": "44.00000000000000000000"
       },
       {
         "id": 45,
-        "value": "hdr_segment_id__0045",
+        "value": "hdr_segment__0045",
         "order": "45.00000000000000000000"
       },
       {
         "id": 46,
-        "value": "hdr_segment_id__0046",
+        "value": "hdr_segment__0046",
         "order": "46.00000000000000000000"
       },
       {
         "id": 47,
-        "value": "hdr_segment_id__0047",
+        "value": "hdr_segment__0047",
         "order": "47.00000000000000000000"
       },
       {
         "id": 48,
-        "value": "hdr_segment_id__0048",
+        "value": "hdr_segment__0048",
         "order": "48.00000000000000000000"
       },
       {
         "id": 49,
-        "value": "hdr_segment_id__0049",
+        "value": "hdr_segment__0049",
         "order": "49.00000000000000000000"
       },
       {
         "id": 50,
-        "value": "hdr_segment_id__0050",
+        "value": "hdr_segment__0050",
         "order": "50.00000000000000000000"
       },
       {
         "id": 51,
-        "value": "hdr_segment_id__0051",
+        "value": "hdr_segment__0051",
         "order": "51.00000000000000000000"
       },
       {
         "id": 52,
-        "value": "hdr_segment_id__0052",
+        "value": "hdr_segment__0052",
         "order": "52.00000000000000000000"
       },
       {
         "id": 53,
-        "value": "hdr_segment_id__0053",
+        "value": "hdr_segment__0053",
         "order": "53.00000000000000000000"
       },
       {
         "id": 54,
-        "value": "hdr_segment_id__0054",
+        "value": "hdr_segment__0054",
         "order": "54.00000000000000000000"
       },
       {
         "id": 55,
-        "value": "hdr_segment_id__0055",
+        "value": "hdr_segment__0055",
         "order": "55.00000000000000000000"
       },
       {
         "id": 56,
-        "value": "hdr_segment_id__0056",
+        "value": "hdr_segment__0056",
         "order": "56.00000000000000000000"
       },
       {
         "id": 57,
-        "value": "hdr_segment_id__0057",
+        "value": "hdr_segment__0057",
         "order": "57.00000000000000000000"
       },
       {
         "id": 58,
-        "value": "hdr_segment_id__0058",
+        "value": "hdr_segment__0058",
         "order": "58.00000000000000000000"
       },
       {
         "id": 59,
-        "value": "hdr_segment_id__0059",
+        "value": "hdr_segment__0059",
         "order": "59.00000000000000000000"
       },
       {
         "id": 60,
-        "value": "hdr_segment_id__0060",
+        "value": "hdr_segment__0060",
         "order": "60.00000000000000000000"
       },
       {
         "id": 61,
-        "value": "hdr_segment_id__0061",
+        "value": "hdr_segment__0061",
         "order": "61.00000000000000000000"
       },
       {
         "id": 62,
-        "value": "hdr_segment_id__0062",
+        "value": "hdr_segment__0062",
         "order": "62.00000000000000000000"
       },
       {
         "id": 63,
-        "value": "hdr_segment_id__0063",
+        "value": "hdr_segment__0063",
         "order": "63.00000000000000000000"
       },
       {
         "id": 64,
-        "value": "hdr_segment_id__0064",
+        "value": "hdr_segment__0064",
         "order": "64.00000000000000000000"
       },
       {
         "id": 65,
-        "value": "hdr_segment_id__0065",
+        "value": "hdr_segment__0065",
         "order": "65.00000000000000000000"
       },
       {
         "id": 66,
-        "value": "hdr_segment_id__0066",
+        "value": "hdr_segment__0066",
         "order": "66.00000000000000000000"
       },
       {
         "id": 67,
-        "value": "hdr_segment_id__0067",
+        "value": "hdr_segment__0067",
         "order": "67.00000000000000000000"
       },
       {
         "id": 68,
-        "value": "hdr_segment_id__0068",
+        "value": "hdr_segment__0068",
         "order": "68.00000000000000000000"
       },
       {
         "id": 69,
-        "value": "hdr_segment_id__0069",
+        "value": "hdr_segment__0069",
         "order": "69.00000000000000000000"
       },
       {
         "id": 70,
-        "value": "hdr_segment_id__0070",
+        "value": "hdr_segment__0070",
         "order": "70.00000000000000000000"
       },
       {
         "id": 71,
-        "value": "hdr_segment_id__0071",
+        "value": "hdr_segment__0071",
         "order": "71.00000000000000000000"
       },
       {
         "id": 72,
-        "value": "hdr_segment_id__0072",
+        "value": "hdr_segment__0072",
         "order": "72.00000000000000000000"
       },
       {
         "id": 73,
-        "value": "hdr_segment_id__0073",
+        "value": "hdr_segment__0073",
         "order": "73.00000000000000000000"
       },
       {
         "id": 74,
-        "value": "hdr_segment_id__0074",
+        "value": "hdr_segment__0074",
         "order": "74.00000000000000000000"
       },
       {
         "id": 75,
-        "value": "hdr_segment_id__0075",
+        "value": "hdr_segment__0075",
         "order": "75.00000000000000000000"
       },
       {
         "id": 76,
-        "value": "hdr_segment_id__0076",
+        "value": "hdr_segment__0076",
         "order": "76.00000000000000000000"
       },
       {
         "id": 77,
-        "value": "hdr_segment_id__0077",
+        "value": "hdr_segment__0077",
         "order": "77.00000000000000000000"
       },
       {
         "id": 78,
-        "value": "hdr_segment_id__0078",
+        "value": "hdr_segment__0078",
         "order": "78.00000000000000000000"
       },
       {
         "id": 79,
-        "value": "hdr_segment_id__0079",
+        "value": "hdr_segment__0079",
         "order": "79.00000000000000000000"
       },
       {
         "id": 80,
-        "value": "hdr_segment_id__0080",
+        "value": "hdr_segment__0080",
         "order": "80.00000000000000000000"
       },
       {
         "id": 81,
-        "value": "hdr_segment_id__0081",
+        "value": "hdr_segment__0081",
         "order": "81.00000000000000000000"
       },
       {
         "id": 82,
-        "value": "hdr_segment_id__0082",
+        "value": "hdr_segment__0082",
         "order": "82.00000000000000000000"
       },
       {
         "id": 83,
-        "value": "hdr_segment_id__0083",
+        "value": "hdr_segment__0083",
         "order": "83.00000000000000000000"
       },
       {
         "id": 84,
-        "value": "hdr_segment_id__0084",
+        "value": "hdr_segment__0084",
         "order": "84.00000000000000000000"
       },
       {
         "id": 85,
-        "value": "hdr_segment_id__0085",
+        "value": "hdr_segment__0085",
         "order": "85.00000000000000000000"
       },
       {
         "id": 86,
-        "value": "hdr_segment_id__0086",
+        "value": "hdr_segment__0086",
         "order": "86.00000000000000000000"
       },
       {
         "id": 87,
-        "value": "hdr_segment_id__0087",
+        "value": "hdr_segment__0087",
         "order": "87.00000000000000000000"
       },
       {
         "id": 88,
-        "value": "hdr_segment_id__0088",
+        "value": "hdr_segment__0088",
         "order": "88.00000000000000000000"
       },
       {
         "id": 89,
-        "value": "hdr_segment_id__0089",
+        "value": "hdr_segment__0089",
         "order": "89.00000000000000000000"
       },
       {
         "id": 90,
-        "value": "hdr_segment_id__0090",
+        "value": "hdr_segment__0090",
         "order": "90.00000000000000000000"
       },
       {
         "id": 91,
-        "value": "hdr_segment_id__0091",
+        "value": "hdr_segment__0091",
         "order": "91.00000000000000000000"
       },
       {
         "id": 92,
-        "value": "hdr_segment_id__0092",
+        "value": "hdr_segment__0092",
         "order": "92.00000000000000000000"
       },
       {
         "id": 93,
-        "value": "hdr_segment_id__0093",
+        "value": "hdr_segment__0093",
         "order": "93.00000000000000000000"
       },
       {
         "id": 94,
-        "value": "hdr_segment_id__0094",
+        "value": "hdr_segment__0094",
         "order": "94.00000000000000000000"
       },
       {
         "id": 95,
-        "value": "hdr_segment_id__0095",
+        "value": "hdr_segment__0095",
         "order": "95.00000000000000000000"
       },
       {
         "id": 96,
-        "value": "hdr_segment_id__0096",
+        "value": "hdr_segment__0096",
         "order": "96.00000000000000000000"
       },
       {
         "id": 97,
-        "value": "hdr_segment_id__0097",
+        "value": "hdr_segment__0097",
         "order": "97.00000000000000000000"
       },
       {
         "id": 98,
-        "value": "hdr_segment_id__0098",
+        "value": "hdr_segment__0098",
         "order": "98.00000000000000000000"
       },
       {
         "id": 99,
-        "value": "hdr_segment_id__0099",
+        "value": "hdr_segment__0099",
         "order": "99.00000000000000000000"
       },
       {
         "id": 100,
-        "value": "hdr_segment_id__0100",
+        "value": "hdr_segment__0100",
         "order": "100.00000000000000000000"
       },
       {
         "id": 101,
-        "value": "hdr_segment_id__0101",
+        "value": "hdr_segment__0101",
         "order": "101.00000000000000000000"
       },
       {
         "id": 102,
-        "value": "hdr_segment_id__0102",
+        "value": "hdr_segment__0102",
         "order": "102.00000000000000000000"
       },
       {
         "id": 103,
-        "value": "hdr_segment_id__0103",
+        "value": "hdr_segment__0103",
         "order": "103.00000000000000000000"
       },
       {
         "id": 104,
-        "value": "hdr_segment_id__0104",
+        "value": "hdr_segment__0104",
         "order": "104.00000000000000000000"
       },
       {
         "id": 105,
-        "value": "hdr_segment_id__0105",
+        "value": "hdr_segment__0105",
         "order": "105.00000000000000000000"
       },
       {
         "id": 106,
-        "value": "hdr_segment_id__0106",
+        "value": "hdr_segment__0106",
         "order": "106.00000000000000000000"
       },
       {
         "id": 107,
-        "value": "hdr_segment_id__0107",
+        "value": "hdr_segment__0107",
         "order": "107.00000000000000000000"
       },
       {
         "id": 108,
-        "value": "hdr_segment_id__0108",
+        "value": "hdr_segment__0108",
         "order": "108.00000000000000000000"
       },
       {
         "id": 109,
-        "value": "hdr_segment_id__0109",
+        "value": "hdr_segment__0109",
         "order": "109.00000000000000000000"
       },
       {
         "id": 110,
-        "value": "hdr_segment_id__0110",
+        "value": "hdr_segment__0110",
         "order": "110.00000000000000000000"
       },
       {
         "id": 111,
-        "value": "hdr_segment_id__0111",
+        "value": "hdr_segment__0111",
         "order": "111.00000000000000000000"
       },
       {
         "id": 112,
-        "value": "hdr_segment_id__0112",
+        "value": "hdr_segment__0112",
         "order": "112.00000000000000000000"
       },
       {
         "id": 113,
-        "value": "hdr_segment_id__0113",
+        "value": "hdr_segment__0113",
         "order": "113.00000000000000000000"
       },
       {
         "id": 114,
-        "value": "hdr_segment_id__0114",
+        "value": "hdr_segment__0114",
         "order": "114.00000000000000000000"
       },
       {
         "id": 115,
-        "value": "hdr_segment_id__0115",
+        "value": "hdr_segment__0115",
         "order": "115.00000000000000000000"
       },
       {
         "id": 116,
-        "value": "hdr_segment_id__0116",
+        "value": "hdr_segment__0116",
         "order": "116.00000000000000000000"
       },
       {
         "id": 117,
-        "value": "hdr_segment_id__0117",
+        "value": "hdr_segment__0117",
         "order": "117.00000000000000000000"
       },
       {
         "id": 118,
-        "value": "hdr_segment_id__0118",
+        "value": "hdr_segment__0118",
         "order": "118.00000000000000000000"
       },
       {
         "id": 119,
-        "value": "hdr_segment_id__0119",
+        "value": "hdr_segment__0119",
         "order": "119.00000000000000000000"
       },
       {
         "id": 120,
-        "value": "hdr_segment_id__0120",
+        "value": "hdr_segment__0120",
         "order": "120.00000000000000000000"
       },
       {
         "id": 121,
-        "value": "hdr_segment_id__0121",
+        "value": "hdr_segment__0121",
         "order": "121.00000000000000000000"
       },
       {
         "id": 122,
-        "value": "hdr_segment_id__0122",
+        "value": "hdr_segment__0122",
         "order": "122.00000000000000000000"
       },
       {
         "id": 123,
-        "value": "hdr_segment_id__0123",
+        "value": "hdr_segment__0123",
         "order": "123.00000000000000000000"
       },
       {
         "id": 124,
-        "value": "hdr_segment_id__0124",
+        "value": "hdr_segment__0124",
         "order": "124.00000000000000000000"
       },
       {
         "id": 125,
-        "value": "hdr_segment_id__0125",
+        "value": "hdr_segment__0125",
         "order": "125.00000000000000000000"
       },
       {
         "id": 126,
-        "value": "hdr_segment_id__0126",
+        "value": "hdr_segment__0126",
         "order": "126.00000000000000000000"
       }
     ],
@@ -641,7 +641,7 @@
     "works": [
       {
         "id": 1,
-        "value": "hdr_work_id__0001",
+        "value": "hdr_work__0001",
         "order": "1.00000000000000000000"
       }
     ],
@@ -650,7 +650,7 @@
   "2": {
     "id": 2,
     "order": "2.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0002",
+    "hdr_id": "hdr_text_stage__0002",
     "stage_description": "First stage (ONB archive)",
     "stage_label": "[avant-texte 1] Der Hort der Republik",
     "macro_segments": [],
@@ -658,7 +658,7 @@
     "works": [
       {
         "id": 1,
-        "value": "hdr_work_id__0001",
+        "value": "hdr_work__0001",
         "order": "1.00000000000000000000"
       }
     ],
@@ -667,18 +667,18 @@
   "3": {
     "id": 3,
     "order": "3.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0003",
+    "hdr_id": "hdr_text_stage__0003",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Ein Schreiben des Bundeskanzlers an Polizeipräsident Schober.",
     "macro_segments": [
       {
         "id": 127,
-        "value": "hdr_segment_id__0127",
+        "value": "hdr_segment__0127",
         "order": "127.00000000000000000000"
       },
       {
         "id": 128,
-        "value": "hdr_segment_id__0128",
+        "value": "hdr_segment__0128",
         "order": "128.00000000000000000000"
       }
     ],
@@ -686,7 +686,7 @@
     "works": [
       {
         "id": 2,
-        "value": "hdr_work_id__0002",
+        "value": "hdr_work__0002",
         "order": "2.00000000000000000000"
       }
     ],
@@ -695,23 +695,23 @@
   "4": {
     "id": 4,
     "order": "4.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0004",
+    "hdr_id": "hdr_text_stage__0004",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die Debatte über die Bluttage im Nationalrat.",
     "macro_segments": [
       {
         "id": 129,
-        "value": "hdr_segment_id__0129",
+        "value": "hdr_segment__0129",
         "order": "129.00000000000000000000"
       },
       {
         "id": 133,
-        "value": "hdr_segment_id__0133",
+        "value": "hdr_segment__0133",
         "order": "133.00000000000000000000"
       },
       {
         "id": 135,
-        "value": "hdr_segment_id__0135",
+        "value": "hdr_segment__0135",
         "order": "135.00000000000000000000"
       }
     ],
@@ -719,7 +719,7 @@
     "works": [
       {
         "id": 3,
-        "value": "hdr_work_id__0003",
+        "value": "hdr_work__0003",
         "order": "3.00000000000000000000"
       }
     ],
@@ -728,13 +728,13 @@
   "5": {
     "id": 5,
     "order": "5.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0005",
+    "hdr_id": "hdr_text_stage__0005",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die große Sitzung des Nationalrates. Der Bundeskanzler über die Unruhen und über die Gemeindeschutzwache.",
     "macro_segments": [
       {
         "id": 130,
-        "value": "hdr_segment_id__0130",
+        "value": "hdr_segment__0130",
         "order": "130.00000000000000000000"
       }
     ],
@@ -742,7 +742,7 @@
     "works": [
       {
         "id": 4,
-        "value": "hdr_work_id__0004",
+        "value": "hdr_work__0004",
         "order": "4.00000000000000000000"
       }
     ],
@@ -751,18 +751,18 @@
   "6": {
     "id": 6,
     "order": "6.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0006",
+    "hdr_id": "hdr_text_stage__0006",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Klage und Anklage. Bauers Rede über die Bluttage im Nationalrat.",
     "macro_segments": [
       {
         "id": 131,
-        "value": "hdr_segment_id__0131",
+        "value": "hdr_segment__0131",
         "order": "131.00000000000000000000"
       },
       {
         "id": 178,
-        "value": "hdr_segment_id__0178",
+        "value": "hdr_segment__0178",
         "order": "178.00000000000000000000"
       }
     ],
@@ -770,7 +770,7 @@
     "works": [
       {
         "id": 5,
-        "value": "hdr_work_id__0005",
+        "value": "hdr_work__0005",
         "order": "5.00000000000000000000"
       }
     ],
@@ -779,23 +779,23 @@
   "7": {
     "id": 7,
     "order": "7.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0007",
+    "hdr_id": "hdr_text_stage__0007",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Es ist ruhig beraten worden. Reden des Bundeskanzlers, des Vizekanzlers Hartleb und Dr. Otto Bauers.",
     "macro_segments": [
       {
         "id": 132,
-        "value": "hdr_segment_id__0132",
+        "value": "hdr_segment__0132",
         "order": "132.00000000000000000000"
       },
       {
         "id": 173,
-        "value": "hdr_segment_id__0173",
+        "value": "hdr_segment__0173",
         "order": "173.00000000000000000000"
       },
       {
         "id": 222,
-        "value": "hdr_segment_id__0222",
+        "value": "hdr_segment__0222",
         "order": "222.00000000000000000000"
       }
     ],
@@ -803,7 +803,7 @@
     "works": [
       {
         "id": 6,
-        "value": "hdr_work_id__0006",
+        "value": "hdr_work__0006",
         "order": "6.00000000000000000000"
       }
     ],
@@ -812,18 +812,18 @@
   "8": {
     "id": 8,
     "order": "8.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0008",
+    "hdr_id": "hdr_text_stage__0008",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die große Debatte im Nationalrat. Fortsetzung der Debatte am heutigen Vormittag. (Die Opfer der Unruhen).",
     "macro_segments": [
       {
         "id": 134,
-        "value": "hdr_segment_id__0134",
+        "value": "hdr_segment__0134",
         "order": "134.00000000000000000000"
       },
       {
         "id": 221,
-        "value": "hdr_segment_id__0221",
+        "value": "hdr_segment__0221",
         "order": "221.00000000000000000000"
       }
     ],
@@ -831,7 +831,7 @@
     "works": [
       {
         "id": 7,
-        "value": "hdr_work_id__0007",
+        "value": "hdr_work__0007",
         "order": "7.00000000000000000000"
       }
     ],
@@ -840,38 +840,38 @@
   "9": {
     "id": 9,
     "order": "9.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0009",
+    "hdr_id": "hdr_text_stage__0009",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Der Verlauf der Schreckenstage.",
     "macro_segments": [
       {
         "id": 136,
-        "value": "hdr_segment_id__0136",
+        "value": "hdr_segment__0136",
         "order": "136.00000000000000000000"
       },
       {
         "id": 137,
-        "value": "hdr_segment_id__0137",
+        "value": "hdr_segment__0137",
         "order": "137.00000000000000000000"
       },
       {
         "id": 140,
-        "value": "hdr_segment_id__0140",
+        "value": "hdr_segment__0140",
         "order": "140.00000000000000000000"
       },
       {
         "id": 141,
-        "value": "hdr_segment_id__0141",
+        "value": "hdr_segment__0141",
         "order": "141.00000000000000000000"
       },
       {
         "id": 142,
-        "value": "hdr_segment_id__0142",
+        "value": "hdr_segment__0142",
         "order": "142.00000000000000000000"
       },
       {
         "id": 215,
-        "value": "hdr_segment_id__0215",
+        "value": "hdr_segment__0215",
         "order": "215.00000000000000000000"
       }
     ],
@@ -879,7 +879,7 @@
     "works": [
       {
         "id": 8,
-        "value": "hdr_work_id__0008",
+        "value": "hdr_work__0008",
         "order": "8.00000000000000000000"
       }
     ],
@@ -888,48 +888,48 @@
   "10": {
     "id": 10,
     "order": "10.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0010",
+    "hdr_id": "hdr_text_stage__0010",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Was wir gesehen haben!",
     "macro_segments": [
       {
         "id": 138,
-        "value": "hdr_segment_id__0138",
+        "value": "hdr_segment__0138",
         "order": "138.00000000000000000000"
       },
       {
         "id": 139,
-        "value": "hdr_segment_id__0139",
+        "value": "hdr_segment__0139",
         "order": "139.00000000000000000000"
       },
       {
         "id": 145,
-        "value": "hdr_segment_id__0145",
+        "value": "hdr_segment__0145",
         "order": "145.00000000000000000000"
       },
       {
         "id": 146,
-        "value": "hdr_segment_id__0146",
+        "value": "hdr_segment__0146",
         "order": "146.00000000000000000000"
       },
       {
         "id": 147,
-        "value": "hdr_segment_id__0147",
+        "value": "hdr_segment__0147",
         "order": "147.00000000000000000000"
       },
       {
         "id": 159,
-        "value": "hdr_segment_id__0159",
+        "value": "hdr_segment__0159",
         "order": "159.00000000000000000000"
       },
       {
         "id": 160,
-        "value": "hdr_segment_id__0160",
+        "value": "hdr_segment__0160",
         "order": "160.00000000000000000000"
       },
       {
         "id": 162,
-        "value": "hdr_segment_id__0162",
+        "value": "hdr_segment__0162",
         "order": "162.00000000000000000000"
       }
     ],
@@ -937,7 +937,7 @@
     "works": [
       {
         "id": 9,
-        "value": "hdr_work_id__0009",
+        "value": "hdr_work__0009",
         "order": "9.00000000000000000000"
       }
     ],
@@ -946,13 +946,13 @@
   "11": {
     "id": 11,
     "order": "11.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0011",
+    "hdr_id": "hdr_text_stage__0011",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Tagesneuigkeiten.",
     "macro_segments": [
       {
         "id": 144,
-        "value": "hdr_segment_id__0144",
+        "value": "hdr_segment__0144",
         "order": "144.00000000000000000000"
       }
     ],
@@ -960,7 +960,7 @@
     "works": [
       {
         "id": 10,
-        "value": "hdr_work_id__0010",
+        "value": "hdr_work__0010",
         "order": "10.00000000000000000000"
       }
     ],
@@ -969,13 +969,13 @@
   "12": {
     "id": 12,
     "order": "12.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0012",
+    "hdr_id": "hdr_text_stage__0012",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Der Tag der Toten. Gegen das Evangelium des Hasses.",
     "macro_segments": [
       {
         "id": 148,
-        "value": "hdr_segment_id__0148",
+        "value": "hdr_segment__0148",
         "order": "148.00000000000000000000"
       }
     ],
@@ -983,7 +983,7 @@
     "works": [
       {
         "id": 11,
-        "value": "hdr_work_id__0011",
+        "value": "hdr_work__0011",
         "order": "11.00000000000000000000"
       }
     ],
@@ -992,13 +992,13 @@
   "13": {
     "id": 13,
     "order": "13.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0013",
+    "hdr_id": "hdr_text_stage__0013",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Wengraf, Edmund: Im Kampf gegen den Umsturz.",
     "macro_segments": [
       {
         "id": 149,
-        "value": "hdr_segment_id__0149",
+        "value": "hdr_segment__0149",
         "order": "149.00000000000000000000"
       }
     ],
@@ -1006,7 +1006,7 @@
     "works": [
       {
         "id": 12,
-        "value": "hdr_work_id__0012",
+        "value": "hdr_work__0012",
         "order": "12.00000000000000000000"
       }
     ],
@@ -1015,13 +1015,13 @@
   "14": {
     "id": 14,
     "order": "14.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0014",
+    "hdr_id": "hdr_text_stage__0014",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Wie Sacco und Vanzetti starben.",
     "macro_segments": [
       {
         "id": 150,
-        "value": "hdr_segment_id__0150",
+        "value": "hdr_segment__0150",
         "order": "150.00000000000000000000"
       }
     ],
@@ -1029,7 +1029,7 @@
     "works": [
       {
         "id": 13,
-        "value": "hdr_work_id__0013",
+        "value": "hdr_work__0013",
         "order": "13.00000000000000000000"
       }
     ],
@@ -1038,13 +1038,13 @@
   "15": {
     "id": 15,
     "order": "15.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0015",
+    "hdr_id": "hdr_text_stage__0015",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Deutschösterreich.",
     "macro_segments": [
       {
         "id": 151,
-        "value": "hdr_segment_id__0151",
+        "value": "hdr_segment__0151",
         "order": "151.00000000000000000000"
       }
     ],
@@ -1052,7 +1052,7 @@
     "works": [
       {
         "id": 14,
-        "value": "hdr_work_id__0014",
+        "value": "hdr_work__0014",
         "order": "14.00000000000000000000"
       }
     ],
@@ -1061,13 +1061,13 @@
   "16": {
     "id": 16,
     "order": "16.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0016",
+    "hdr_id": "hdr_text_stage__0016",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Anhaltung privater Automobile durch Demonstranten.",
     "macro_segments": [
       {
         "id": 152,
-        "value": "hdr_segment_id__0152",
+        "value": "hdr_segment__0152",
         "order": "152.00000000000000000000"
       }
     ],
@@ -1075,7 +1075,7 @@
     "works": [
       {
         "id": 15,
-        "value": "hdr_work_id__0015",
+        "value": "hdr_work__0015",
         "order": "15.00000000000000000000"
       }
     ],
@@ -1084,13 +1084,13 @@
   "17": {
     "id": 17,
     "order": "17.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0017",
+    "hdr_id": "hdr_text_stage__0017",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Was das Ausland wirklich sagt.",
     "macro_segments": [
       {
         "id": 153,
-        "value": "hdr_segment_id__0153",
+        "value": "hdr_segment__0153",
         "order": "153.00000000000000000000"
       }
     ],
@@ -1098,7 +1098,7 @@
     "works": [
       {
         "id": 16,
-        "value": "hdr_work_id__0016",
+        "value": "hdr_work__0016",
         "order": "16.00000000000000000000"
       }
     ],
@@ -1107,13 +1107,13 @@
   "18": {
     "id": 18,
     "order": "18.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0018",
+    "hdr_id": "hdr_text_stage__0018",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Der Tagesbefehl des Präsidenten Schober.",
     "macro_segments": [
       {
         "id": 154,
-        "value": "hdr_segment_id__0154",
+        "value": "hdr_segment__0154",
         "order": "154.00000000000000000000"
       }
     ],
@@ -1121,7 +1121,7 @@
     "works": [
       {
         "id": 17,
-        "value": "hdr_work_id__0017",
+        "value": "hdr_work__0017",
         "order": "17.00000000000000000000"
       }
     ],
@@ -1130,13 +1130,13 @@
   "19": {
     "id": 19,
     "order": "19.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0019",
+    "hdr_id": "hdr_text_stage__0019",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Tabarin [Werbung].",
     "macro_segments": [
       {
         "id": 155,
-        "value": "hdr_segment_id__0155",
+        "value": "hdr_segment__0155",
         "order": "155.00000000000000000000"
       }
     ],
@@ -1144,7 +1144,7 @@
     "works": [
       {
         "id": 18,
-        "value": "hdr_work_id__0018",
+        "value": "hdr_work__0018",
         "order": "18.00000000000000000000"
       }
     ],
@@ -1153,13 +1153,13 @@
   "20": {
     "id": 20,
     "order": "20.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0020",
+    "hdr_id": "hdr_text_stage__0020",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Der Fremdenverkehr. Mitteilungen der Wiener Fremdenverkehrskomission.",
     "macro_segments": [
       {
         "id": 156,
-        "value": "hdr_segment_id__0156",
+        "value": "hdr_segment__0156",
         "order": "156.00000000000000000000"
       }
     ],
@@ -1167,7 +1167,7 @@
     "works": [
       {
         "id": 19,
-        "value": "hdr_work_id__0019",
+        "value": "hdr_work__0019",
         "order": "19.00000000000000000000"
       }
     ],
@@ -1176,13 +1176,13 @@
   "21": {
     "id": 21,
     "order": "21.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0021",
+    "hdr_id": "hdr_text_stage__0021",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Kleine Chronik.",
     "macro_segments": [
       {
         "id": 157,
-        "value": "hdr_segment_id__0157",
+        "value": "hdr_segment__0157",
         "order": "157.00000000000000000000"
       }
     ],
@@ -1190,7 +1190,7 @@
     "works": [
       {
         "id": 20,
-        "value": "hdr_work_id__0020",
+        "value": "hdr_work__0020",
         "order": "20.00000000000000000000"
       }
     ],
@@ -1199,13 +1199,13 @@
   "22": {
     "id": 22,
     "order": "22.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0022",
+    "hdr_id": "hdr_text_stage__0022",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die holländischen Gäste in Wien.",
     "macro_segments": [
       {
         "id": 158,
-        "value": "hdr_segment_id__0158",
+        "value": "hdr_segment__0158",
         "order": "158.00000000000000000000"
       }
     ],
@@ -1213,7 +1213,7 @@
     "works": [
       {
         "id": 21,
-        "value": "hdr_work_id__0021",
+        "value": "hdr_work__0021",
         "order": "21.00000000000000000000"
       }
     ],
@@ -1222,13 +1222,13 @@
   "23": {
     "id": 23,
     "order": "23.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0023",
+    "hdr_id": "hdr_text_stage__0023",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Dank und Anerkennung der Polizei!",
     "macro_segments": [
       {
         "id": 161,
-        "value": "hdr_segment_id__0161",
+        "value": "hdr_segment__0161",
         "order": "161.00000000000000000000"
       }
     ],
@@ -1236,7 +1236,7 @@
     "works": [
       {
         "id": 22,
-        "value": "hdr_work_id__0022",
+        "value": "hdr_work__0022",
         "order": "22.00000000000000000000"
       }
     ],
@@ -1245,23 +1245,23 @@
   "24": {
     "id": 24,
     "order": "24.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0024",
+    "hdr_id": "hdr_text_stage__0024",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Was wir gesehen haben.",
     "macro_segments": [
       {
         "id": 163,
-        "value": "hdr_segment_id__0163",
+        "value": "hdr_segment__0163",
         "order": "163.00000000000000000000"
       },
       {
         "id": 164,
-        "value": "hdr_segment_id__0164",
+        "value": "hdr_segment__0164",
         "order": "164.00000000000000000000"
       },
       {
         "id": 165,
-        "value": "hdr_segment_id__0165",
+        "value": "hdr_segment__0165",
         "order": "165.00000000000000000000"
       }
     ],
@@ -1269,7 +1269,7 @@
     "works": [
       {
         "id": 23,
-        "value": "hdr_work_id__0023",
+        "value": "hdr_work__0023",
         "order": "23.00000000000000000000"
       }
     ],
@@ -1278,13 +1278,13 @@
   "25": {
     "id": 25,
     "order": "25.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0025",
+    "hdr_id": "hdr_text_stage__0025",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] eventuell: Friedrich Funder: Die Revolte in Wien abgewehrt. [oder: Wir bleiben fest?].",
     "macro_segments": [
       {
         "id": 167,
-        "value": "hdr_segment_id__0167",
+        "value": "hdr_segment__0167",
         "order": "167.00000000000000000000"
       }
     ],
@@ -1292,7 +1292,7 @@
     "works": [
       {
         "id": 24,
-        "value": "hdr_work_id__0024",
+        "value": "hdr_work__0024",
         "order": "24.00000000000000000000"
       }
     ],
@@ -1301,23 +1301,23 @@
   "26": {
     "id": 26,
     "order": "26.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0026",
+    "hdr_id": "hdr_text_stage__0026",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Was wir gesehen haben.",
     "macro_segments": [
       {
         "id": 168,
-        "value": "hdr_segment_id__0168",
+        "value": "hdr_segment__0168",
         "order": "168.00000000000000000000"
       },
       {
         "id": 169,
-        "value": "hdr_segment_id__0169",
+        "value": "hdr_segment__0169",
         "order": "169.00000000000000000000"
       },
       {
         "id": 171,
-        "value": "hdr_segment_id__0171",
+        "value": "hdr_segment__0171",
         "order": "171.00000000000000000000"
       }
     ],
@@ -1325,7 +1325,7 @@
     "works": [
       {
         "id": 25,
-        "value": "hdr_work_id__0025",
+        "value": "hdr_work__0025",
         "order": "25.00000000000000000000"
       }
     ],
@@ -1334,13 +1334,13 @@
   "27": {
     "id": 27,
     "order": "27.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0027",
+    "hdr_id": "hdr_text_stage__0027",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Ein Ausländer über die Wiener Sicherheitswache.",
     "macro_segments": [
       {
         "id": 172,
-        "value": "hdr_segment_id__0172",
+        "value": "hdr_segment__0172",
         "order": "172.00000000000000000000"
       }
     ],
@@ -1348,7 +1348,7 @@
     "works": [
       {
         "id": 26,
-        "value": "hdr_work_id__0026",
+        "value": "hdr_work__0026",
         "order": "26.00000000000000000000"
       }
     ],
@@ -1357,13 +1357,13 @@
   "28": {
     "id": 28,
     "order": "28.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0028",
+    "hdr_id": "hdr_text_stage__0028",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Feuilleton. Der Aufruhr in Wien. Schilderung eines Reichsdeutschen.",
     "macro_segments": [
       {
         "id": 174,
-        "value": "hdr_segment_id__0174",
+        "value": "hdr_segment__0174",
         "order": "174.00000000000000000000"
       }
     ],
@@ -1371,7 +1371,7 @@
     "works": [
       {
         "id": 27,
-        "value": "hdr_work_id__0027",
+        "value": "hdr_work__0027",
         "order": "27.00000000000000000000"
       }
     ],
@@ -1380,18 +1380,18 @@
   "29": {
     "id": 29,
     "order": "29.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0029",
+    "hdr_id": "hdr_text_stage__0029",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Was wir gesehen haben.",
     "macro_segments": [
       {
         "id": 175,
-        "value": "hdr_segment_id__0175",
+        "value": "hdr_segment__0175",
         "order": "175.00000000000000000000"
       },
       {
         "id": 177,
-        "value": "hdr_segment_id__0177",
+        "value": "hdr_segment__0177",
         "order": "177.00000000000000000000"
       }
     ],
@@ -1399,7 +1399,7 @@
     "works": [
       {
         "id": 28,
-        "value": "hdr_work_id__0028",
+        "value": "hdr_work__0028",
         "order": "28.00000000000000000000"
       }
     ],
@@ -1408,13 +1408,13 @@
   "30": {
     "id": 30,
     "order": "30.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0030",
+    "hdr_id": "hdr_text_stage__0030",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Der Wiederaufbaufondes der \"Reichspost\".",
     "macro_segments": [
       {
         "id": 176,
-        "value": "hdr_segment_id__0176",
+        "value": "hdr_segment__0176",
         "order": "176.00000000000000000000"
       }
     ],
@@ -1422,7 +1422,7 @@
     "works": [
       {
         "id": 29,
-        "value": "hdr_work_id__0029",
+        "value": "hdr_work__0029",
         "order": "29.00000000000000000000"
       }
     ],
@@ -1431,18 +1431,18 @@
   "31": {
     "id": 31,
     "order": "31.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0031",
+    "hdr_id": "hdr_text_stage__0031",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Deutschösterreich.",
     "macro_segments": [
       {
         "id": 179,
-        "value": "hdr_segment_id__0179",
+        "value": "hdr_segment__0179",
         "order": "179.00000000000000000000"
       },
       {
         "id": 192,
-        "value": "hdr_segment_id__0192",
+        "value": "hdr_segment__0192",
         "order": "192.00000000000000000000"
       }
     ],
@@ -1450,7 +1450,7 @@
     "works": [
       {
         "id": 30,
-        "value": "hdr_work_id__0030",
+        "value": "hdr_work__0030",
         "order": "30.00000000000000000000"
       }
     ],
@@ -1459,13 +1459,13 @@
   "32": {
     "id": 32,
     "order": "32.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0032",
+    "hdr_id": "hdr_text_stage__0032",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Herr Schober sammelt Ausreden.",
     "macro_segments": [
       {
         "id": 180,
-        "value": "hdr_segment_id__0180",
+        "value": "hdr_segment__0180",
         "order": "180.00000000000000000000"
       }
     ],
@@ -1473,7 +1473,7 @@
     "works": [
       {
         "id": 31,
-        "value": "hdr_work_id__0031",
+        "value": "hdr_work__0031",
         "order": "31.00000000000000000000"
       }
     ],
@@ -1482,13 +1482,13 @@
   "33": {
     "id": 33,
     "order": "33.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0033",
+    "hdr_id": "hdr_text_stage__0033",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Verbrecherische Leichtfertigkeit.",
     "macro_segments": [
       {
         "id": 181,
-        "value": "hdr_segment_id__0181",
+        "value": "hdr_segment__0181",
         "order": "181.00000000000000000000"
       }
     ],
@@ -1496,7 +1496,7 @@
     "works": [
       {
         "id": 32,
-        "value": "hdr_work_id__0032",
+        "value": "hdr_work__0032",
         "order": "32.00000000000000000000"
       }
     ],
@@ -1505,13 +1505,13 @@
   "34": {
     "id": 34,
     "order": "34.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0034",
+    "hdr_id": "hdr_text_stage__0034",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Deutschösterreich.",
     "macro_segments": [
       {
         "id": 182,
-        "value": "hdr_segment_id__0182",
+        "value": "hdr_segment__0182",
         "order": "182.00000000000000000000"
       }
     ],
@@ -1519,7 +1519,7 @@
     "works": [
       {
         "id": 33,
-        "value": "hdr_work_id__0033",
+        "value": "hdr_work__0033",
         "order": "33.00000000000000000000"
       }
     ],
@@ -1528,13 +1528,13 @@
   "35": {
     "id": 35,
     "order": "35.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0035",
+    "hdr_id": "hdr_text_stage__0035",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Noch ein unbefangenes Urteil über den 15. Juli.",
     "macro_segments": [
       {
         "id": 183,
-        "value": "hdr_segment_id__0183",
+        "value": "hdr_segment__0183",
         "order": "183.00000000000000000000"
       }
     ],
@@ -1542,7 +1542,7 @@
     "works": [
       {
         "id": 34,
-        "value": "hdr_work_id__0034",
+        "value": "hdr_work__0034",
         "order": "34.00000000000000000000"
       }
     ],
@@ -1551,13 +1551,13 @@
   "36": {
     "id": 36,
     "order": "36.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0036",
+    "hdr_id": "hdr_text_stage__0036",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Wieder eine Schober-Lüge entlarvt.",
     "macro_segments": [
       {
         "id": 184,
-        "value": "hdr_segment_id__0184",
+        "value": "hdr_segment__0184",
         "order": "184.00000000000000000000"
       }
     ],
@@ -1565,7 +1565,7 @@
     "works": [
       {
         "id": 35,
-        "value": "hdr_work_id__0035",
+        "value": "hdr_work__0035",
         "order": "35.00000000000000000000"
       }
     ],
@@ -1574,13 +1574,13 @@
   "37": {
     "id": 37,
     "order": "37.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0037",
+    "hdr_id": "hdr_text_stage__0037",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Ein Schreiben des österreichischen Gesandten in London.",
     "macro_segments": [
       {
         "id": 185,
-        "value": "hdr_segment_id__0185",
+        "value": "hdr_segment__0185",
         "order": "185.00000000000000000000"
       }
     ],
@@ -1588,7 +1588,7 @@
     "works": [
       {
         "id": 36,
-        "value": "hdr_work_id__0036",
+        "value": "hdr_work__0036",
         "order": "36.00000000000000000000"
       }
     ],
@@ -1597,13 +1597,13 @@
   "38": {
     "id": 38,
     "order": "38.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0038",
+    "hdr_id": "hdr_text_stage__0038",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Amerika und die Unruhen in Wien.",
     "macro_segments": [
       {
         "id": 186,
-        "value": "hdr_segment_id__0186",
+        "value": "hdr_segment__0186",
         "order": "186.00000000000000000000"
       }
     ],
@@ -1611,7 +1611,7 @@
     "works": [
       {
         "id": 37,
-        "value": "hdr_work_id__0037",
+        "value": "hdr_work__0037",
         "order": "37.00000000000000000000"
       }
     ],
@@ -1620,13 +1620,13 @@
   "39": {
     "id": 39,
     "order": "39.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0039",
+    "hdr_id": "hdr_text_stage__0039",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Das friedliche Wien. Aufrufe an die Ausländer.",
     "macro_segments": [
       {
         "id": 187,
-        "value": "hdr_segment_id__0187",
+        "value": "hdr_segment__0187",
         "order": "187.00000000000000000000"
       }
     ],
@@ -1634,7 +1634,7 @@
     "works": [
       {
         "id": 38,
-        "value": "hdr_work_id__0038",
+        "value": "hdr_work__0038",
         "order": "38.00000000000000000000"
       }
     ],
@@ -1643,13 +1643,13 @@
   "40": {
     "id": 40,
     "order": "40.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0040",
+    "hdr_id": "hdr_text_stage__0040",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die Wiener Alarmnachrichten in den Sommerfrischen.",
     "macro_segments": [
       {
         "id": 188,
-        "value": "hdr_segment_id__0188",
+        "value": "hdr_segment__0188",
         "order": "188.00000000000000000000"
       }
     ],
@@ -1657,7 +1657,7 @@
     "works": [
       {
         "id": 39,
-        "value": "hdr_work_id__0039",
+        "value": "hdr_work__0039",
         "order": "39.00000000000000000000"
       }
     ],
@@ -1666,18 +1666,18 @@
   "41": {
     "id": 41,
     "order": "41.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0041",
+    "hdr_id": "hdr_text_stage__0041",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Was wir gesehen haben.",
     "macro_segments": [
       {
         "id": 189,
-        "value": "hdr_segment_id__0189",
+        "value": "hdr_segment__0189",
         "order": "189.00000000000000000000"
       },
       {
         "id": 190,
-        "value": "hdr_segment_id__0190",
+        "value": "hdr_segment__0190",
         "order": "190.00000000000000000000"
       }
     ],
@@ -1685,7 +1685,7 @@
     "works": [
       {
         "id": 40,
-        "value": "hdr_work_id__0040",
+        "value": "hdr_work__0040",
         "order": "40.00000000000000000000"
       }
     ],
@@ -1694,13 +1694,13 @@
   "42": {
     "id": 42,
     "order": "42.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0042",
+    "hdr_id": "hdr_text_stage__0042",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Im brennenden Hause belagert. Die Erzählung eines Polizeioffiziers.",
     "macro_segments": [
       {
         "id": 191,
-        "value": "hdr_segment_id__0191",
+        "value": "hdr_segment__0191",
         "order": "191.00000000000000000000"
       }
     ],
@@ -1708,7 +1708,7 @@
     "works": [
       {
         "id": 41,
-        "value": "hdr_work_id__0041",
+        "value": "hdr_work__0041",
         "order": "41.00000000000000000000"
       }
     ],
@@ -1717,13 +1717,13 @@
   "43": {
     "id": 43,
     "order": "43.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0043",
+    "hdr_id": "hdr_text_stage__0043",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Wie auf die Wiener Jagd gemacht wurde.",
     "macro_segments": [
       {
         "id": 193,
-        "value": "hdr_segment_id__0193",
+        "value": "hdr_segment__0193",
         "order": "193.00000000000000000000"
       }
     ],
@@ -1731,7 +1731,7 @@
     "works": [
       {
         "id": 42,
-        "value": "hdr_work_id__0042",
+        "value": "hdr_work__0042",
         "order": "42.00000000000000000000"
       }
     ],
@@ -1740,13 +1740,13 @@
   "44": {
     "id": 44,
     "order": "44.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0044",
+    "hdr_id": "hdr_text_stage__0044",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Ungewöhnliche Roheit.",
     "macro_segments": [
       {
         "id": 194,
-        "value": "hdr_segment_id__0194",
+        "value": "hdr_segment__0194",
         "order": "194.00000000000000000000"
       }
     ],
@@ -1754,7 +1754,7 @@
     "works": [
       {
         "id": 43,
-        "value": "hdr_work_id__0043",
+        "value": "hdr_work__0043",
         "order": "43.00000000000000000000"
       }
     ],
@@ -1763,13 +1763,13 @@
   "45": {
     "id": 45,
     "order": "45.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0045",
+    "hdr_id": "hdr_text_stage__0045",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die Begnadigung Saccos und Vanzettis abgelehnt. Die Gefahr eines Justizmordes.",
     "macro_segments": [
       {
         "id": 195,
-        "value": "hdr_segment_id__0195",
+        "value": "hdr_segment__0195",
         "order": "195.00000000000000000000"
       }
     ],
@@ -1777,7 +1777,7 @@
     "works": [
       {
         "id": 44,
-        "value": "hdr_work_id__0044",
+        "value": "hdr_work__0044",
         "order": "44.00000000000000000000"
       }
     ],
@@ -1786,13 +1786,13 @@
   "46": {
     "id": 46,
     "order": "46.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0046",
+    "hdr_id": "hdr_text_stage__0046",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Sacco und Vanzetti hingerichtet. Die Entscheidung gegen das Weltgewissen.",
     "macro_segments": [
       {
         "id": 196,
-        "value": "hdr_segment_id__0196",
+        "value": "hdr_segment__0196",
         "order": "196.00000000000000000000"
       }
     ],
@@ -1800,7 +1800,7 @@
     "works": [
       {
         "id": 45,
-        "value": "hdr_work_id__0045",
+        "value": "hdr_work__0045",
         "order": "45.00000000000000000000"
       }
     ],
@@ -1809,13 +1809,13 @@
   "47": {
     "id": 47,
     "order": "47.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0047",
+    "hdr_id": "hdr_text_stage__0047",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Strafaufschub für Sacco und Vanzetti.",
     "macro_segments": [
       {
         "id": 197,
-        "value": "hdr_segment_id__0197",
+        "value": "hdr_segment__0197",
         "order": "197.00000000000000000000"
       }
     ],
@@ -1823,7 +1823,7 @@
     "works": [
       {
         "id": 46,
-        "value": "hdr_work_id__0046",
+        "value": "hdr_work__0046",
         "order": "46.00000000000000000000"
       }
     ],
@@ -1832,13 +1832,13 @@
   "48": {
     "id": 48,
     "order": "48.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0048",
+    "hdr_id": "hdr_text_stage__0048",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Prestigejustiz. Sacco und Vanzetti vor der Hinrichtung.",
     "macro_segments": [
       {
         "id": 198,
-        "value": "hdr_segment_id__0198",
+        "value": "hdr_segment__0198",
         "order": "198.00000000000000000000"
       }
     ],
@@ -1846,7 +1846,7 @@
     "works": [
       {
         "id": 47,
-        "value": "hdr_work_id__0047",
+        "value": "hdr_work__0047",
         "order": "47.00000000000000000000"
       }
     ],
@@ -1855,13 +1855,13 @@
   "49": {
     "id": 49,
     "order": "49.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0049",
+    "hdr_id": "hdr_text_stage__0049",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Lokalbericht.",
     "macro_segments": [
       {
         "id": 199,
-        "value": "hdr_segment_id__0199",
+        "value": "hdr_segment__0199",
         "order": "199.00000000000000000000"
       }
     ],
@@ -1869,7 +1869,7 @@
     "works": [
       {
         "id": 48,
-        "value": "hdr_work_id__0048",
+        "value": "hdr_work__0048",
         "order": "48.00000000000000000000"
       }
     ],
@@ -1878,13 +1878,13 @@
   "50": {
     "id": 50,
     "order": "50.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0050",
+    "hdr_id": "hdr_text_stage__0050",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Der Brand des Justizpalastes.",
     "macro_segments": [
       {
         "id": 200,
-        "value": "hdr_segment_id__0200",
+        "value": "hdr_segment__0200",
         "order": "200.00000000000000000000"
       }
     ],
@@ -1892,7 +1892,7 @@
     "works": [
       {
         "id": 49,
-        "value": "hdr_work_id__0049",
+        "value": "hdr_work__0049",
         "order": "49.00000000000000000000"
       }
     ],
@@ -1901,13 +1901,13 @@
   "51": {
     "id": 51,
     "order": "51.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0051",
+    "hdr_id": "hdr_text_stage__0051",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Sinclair Lewis in Wien.",
     "macro_segments": [
       {
         "id": 201,
-        "value": "hdr_segment_id__0201",
+        "value": "hdr_segment__0201",
         "order": "201.00000000000000000000"
       }
     ],
@@ -1915,7 +1915,7 @@
     "works": [
       {
         "id": 50,
-        "value": "hdr_work_id__0050",
+        "value": "hdr_work__0050",
         "order": "50.00000000000000000000"
       }
     ],
@@ -1924,13 +1924,13 @@
   "52": {
     "id": 52,
     "order": "52.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0052",
+    "hdr_id": "hdr_text_stage__0052",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Unsere Reise nach Ostende.",
     "macro_segments": [
       {
         "id": 202,
-        "value": "hdr_segment_id__0202",
+        "value": "hdr_segment__0202",
         "order": "202.00000000000000000000"
       }
     ],
@@ -1938,7 +1938,7 @@
     "works": [
       {
         "id": 51,
-        "value": "hdr_work_id__0051",
+        "value": "hdr_work__0051",
         "order": "51.00000000000000000000"
       }
     ],
@@ -1947,13 +1947,13 @@
   "53": {
     "id": 53,
     "order": "53.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0053",
+    "hdr_id": "hdr_text_stage__0053",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Zweihunderfünfzig Personen dem Landesgericht eingeliefert.",
     "macro_segments": [
       {
         "id": 203,
-        "value": "hdr_segment_id__0203",
+        "value": "hdr_segment__0203",
         "order": "203.00000000000000000000"
       }
     ],
@@ -1961,7 +1961,7 @@
     "works": [
       {
         "id": 52,
-        "value": "hdr_work_id__0052",
+        "value": "hdr_work__0052",
         "order": "52.00000000000000000000"
       }
     ],
@@ -1970,13 +1970,13 @@
   "54": {
     "id": 54,
     "order": "54.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0054",
+    "hdr_id": "hdr_text_stage__0054",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Staßenexzesse und Sicherheitswache. Ein Gespräch mit Polizeipräsidenten Schober.",
     "macro_segments": [
       {
         "id": 204,
-        "value": "hdr_segment_id__0204",
+        "value": "hdr_segment__0204",
         "order": "204.00000000000000000000"
       }
     ],
@@ -1984,7 +1984,7 @@
     "works": [
       {
         "id": 53,
-        "value": "hdr_work_id__0053",
+        "value": "hdr_work__0053",
         "order": "53.00000000000000000000"
       }
     ],
@@ -1993,13 +1993,13 @@
   "55": {
     "id": 55,
     "order": "55.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0055",
+    "hdr_id": "hdr_text_stage__0055",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die Juliverhafteten vor Gericht.",
     "macro_segments": [
       {
         "id": 205,
-        "value": "hdr_segment_id__0205",
+        "value": "hdr_segment__0205",
         "order": "205.00000000000000000000"
       }
     ],
@@ -2007,7 +2007,7 @@
     "works": [
       {
         "id": 54,
-        "value": "hdr_work_id__0054",
+        "value": "hdr_work__0054",
         "order": "54.00000000000000000000"
       }
     ],
@@ -2016,13 +2016,13 @@
   "56": {
     "id": 56,
     "order": "56.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0056",
+    "hdr_id": "hdr_text_stage__0056",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Erwiderung des Polizeipräsidenten Schober auf die sozialdemokratischen Presseangriffe.",
     "macro_segments": [
       {
         "id": 206,
-        "value": "hdr_segment_id__0206",
+        "value": "hdr_segment__0206",
         "order": "206.00000000000000000000"
       }
     ],
@@ -2030,7 +2030,7 @@
     "works": [
       {
         "id": 55,
-        "value": "hdr_work_id__0055",
+        "value": "hdr_work__0055",
         "order": "55.00000000000000000000"
       }
     ],
@@ -2039,38 +2039,38 @@
   "57": {
     "id": 57,
     "order": "57.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0057",
+    "hdr_id": "hdr_text_stage__0057",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Was wir gesehen haben.",
     "macro_segments": [
       {
         "id": 207,
-        "value": "hdr_segment_id__0207",
+        "value": "hdr_segment__0207",
         "order": "207.00000000000000000000"
       },
       {
         "id": 217,
-        "value": "hdr_segment_id__0217",
+        "value": "hdr_segment__0217",
         "order": "217.00000000000000000000"
       },
       {
         "id": 218,
-        "value": "hdr_segment_id__0218",
+        "value": "hdr_segment__0218",
         "order": "218.00000000000000000000"
       },
       {
         "id": 219,
-        "value": "hdr_segment_id__0219",
+        "value": "hdr_segment__0219",
         "order": "219.00000000000000000000"
       },
       {
         "id": 220,
-        "value": "hdr_segment_id__0220",
+        "value": "hdr_segment__0220",
         "order": "220.00000000000000000000"
       },
       {
         "id": 234,
-        "value": "hdr_segment_id__0234",
+        "value": "hdr_segment__0234",
         "order": "234.00000000000000000000"
       }
     ],
@@ -2078,7 +2078,7 @@
     "works": [
       {
         "id": 56,
-        "value": "hdr_work_id__0056",
+        "value": "hdr_work__0056",
         "order": "56.00000000000000000000"
       }
     ],
@@ -2087,13 +2087,13 @@
   "58": {
     "id": 58,
     "order": "58.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0058",
+    "hdr_id": "hdr_text_stage__0058",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Ein kräftiges Wort der Soldaten aus Neusiedl.",
     "macro_segments": [
       {
         "id": 208,
-        "value": "hdr_segment_id__0208",
+        "value": "hdr_segment__0208",
         "order": "208.00000000000000000000"
       }
     ],
@@ -2101,7 +2101,7 @@
     "works": [
       {
         "id": 57,
-        "value": "hdr_work_id__0057",
+        "value": "hdr_work__0057",
         "order": "57.00000000000000000000"
       }
     ],
@@ -2110,13 +2110,13 @@
   "59": {
     "id": 59,
     "order": "59.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0059",
+    "hdr_id": "hdr_text_stage__0059",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Für den Wiederaufbau der \"Reichspost\".",
     "macro_segments": [
       {
         "id": 209,
-        "value": "hdr_segment_id__0209",
+        "value": "hdr_segment__0209",
         "order": "209.00000000000000000000"
       }
     ],
@@ -2124,7 +2124,7 @@
     "works": [
       {
         "id": 58,
-        "value": "hdr_work_id__0058",
+        "value": "hdr_work__0058",
         "order": "58.00000000000000000000"
       }
     ],
@@ -2133,13 +2133,13 @@
   "60": {
     "id": 60,
     "order": "60.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0060",
+    "hdr_id": "hdr_text_stage__0060",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Herr Schober rüstet zu Kämpfen.",
     "macro_segments": [
       {
         "id": 210,
-        "value": "hdr_segment_id__0210",
+        "value": "hdr_segment__0210",
         "order": "210.00000000000000000000"
       }
     ],
@@ -2147,7 +2147,7 @@
     "works": [
       {
         "id": 59,
-        "value": "hdr_work_id__0059",
+        "value": "hdr_work__0059",
         "order": "59.00000000000000000000"
       }
     ],
@@ -2156,13 +2156,13 @@
   "61": {
     "id": 61,
     "order": "61.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0061",
+    "hdr_id": "hdr_text_stage__0061",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Der Sonntag im Bundeskanzleramt.",
     "macro_segments": [
       {
         "id": 211,
-        "value": "hdr_segment_id__0211",
+        "value": "hdr_segment__0211",
         "order": "211.00000000000000000000"
       }
     ],
@@ -2170,7 +2170,7 @@
     "works": [
       {
         "id": 60,
-        "value": "hdr_work_id__0060",
+        "value": "hdr_work__0060",
         "order": "60.00000000000000000000"
       }
     ],
@@ -2179,13 +2179,13 @@
   "62": {
     "id": 62,
     "order": "62.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0062",
+    "hdr_id": "hdr_text_stage__0062",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die Preßreform der Regierung.",
     "macro_segments": [
       {
         "id": 212,
-        "value": "hdr_segment_id__0212",
+        "value": "hdr_segment__0212",
         "order": "212.00000000000000000000"
       }
     ],
@@ -2193,7 +2193,7 @@
     "works": [
       {
         "id": 61,
-        "value": "hdr_work_id__0061",
+        "value": "hdr_work__0061",
         "order": "61.00000000000000000000"
       }
     ],
@@ -2202,13 +2202,13 @@
   "63": {
     "id": 63,
     "order": "63.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0063",
+    "hdr_id": "hdr_text_stage__0063",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Der Angeklagte leugnet.",
     "macro_segments": [
       {
         "id": 213,
-        "value": "hdr_segment_id__0213",
+        "value": "hdr_segment__0213",
         "order": "213.00000000000000000000"
       }
     ],
@@ -2216,7 +2216,7 @@
     "works": [
       {
         "id": 62,
-        "value": "hdr_work_id__0062",
+        "value": "hdr_work__0062",
         "order": "62.00000000000000000000"
       }
     ],
@@ -2225,13 +2225,13 @@
   "64": {
     "id": 64,
     "order": "64.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0064",
+    "hdr_id": "hdr_text_stage__0064",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Recht und Gericht.",
     "macro_segments": [
       {
         "id": 214,
-        "value": "hdr_segment_id__0214",
+        "value": "hdr_segment__0214",
         "order": "214.00000000000000000000"
       }
     ],
@@ -2239,7 +2239,7 @@
     "works": [
       {
         "id": 63,
-        "value": "hdr_work_id__0063",
+        "value": "hdr_work__0063",
         "order": "63.00000000000000000000"
       }
     ],
@@ -2248,13 +2248,13 @@
   "65": {
     "id": 65,
     "order": "65.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0065",
+    "hdr_id": "hdr_text_stage__0065",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Das Grand Hotel teilt mit:.",
     "macro_segments": [
       {
         "id": 216,
-        "value": "hdr_segment_id__0216",
+        "value": "hdr_segment__0216",
         "order": "216.00000000000000000000"
       }
     ],
@@ -2262,7 +2262,7 @@
     "works": [
       {
         "id": 64,
-        "value": "hdr_work_id__0064",
+        "value": "hdr_work__0064",
         "order": "64.00000000000000000000"
       }
     ],
@@ -2271,18 +2271,18 @@
   "66": {
     "id": 66,
     "order": "66.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0066",
+    "hdr_id": "hdr_text_stage__0066",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die Polizei hat aus Autos herausgeschossen! Was Herr Hartlieb abzuleugnen wagt.",
     "macro_segments": [
       {
         "id": 223,
-        "value": "hdr_segment_id__0223",
+        "value": "hdr_segment__0223",
         "order": "223.00000000000000000000"
       },
       {
         "id": 224,
-        "value": "hdr_segment_id__0224",
+        "value": "hdr_segment__0224",
         "order": "224.00000000000000000000"
       }
     ],
@@ -2290,7 +2290,7 @@
     "works": [
       {
         "id": 65,
-        "value": "hdr_work_id__0065",
+        "value": "hdr_work__0065",
         "order": "65.00000000000000000000"
       }
     ],
@@ -2299,13 +2299,13 @@
   "67": {
     "id": 67,
     "order": "67.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0067",
+    "hdr_id": "hdr_text_stage__0067",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Von allen Morden der feigste.",
     "macro_segments": [
       {
         "id": 225,
-        "value": "hdr_segment_id__0225",
+        "value": "hdr_segment__0225",
         "order": "225.00000000000000000000"
       }
     ],
@@ -2313,7 +2313,7 @@
     "works": [
       {
         "id": 66,
-        "value": "hdr_work_id__0066",
+        "value": "hdr_work__0066",
         "order": "66.00000000000000000000"
       }
     ],
@@ -2322,13 +2322,13 @@
   "68": {
     "id": 68,
     "order": "68.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0068",
+    "hdr_id": "hdr_text_stage__0068",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Der Bürgermeister beschimpft die Polizei.",
     "macro_segments": [
       {
         "id": 226,
-        "value": "hdr_segment_id__0226",
+        "value": "hdr_segment__0226",
         "order": "226.00000000000000000000"
       }
     ],
@@ -2336,7 +2336,7 @@
     "works": [
       {
         "id": 67,
-        "value": "hdr_work_id__0067",
+        "value": "hdr_work__0067",
         "order": "67.00000000000000000000"
       }
     ],
@@ -2345,13 +2345,13 @@
   "69": {
     "id": 69,
     "order": "69.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0069",
+    "hdr_id": "hdr_text_stage__0069",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Eysler-Premiere im Theater an der Wien.",
     "macro_segments": [
       {
         "id": 227,
-        "value": "hdr_segment_id__0227",
+        "value": "hdr_segment__0227",
         "order": "227.00000000000000000000"
       }
     ],
@@ -2359,7 +2359,7 @@
     "works": [
       {
         "id": 68,
-        "value": "hdr_work_id__0068",
+        "value": "hdr_work__0068",
         "order": "68.00000000000000000000"
       }
     ],
@@ -2368,13 +2368,13 @@
   "70": {
     "id": 70,
     "order": "70.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0070",
+    "hdr_id": "hdr_text_stage__0070",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Karl Marilaun: Blick auf die Esplanade. Ischler Hochsommerbrief.",
     "macro_segments": [
       {
         "id": 228,
-        "value": "hdr_segment_id__0228",
+        "value": "hdr_segment__0228",
         "order": "228.00000000000000000000"
       }
     ],
@@ -2382,7 +2382,7 @@
     "works": [
       {
         "id": 69,
-        "value": "hdr_work_id__0069",
+        "value": "hdr_work__0069",
         "order": "69.00000000000000000000"
       }
     ],
@@ -2391,13 +2391,13 @@
   "71": {
     "id": 71,
     "order": "71.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0071",
+    "hdr_id": "hdr_text_stage__0071",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published - unknown, Der Tag, 15.09.1927, S. 7.]",
     "macro_segments": [
       {
         "id": 229,
-        "value": "hdr_segment_id__0229",
+        "value": "hdr_segment__0229",
         "order": "229.00000000000000000000"
       }
     ],
@@ -2405,7 +2405,7 @@
     "works": [
       {
         "id": 70,
-        "value": "hdr_work_id__0070",
+        "value": "hdr_work__0070",
         "order": "70.00000000000000000000"
       }
     ],
@@ -2414,23 +2414,23 @@
   "72": {
     "id": 72,
     "order": "72.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0072",
+    "hdr_id": "hdr_text_stage__0072",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die Wahrheit über die \"Polizeiaktion\" am 15. Juli.",
     "macro_segments": [
       {
         "id": 230,
-        "value": "hdr_segment_id__0230",
+        "value": "hdr_segment__0230",
         "order": "230.00000000000000000000"
       },
       {
         "id": 232,
-        "value": "hdr_segment_id__0232",
+        "value": "hdr_segment__0232",
         "order": "232.00000000000000000000"
       },
       {
         "id": 237,
-        "value": "hdr_segment_id__0237",
+        "value": "hdr_segment__0237",
         "order": "237.00000000000000000000"
       }
     ],
@@ -2438,7 +2438,7 @@
     "works": [
       {
         "id": 71,
-        "value": "hdr_work_id__0071",
+        "value": "hdr_work__0071",
         "order": "71.00000000000000000000"
       }
     ],
@@ -2447,13 +2447,13 @@
   "73": {
     "id": 73,
     "order": "73.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0073",
+    "hdr_id": "hdr_text_stage__0073",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Dank für \"ideelle Taten\".",
     "macro_segments": [
       {
         "id": 235,
-        "value": "hdr_segment_id__0235",
+        "value": "hdr_segment__0235",
         "order": "235.00000000000000000000"
       }
     ],
@@ -2461,7 +2461,7 @@
     "works": [
       {
         "id": 72,
-        "value": "hdr_work_id__0072",
+        "value": "hdr_work__0072",
         "order": "72.00000000000000000000"
       }
     ],
@@ -2470,13 +2470,13 @@
   "74": {
     "id": 74,
     "order": "74.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0074",
+    "hdr_id": "hdr_text_stage__0074",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Allerlei Beobachter.",
     "macro_segments": [
       {
         "id": 236,
-        "value": "hdr_segment_id__0236",
+        "value": "hdr_segment__0236",
         "order": "236.00000000000000000000"
       }
     ],
@@ -2484,7 +2484,7 @@
     "works": [
       {
         "id": 73,
-        "value": "hdr_work_id__0073",
+        "value": "hdr_work__0073",
         "order": "73.00000000000000000000"
       }
     ],
@@ -2493,13 +2493,13 @@
   "75": {
     "id": 75,
     "order": "75.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0075",
+    "hdr_id": "hdr_text_stage__0075",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Auszeichnungen bei der Polizeidirektion.",
     "macro_segments": [
       {
         "id": 238,
-        "value": "hdr_segment_id__0238",
+        "value": "hdr_segment__0238",
         "order": "238.00000000000000000000"
       }
     ],
@@ -2507,7 +2507,7 @@
     "works": [
       {
         "id": 74,
-        "value": "hdr_work_id__0074",
+        "value": "hdr_work__0074",
         "order": "74.00000000000000000000"
       }
     ],
@@ -2516,13 +2516,13 @@
   "76": {
     "id": 76,
     "order": "76.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0076",
+    "hdr_id": "hdr_text_stage__0076",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die Wiener Polizei in den Aufruhrtagen.",
     "macro_segments": [
       {
         "id": 239,
-        "value": "hdr_segment_id__0239",
+        "value": "hdr_segment__0239",
         "order": "239.00000000000000000000"
       }
     ],
@@ -2530,7 +2530,7 @@
     "works": [
       {
         "id": 75,
-        "value": "hdr_work_id__0075",
+        "value": "hdr_work__0075",
         "order": "75.00000000000000000000"
       }
     ],
@@ -2539,13 +2539,13 @@
   "77": {
     "id": 77,
     "order": "77.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0077",
+    "hdr_id": "hdr_text_stage__0077",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Schobers Ausreden widerlegt. Der süddeutsche Polizeifachmann über die \"beste Polizei der Welt.\".",
     "macro_segments": [
       {
         "id": 240,
-        "value": "hdr_segment_id__0240",
+        "value": "hdr_segment__0240",
         "order": "240.00000000000000000000"
       }
     ],
@@ -2553,7 +2553,7 @@
     "works": [
       {
         "id": 76,
-        "value": "hdr_work_id__0076",
+        "value": "hdr_work__0076",
         "order": "76.00000000000000000000"
       }
     ],
@@ -2562,13 +2562,13 @@
   "78": {
     "id": 78,
     "order": "78.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0078",
+    "hdr_id": "hdr_text_stage__0078",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Die Amnestiedebatte im Justizausschuß.",
     "macro_segments": [
       {
         "id": 241,
-        "value": "hdr_segment_id__0241",
+        "value": "hdr_segment__0241",
         "order": "241.00000000000000000000"
       }
     ],
@@ -2576,7 +2576,7 @@
     "works": [
       {
         "id": 77,
-        "value": "hdr_work_id__0077",
+        "value": "hdr_work__0077",
         "order": "77.00000000000000000000"
       }
     ],
@@ -2585,18 +2585,18 @@
   "79": {
     "id": 79,
     "order": "79.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0079",
+    "hdr_id": "hdr_text_stage__0079",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Schnell fertig ist der Staatsanwalt mit Strafanzeigen wegen polizeilicher Verbrechen!",
     "macro_segments": [
       {
         "id": 242,
-        "value": "hdr_segment_id__0242",
+        "value": "hdr_segment__0242",
         "order": "242.00000000000000000000"
       },
       {
         "id": 243,
-        "value": "hdr_segment_id__0243",
+        "value": "hdr_segment__0243",
         "order": "243.00000000000000000000"
       }
     ],
@@ -2604,7 +2604,7 @@
     "works": [
       {
         "id": 78,
-        "value": "hdr_work_id__0078",
+        "value": "hdr_work__0078",
         "order": "78.00000000000000000000"
       }
     ],
@@ -2613,13 +2613,13 @@
   "80": {
     "id": 80,
     "order": "80.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0080",
+    "hdr_id": "hdr_text_stage__0080",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Tagesneuigkeiten.",
     "macro_segments": [
       {
         "id": 244,
-        "value": "hdr_segment_id__0244",
+        "value": "hdr_segment__0244",
         "order": "244.00000000000000000000"
       }
     ],
@@ -2627,7 +2627,7 @@
     "works": [
       {
         "id": 79,
-        "value": "hdr_work_id__0079",
+        "value": "hdr_work__0079",
         "order": "79.00000000000000000000"
       }
     ],
@@ -2636,13 +2636,13 @@
   "81": {
     "id": 81,
     "order": "81.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0081",
+    "hdr_id": "hdr_text_stage__0081",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Hetze statt Beruhigung. Die sozialdemokratische Kampagne gegen die Polizei.",
     "macro_segments": [
       {
         "id": 245,
-        "value": "hdr_segment_id__0245",
+        "value": "hdr_segment__0245",
         "order": "245.00000000000000000000"
       }
     ],
@@ -2650,7 +2650,7 @@
     "works": [
       {
         "id": 80,
-        "value": "hdr_work_id__0080",
+        "value": "hdr_work__0080",
         "order": "80.00000000000000000000"
       }
     ],
@@ -2659,13 +2659,13 @@
   "82": {
     "id": 82,
     "order": "82.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0082",
+    "hdr_id": "hdr_text_stage__0082",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Das abgelehnte Demissiongesuch Schobers.",
     "macro_segments": [
       {
         "id": 247,
-        "value": "hdr_segment_id__0247",
+        "value": "hdr_segment__0247",
         "order": "247.00000000000000000000"
       }
     ],
@@ -2673,7 +2673,7 @@
     "works": [
       {
         "id": 81,
-        "value": "hdr_work_id__0081",
+        "value": "hdr_work__0081",
         "order": "81.00000000000000000000"
       }
     ],
@@ -2682,13 +2682,13 @@
   "83": {
     "id": 83,
     "order": "83.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0083",
+    "hdr_id": "hdr_text_stage__0083",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Ablehung des Demissionsgesuches des Präsidenten Schober.",
     "macro_segments": [
       {
         "id": 252,
-        "value": "hdr_segment_id__0252",
+        "value": "hdr_segment__0252",
         "order": "252.00000000000000000000"
       }
     ],
@@ -2696,7 +2696,7 @@
     "works": [
       {
         "id": 82,
-        "value": "hdr_work_id__0082",
+        "value": "hdr_work__0082",
         "order": "82.00000000000000000000"
       }
     ],
@@ -2705,13 +2705,13 @@
   "84": {
     "id": 84,
     "order": "84.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0084",
+    "hdr_id": "hdr_text_stage__0084",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Weihburg-Bar [Werbung].",
     "macro_segments": [
       {
         "id": 253,
-        "value": "hdr_segment_id__0253",
+        "value": "hdr_segment__0253",
         "order": "253.00000000000000000000"
       }
     ],
@@ -2719,7 +2719,7 @@
     "works": [
       {
         "id": 83,
-        "value": "hdr_work_id__0083",
+        "value": "hdr_work__0083",
         "order": "83.00000000000000000000"
       }
     ],
@@ -2728,13 +2728,13 @@
   "85": {
     "id": 85,
     "order": "85.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0085",
+    "hdr_id": "hdr_text_stage__0085",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Capua [Werbung].",
     "macro_segments": [
       {
         "id": 254,
-        "value": "hdr_segment_id__0254",
+        "value": "hdr_segment__0254",
         "order": "254.00000000000000000000"
       }
     ],
@@ -2742,7 +2742,7 @@
     "works": [
       {
         "id": 84,
-        "value": "hdr_work_id__0084",
+        "value": "hdr_work__0084",
         "order": "84.00000000000000000000"
       }
     ],
@@ -2751,13 +2751,13 @@
   "86": {
     "id": 86,
     "order": "86.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0086",
+    "hdr_id": "hdr_text_stage__0086",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Femina [Werbung].",
     "macro_segments": [
       {
         "id": 255,
-        "value": "hdr_segment_id__0255",
+        "value": "hdr_segment__0255",
         "order": "255.00000000000000000000"
       }
     ],
@@ -2765,7 +2765,7 @@
     "works": [
       {
         "id": 85,
-        "value": "hdr_work_id__0085",
+        "value": "hdr_work__0085",
         "order": "85.00000000000000000000"
       }
     ],
@@ -2774,13 +2774,13 @@
   "87": {
     "id": 87,
     "order": "87.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0087",
+    "hdr_id": "hdr_text_stage__0087",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Bisher 99 Tote.",
     "macro_segments": [
       {
         "id": 256,
-        "value": "hdr_segment_id__0256",
+        "value": "hdr_segment__0256",
         "order": "256.00000000000000000000"
       }
     ],
@@ -2788,7 +2788,7 @@
     "works": [
       {
         "id": 86,
-        "value": "hdr_work_id__0086",
+        "value": "hdr_work__0086",
         "order": "86.00000000000000000000"
       }
     ],
@@ -2797,13 +2797,13 @@
   "88": {
     "id": 88,
     "order": "88.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0088",
+    "hdr_id": "hdr_text_stage__0088",
     "stage_description": "Letter (probably lost) - item",
     "stage_label": "[indiv. letter] An das / Dreck Schwein / Karl Krauß",
     "macro_segments": [
       {
         "id": 248,
-        "value": "hdr_segment_id__0248",
+        "value": "hdr_segment__0248",
         "order": "248.00000000000000000000"
       }
     ],
@@ -2811,7 +2811,7 @@
     "works": [
       {
         "id": 87,
-        "value": "hdr_work_id__0087",
+        "value": "hdr_work__0087",
         "order": "87.00000000000000000000"
       }
     ],
@@ -2820,13 +2820,13 @@
   "89": {
     "id": 89,
     "order": "89.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0089",
+    "hdr_id": "hdr_text_stage__0089",
     "stage_description": "Letter (probably lost) - item",
     "stage_label": "[indiv. letter] Verehrter Herr Kraus! / Dank, innigsten Dank für den jüngsten Beweis",
     "macro_segments": [
       {
         "id": 249,
-        "value": "hdr_segment_id__0249",
+        "value": "hdr_segment__0249",
         "order": "249.00000000000000000000"
       }
     ],
@@ -2834,7 +2834,7 @@
     "works": [
       {
         "id": 88,
-        "value": "hdr_work_id__0088",
+        "value": "hdr_work__0088",
         "order": "88.00000000000000000000"
       }
     ],
@@ -2843,13 +2843,13 @@
   "90": {
     "id": 90,
     "order": "90.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0090",
+    "hdr_id": "hdr_text_stage__0090",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Der Obmann der Vereinigung der Konzeptsbeamten der Polizei-",
     "macro_segments": [
       {
         "id": 250,
-        "value": "hdr_segment_id__0250",
+        "value": "hdr_segment__0250",
         "order": "250.00000000000000000000"
       }
     ],
@@ -2857,7 +2857,7 @@
     "works": [
       {
         "id": 89,
-        "value": "hdr_work_id__0089",
+        "value": "hdr_work__0089",
         "order": "89.00000000000000000000"
       }
     ],
@@ -2866,13 +2866,13 @@
   "91": {
     "id": 91,
     "order": "91.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0091",
+    "hdr_id": "hdr_text_stage__0091",
     "stage_description": "Letter (probably lost) - item",
     "stage_label": "[indiv. letter] Zuschrift eines Staatsbeamten: / Sehr geehrter Herr!",
     "macro_segments": [
       {
         "id": 251,
-        "value": "hdr_segment_id__0251",
+        "value": "hdr_segment__0251",
         "order": "251.00000000000000000000"
       }
     ],
@@ -2880,7 +2880,7 @@
     "works": [
       {
         "id": 90,
-        "value": "hdr_work_id__0090",
+        "value": "hdr_work__0090",
         "order": "90.00000000000000000000"
       }
     ],
@@ -2889,13 +2889,13 @@
   "92": {
     "id": 92,
     "order": "92.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0092",
+    "hdr_id": "hdr_text_stage__0092",
     "stage_description": "Poster (published) - manifestation",
     "stage_label": "[published poster] An den Polizeipräsidenten von Wien ...",
     "macro_segments": [
       {
         "id": 246,
-        "value": "hdr_segment_id__0246",
+        "value": "hdr_segment__0246",
         "order": "246.00000000000000000000"
       }
     ],
@@ -2903,7 +2903,7 @@
     "works": [
       {
         "id": 91,
-        "value": "hdr_work_id__0091",
+        "value": "hdr_work__0091",
         "order": "91.00000000000000000000"
       }
     ],
@@ -2912,13 +2912,13 @@
   "93": {
     "id": 93,
     "order": "93.00000000000000000000",
-    "hdr_id": "hdr_text_stage_id__0093",
+    "hdr_id": "hdr_text_stage__0093",
     "stage_description": "Published (in newspapers and other sources) - manifestations, mostly, not items (ANNO etc.)",
     "stage_label": "[published] Einstellung des Strafverfahrens gegen Leon Sklarz und Siegfried Neuhöfer. In: Neue Freie Presse. Morgenblatt. Wien, 09.08.1927, S. 5.",
     "macro_segments": [
       {
         "id": 257,
-        "value": "hdr_segment_id__0257",
+        "value": "hdr_segment__0257",
         "order": "257.00000000000000000000"
       }
     ],
@@ -2926,7 +2926,7 @@
     "works": [
       {
         "id": 92,
-        "value": "hdr_work_id__0092",
+        "value": "hdr_work__0092",
         "order": "92.00000000000000000000"
       }
     ],
