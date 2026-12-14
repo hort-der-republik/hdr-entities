@@ -15,12 +15,35 @@
         "id": 3,
         "value": "hdr_sub_dossier__0003",
         "order": "3.00000000000000000000"
+      },
+      {
+        "id": 5,
+        "value": "hdr_sub_dossier__0005",
+        "order": "5.00000000000000000000"
+      },
+      {
+        "id": 6,
+        "value": "hdr_sub_dossier__0006",
+        "order": "6.00000000000000000000"
+      },
+      {
+        "id": 7,
+        "value": "hdr_sub_dossier__0007",
+        "order": "7.00000000000000000000"
+      },
+      {
+        "id": 8,
+        "value": "hdr_sub_dossier__0008",
+        "order": "8.00000000000000000000"
       }
     ],
     "signature": "Cod. Ser. n. 30530–30533",
     "link": "https://data.onb.ac.at/rec/AC13921506",
-    "institution": "Österreichische Nationalbibliothek – Literaturarchiv",
-    "institution_gnd": ""
+    "repository": "Österreichische Nationalbibliothek",
+    "institution_gnd": "",
+    "country": "Österreich",
+    "collection": "Literaturarchiv",
+    "settlement": "Wien"
   },
   "2": {
     "id": 2,
@@ -31,8 +54,11 @@
     "sets": [],
     "signature": null,
     "link": "",
-    "institution": "Wienbibliothek im Rathaus – Handschriftensammlung",
-    "institution_gnd": ""
+    "repository": "Wienbibliothek im Rathaus",
+    "institution_gnd": "",
+    "country": "Österreich",
+    "collection": "Handschriftensammlung",
+    "settlement": "Wien"
   },
   "3": {
     "id": 3,
@@ -49,8 +75,11 @@
     ],
     "signature": null,
     "link": "https://fackel.oeaw.ac.at",
-    "institution": "Österreichische Akademie der Wissenschaften – Austrian Centre for Digital Humanities",
-    "institution_gnd": ""
+    "repository": "Österreichische Akademie der Wissenschaften",
+    "institution_gnd": "",
+    "country": "Österreich",
+    "collection": "Austrian Centre for Digital Humanities",
+    "settlement": "Wien"
   },
   "4": {
     "id": 4,
@@ -67,7 +96,10 @@
     ],
     "signature": null,
     "link": "https://anno.onb.ac.at",
-    "institution": "Österreichische Nationalbibliothek – Austrian Newspapers Online",
-    "institution_gnd": ""
+    "repository": "Österreichische Nationalbibliothek",
+    "institution_gnd": "",
+    "country": "Österreich",
+    "collection": "Austrian Newspapers Online",
+    "settlement": "Wien"
   }
 }

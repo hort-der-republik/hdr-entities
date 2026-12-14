@@ -1727,11 +1727,25 @@
     ],
     "stages": [],
     "sub_dossier_sometime_later": [],
-    "sub_dossier_group_en": null,
-    "sub_dossier_provenance": [],
+    "sub_dossier_group_en": {
+      "id": 23833,
+      "value": "Avant-texte of \"Der Hort der Republik\"",
+      "color": "light-brown"
+    },
+    "sub_dossier_provenance": [
+      {
+        "id": 1,
+        "value": "archive_material_onb",
+        "order": "1.00000000000000000000"
+      }
+    ],
     "sub_dossier_condition": "",
     "decription_de": "erste Textträger des kontinuierlichen Texts, Druckfahnen (vor dem Umbruch)",
-    "sub_dossier_group_de": null,
+    "sub_dossier_group_de": {
+      "id": 24560,
+      "value": "Avant-texte von „Der Hort der Republik“",
+      "color": "light-brown"
+    },
     "carrier_order": {
       "id": 25864,
       "value": "yes",
@@ -1760,11 +1774,25 @@
     ],
     "stages": [],
     "sub_dossier_sometime_later": [],
-    "sub_dossier_group_en": null,
-    "sub_dossier_provenance": [],
+    "sub_dossier_group_en": {
+      "id": 23833,
+      "value": "Avant-texte of \"Der Hort der Republik\"",
+      "color": "light-brown"
+    },
+    "sub_dossier_provenance": [
+      {
+        "id": 1,
+        "value": "archive_material_onb",
+        "order": "1.00000000000000000000"
+      }
+    ],
     "sub_dossier_condition": "",
     "decription_de": "",
-    "sub_dossier_group_de": null,
+    "sub_dossier_group_de": {
+      "id": 24560,
+      "value": "Avant-texte von „Der Hort der Republik“",
+      "color": "light-brown"
+    },
     "carrier_order": null
   },
   "7": {
@@ -1819,11 +1847,2258 @@
     ],
     "stages": [],
     "sub_dossier_sometime_later": [],
-    "sub_dossier_group_en": null,
-    "sub_dossier_provenance": [],
+    "sub_dossier_group_en": {
+      "id": 23833,
+      "value": "Avant-texte of \"Der Hort der Republik\"",
+      "color": "light-brown"
+    },
+    "sub_dossier_provenance": [
+      {
+        "id": 1,
+        "value": "archive_material_onb",
+        "order": "1.00000000000000000000"
+      }
+    ],
     "sub_dossier_condition": "",
     "decription_de": "",
-    "sub_dossier_group_de": null,
+    "sub_dossier_group_de": {
+      "id": 24560,
+      "value": "Avant-texte von „Der Hort der Republik“",
+      "color": "light-brown"
+    },
+    "carrier_order": null
+  },
+  "8": {
+    "id": 8,
+    "order": "8.00000000000000000000",
+    "hdr_id": "hdr_sub_dossier__0008",
+    "label": "undetermined_onb",
+    "description_en": "provisional subdossier - disambiguate",
+    "sub_dossier_next": [],
+    "sub_dossier_later": [],
+    "carriers": [
+      {
+        "id": 1,
+        "value": "hdr_carrier__0001",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "hdr_carrier__0002",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "hdr_carrier__0003",
+        "order": "3.00000000000000000000"
+      },
+      {
+        "id": 4,
+        "value": "hdr_carrier__0004",
+        "order": "4.00000000000000000000"
+      },
+      {
+        "id": 7,
+        "value": "hdr_carrier__0007",
+        "order": "7.00000000000000000000"
+      },
+      {
+        "id": 102,
+        "value": "hdr_carrier__0102",
+        "order": "102.00000000000000000000"
+      },
+      {
+        "id": 103,
+        "value": "hdr_carrier__0103",
+        "order": "103.00000000000000000000"
+      },
+      {
+        "id": 104,
+        "value": "hdr_carrier__0104",
+        "order": "104.00000000000000000000"
+      },
+      {
+        "id": 105,
+        "value": "hdr_carrier__0105",
+        "order": "105.00000000000000000000"
+      },
+      {
+        "id": 106,
+        "value": "hdr_carrier__0106",
+        "order": "106.00000000000000000000"
+      },
+      {
+        "id": 107,
+        "value": "hdr_carrier__0107",
+        "order": "107.00000000000000000000"
+      },
+      {
+        "id": 108,
+        "value": "hdr_carrier__0108",
+        "order": "108.00000000000000000000"
+      },
+      {
+        "id": 109,
+        "value": "hdr_carrier__0109",
+        "order": "109.00000000000000000000"
+      },
+      {
+        "id": 110,
+        "value": "hdr_carrier__0110",
+        "order": "110.00000000000000000000"
+      },
+      {
+        "id": 111,
+        "value": "hdr_carrier__0111",
+        "order": "111.00000000000000000000"
+      },
+      {
+        "id": 112,
+        "value": "hdr_carrier__0112",
+        "order": "112.00000000000000000000"
+      },
+      {
+        "id": 113,
+        "value": "hdr_carrier__0113",
+        "order": "113.00000000000000000000"
+      },
+      {
+        "id": 114,
+        "value": "hdr_carrier__0114",
+        "order": "114.00000000000000000000"
+      },
+      {
+        "id": 115,
+        "value": "hdr_carrier__0115",
+        "order": "115.00000000000000000000"
+      },
+      {
+        "id": 116,
+        "value": "hdr_carrier__0116",
+        "order": "116.00000000000000000000"
+      },
+      {
+        "id": 117,
+        "value": "hdr_carrier__0117",
+        "order": "117.00000000000000000000"
+      },
+      {
+        "id": 118,
+        "value": "hdr_carrier__0118",
+        "order": "118.00000000000000000000"
+      },
+      {
+        "id": 119,
+        "value": "hdr_carrier__0119",
+        "order": "119.00000000000000000000"
+      },
+      {
+        "id": 120,
+        "value": "hdr_carrier__0120",
+        "order": "120.00000000000000000000"
+      },
+      {
+        "id": 121,
+        "value": "hdr_carrier__0121",
+        "order": "121.00000000000000000000"
+      },
+      {
+        "id": 122,
+        "value": "hdr_carrier__0122",
+        "order": "122.00000000000000000000"
+      },
+      {
+        "id": 123,
+        "value": "hdr_carrier__0123",
+        "order": "123.00000000000000000000"
+      },
+      {
+        "id": 124,
+        "value": "hdr_carrier__0124",
+        "order": "124.00000000000000000000"
+      },
+      {
+        "id": 125,
+        "value": "hdr_carrier__0125",
+        "order": "125.00000000000000000000"
+      },
+      {
+        "id": 126,
+        "value": "hdr_carrier__0126",
+        "order": "126.00000000000000000000"
+      },
+      {
+        "id": 127,
+        "value": "hdr_carrier__0127",
+        "order": "127.00000000000000000000"
+      },
+      {
+        "id": 128,
+        "value": "hdr_carrier__0128",
+        "order": "128.00000000000000000000"
+      },
+      {
+        "id": 129,
+        "value": "hdr_carrier__0129",
+        "order": "129.00000000000000000000"
+      },
+      {
+        "id": 130,
+        "value": "hdr_carrier__0130",
+        "order": "130.00000000000000000000"
+      },
+      {
+        "id": 131,
+        "value": "hdr_carrier__0131",
+        "order": "131.00000000000000000000"
+      },
+      {
+        "id": 132,
+        "value": "hdr_carrier__0132",
+        "order": "132.00000000000000000000"
+      },
+      {
+        "id": 133,
+        "value": "hdr_carrier__0133",
+        "order": "133.00000000000000000000"
+      },
+      {
+        "id": 134,
+        "value": "hdr_carrier__0134",
+        "order": "134.00000000000000000000"
+      },
+      {
+        "id": 135,
+        "value": "hdr_carrier__0135",
+        "order": "135.00000000000000000000"
+      },
+      {
+        "id": 136,
+        "value": "hdr_carrier__0136",
+        "order": "136.00000000000000000000"
+      },
+      {
+        "id": 137,
+        "value": "hdr_carrier__0137",
+        "order": "137.00000000000000000000"
+      },
+      {
+        "id": 138,
+        "value": "hdr_carrier__0138",
+        "order": "138.00000000000000000000"
+      },
+      {
+        "id": 139,
+        "value": "hdr_carrier__0139",
+        "order": "139.00000000000000000000"
+      },
+      {
+        "id": 140,
+        "value": "hdr_carrier__0140",
+        "order": "140.00000000000000000000"
+      },
+      {
+        "id": 141,
+        "value": "hdr_carrier__0141",
+        "order": "141.00000000000000000000"
+      },
+      {
+        "id": 142,
+        "value": "hdr_carrier__0142",
+        "order": "142.00000000000000000000"
+      },
+      {
+        "id": 143,
+        "value": "hdr_carrier__0143",
+        "order": "143.00000000000000000000"
+      },
+      {
+        "id": 144,
+        "value": "hdr_carrier__0144",
+        "order": "144.00000000000000000000"
+      },
+      {
+        "id": 145,
+        "value": "hdr_carrier__0145",
+        "order": "145.00000000000000000000"
+      },
+      {
+        "id": 146,
+        "value": "hdr_carrier__0146",
+        "order": "146.00000000000000000000"
+      },
+      {
+        "id": 147,
+        "value": "hdr_carrier__0147",
+        "order": "147.00000000000000000000"
+      },
+      {
+        "id": 148,
+        "value": "hdr_carrier__0148",
+        "order": "148.00000000000000000000"
+      },
+      {
+        "id": 149,
+        "value": "hdr_carrier__0149",
+        "order": "149.00000000000000000000"
+      },
+      {
+        "id": 150,
+        "value": "hdr_carrier__0150",
+        "order": "150.00000000000000000000"
+      },
+      {
+        "id": 151,
+        "value": "hdr_carrier__0151",
+        "order": "151.00000000000000000000"
+      },
+      {
+        "id": 152,
+        "value": "hdr_carrier__0152",
+        "order": "152.00000000000000000000"
+      },
+      {
+        "id": 153,
+        "value": "hdr_carrier__0153",
+        "order": "153.00000000000000000000"
+      },
+      {
+        "id": 154,
+        "value": "hdr_carrier__0154",
+        "order": "154.00000000000000000000"
+      },
+      {
+        "id": 155,
+        "value": "hdr_carrier__0155",
+        "order": "155.00000000000000000000"
+      },
+      {
+        "id": 156,
+        "value": "hdr_carrier__0156",
+        "order": "156.00000000000000000000"
+      },
+      {
+        "id": 157,
+        "value": "hdr_carrier__0157",
+        "order": "157.00000000000000000000"
+      },
+      {
+        "id": 158,
+        "value": "hdr_carrier__0158",
+        "order": "158.00000000000000000000"
+      },
+      {
+        "id": 159,
+        "value": "hdr_carrier__0159",
+        "order": "159.00000000000000000000"
+      },
+      {
+        "id": 160,
+        "value": "hdr_carrier__0160",
+        "order": "160.00000000000000000000"
+      },
+      {
+        "id": 161,
+        "value": "hdr_carrier__0161",
+        "order": "161.00000000000000000000"
+      },
+      {
+        "id": 162,
+        "value": "hdr_carrier__0162",
+        "order": "162.00000000000000000000"
+      },
+      {
+        "id": 163,
+        "value": "hdr_carrier__0163",
+        "order": "163.00000000000000000000"
+      },
+      {
+        "id": 164,
+        "value": "hdr_carrier__0164",
+        "order": "164.00000000000000000000"
+      },
+      {
+        "id": 165,
+        "value": "hdr_carrier__0165",
+        "order": "165.00000000000000000000"
+      },
+      {
+        "id": 166,
+        "value": "hdr_carrier__0166",
+        "order": "166.00000000000000000000"
+      },
+      {
+        "id": 167,
+        "value": "hdr_carrier__0167",
+        "order": "167.00000000000000000000"
+      },
+      {
+        "id": 168,
+        "value": "hdr_carrier__0168",
+        "order": "168.00000000000000000000"
+      },
+      {
+        "id": 169,
+        "value": "hdr_carrier__0169",
+        "order": "169.00000000000000000000"
+      },
+      {
+        "id": 170,
+        "value": "hdr_carrier__0170",
+        "order": "170.00000000000000000000"
+      },
+      {
+        "id": 171,
+        "value": "hdr_carrier__0171",
+        "order": "171.00000000000000000000"
+      },
+      {
+        "id": 172,
+        "value": "hdr_carrier__0172",
+        "order": "172.00000000000000000000"
+      },
+      {
+        "id": 173,
+        "value": "hdr_carrier__0173",
+        "order": "173.00000000000000000000"
+      },
+      {
+        "id": 174,
+        "value": "hdr_carrier__0174",
+        "order": "174.00000000000000000000"
+      },
+      {
+        "id": 175,
+        "value": "hdr_carrier__0175",
+        "order": "175.00000000000000000000"
+      },
+      {
+        "id": 176,
+        "value": "hdr_carrier__0176",
+        "order": "176.00000000000000000000"
+      },
+      {
+        "id": 177,
+        "value": "hdr_carrier__0177",
+        "order": "177.00000000000000000000"
+      },
+      {
+        "id": 178,
+        "value": "hdr_carrier__0178",
+        "order": "178.00000000000000000000"
+      },
+      {
+        "id": 179,
+        "value": "hdr_carrier__0179",
+        "order": "179.00000000000000000000"
+      },
+      {
+        "id": 180,
+        "value": "hdr_carrier__0180",
+        "order": "180.00000000000000000000"
+      },
+      {
+        "id": 181,
+        "value": "hdr_carrier__0181",
+        "order": "181.00000000000000000000"
+      },
+      {
+        "id": 182,
+        "value": "hdr_carrier__0182",
+        "order": "182.00000000000000000000"
+      },
+      {
+        "id": 183,
+        "value": "hdr_carrier__0183",
+        "order": "183.00000000000000000000"
+      },
+      {
+        "id": 184,
+        "value": "hdr_carrier__0184",
+        "order": "184.00000000000000000000"
+      },
+      {
+        "id": 185,
+        "value": "hdr_carrier__0185",
+        "order": "185.00000000000000000000"
+      },
+      {
+        "id": 186,
+        "value": "hdr_carrier__0186",
+        "order": "186.00000000000000000000"
+      },
+      {
+        "id": 187,
+        "value": "hdr_carrier__0187",
+        "order": "187.00000000000000000000"
+      },
+      {
+        "id": 188,
+        "value": "hdr_carrier__0188",
+        "order": "188.00000000000000000000"
+      },
+      {
+        "id": 189,
+        "value": "hdr_carrier__0189",
+        "order": "189.00000000000000000000"
+      },
+      {
+        "id": 190,
+        "value": "hdr_carrier__0190",
+        "order": "190.00000000000000000000"
+      },
+      {
+        "id": 191,
+        "value": "hdr_carrier__0191",
+        "order": "191.00000000000000000000"
+      },
+      {
+        "id": 192,
+        "value": "hdr_carrier__0192",
+        "order": "192.00000000000000000000"
+      },
+      {
+        "id": 193,
+        "value": "hdr_carrier__0193",
+        "order": "193.00000000000000000000"
+      },
+      {
+        "id": 194,
+        "value": "hdr_carrier__0194",
+        "order": "194.00000000000000000000"
+      },
+      {
+        "id": 195,
+        "value": "hdr_carrier__0195",
+        "order": "195.00000000000000000000"
+      },
+      {
+        "id": 196,
+        "value": "hdr_carrier__0196",
+        "order": "196.00000000000000000000"
+      },
+      {
+        "id": 197,
+        "value": "hdr_carrier__0197",
+        "order": "197.00000000000000000000"
+      },
+      {
+        "id": 198,
+        "value": "hdr_carrier__0198",
+        "order": "198.00000000000000000000"
+      },
+      {
+        "id": 199,
+        "value": "hdr_carrier__0199",
+        "order": "199.00000000000000000000"
+      },
+      {
+        "id": 200,
+        "value": "hdr_carrier__0200",
+        "order": "200.00000000000000000000"
+      },
+      {
+        "id": 201,
+        "value": "hdr_carrier__0201",
+        "order": "201.00000000000000000000"
+      },
+      {
+        "id": 202,
+        "value": "hdr_carrier__0202",
+        "order": "202.00000000000000000000"
+      },
+      {
+        "id": 203,
+        "value": "hdr_carrier__0203",
+        "order": "203.00000000000000000000"
+      },
+      {
+        "id": 204,
+        "value": "hdr_carrier__0204",
+        "order": "204.00000000000000000000"
+      },
+      {
+        "id": 206,
+        "value": "hdr_carrier__0206",
+        "order": "206.00000000000000000000"
+      },
+      {
+        "id": 207,
+        "value": "hdr_carrier__0207",
+        "order": "207.00000000000000000000"
+      },
+      {
+        "id": 208,
+        "value": "hdr_carrier__0208",
+        "order": "208.00000000000000000000"
+      },
+      {
+        "id": 209,
+        "value": "hdr_carrier__0209",
+        "order": "209.00000000000000000000"
+      },
+      {
+        "id": 210,
+        "value": "hdr_carrier__0210",
+        "order": "210.00000000000000000000"
+      },
+      {
+        "id": 211,
+        "value": "hdr_carrier__0211",
+        "order": "211.00000000000000000000"
+      },
+      {
+        "id": 212,
+        "value": "hdr_carrier__0212",
+        "order": "212.00000000000000000000"
+      },
+      {
+        "id": 213,
+        "value": "hdr_carrier__0213",
+        "order": "213.00000000000000000000"
+      },
+      {
+        "id": 214,
+        "value": "hdr_carrier__0214",
+        "order": "214.00000000000000000000"
+      },
+      {
+        "id": 215,
+        "value": "hdr_carrier__0215",
+        "order": "215.00000000000000000000"
+      },
+      {
+        "id": 216,
+        "value": "hdr_carrier__0216",
+        "order": "216.00000000000000000000"
+      },
+      {
+        "id": 217,
+        "value": "hdr_carrier__0217",
+        "order": "217.00000000000000000000"
+      },
+      {
+        "id": 300,
+        "value": "hdr_carrier__0300",
+        "order": "300.00000000000000000000"
+      },
+      {
+        "id": 301,
+        "value": "hdr_carrier__0301",
+        "order": "301.00000000000000000000"
+      },
+      {
+        "id": 302,
+        "value": "hdr_carrier__0302",
+        "order": "302.00000000000000000000"
+      },
+      {
+        "id": 303,
+        "value": "hdr_carrier__0303",
+        "order": "303.00000000000000000000"
+      },
+      {
+        "id": 304,
+        "value": "hdr_carrier__0304",
+        "order": "304.00000000000000000000"
+      },
+      {
+        "id": 305,
+        "value": "hdr_carrier__0305",
+        "order": "305.00000000000000000000"
+      },
+      {
+        "id": 306,
+        "value": "hdr_carrier__0306",
+        "order": "306.00000000000000000000"
+      },
+      {
+        "id": 307,
+        "value": "hdr_carrier__0307",
+        "order": "307.00000000000000000000"
+      },
+      {
+        "id": 308,
+        "value": "hdr_carrier__0308",
+        "order": "308.00000000000000000000"
+      },
+      {
+        "id": 309,
+        "value": "hdr_carrier__0309",
+        "order": "309.00000000000000000000"
+      },
+      {
+        "id": 310,
+        "value": "hdr_carrier__0310",
+        "order": "310.00000000000000000000"
+      },
+      {
+        "id": 311,
+        "value": "hdr_carrier__0311",
+        "order": "311.00000000000000000000"
+      },
+      {
+        "id": 312,
+        "value": "hdr_carrier__0312",
+        "order": "312.00000000000000000000"
+      },
+      {
+        "id": 313,
+        "value": "hdr_carrier__0313",
+        "order": "313.00000000000000000000"
+      },
+      {
+        "id": 314,
+        "value": "hdr_carrier__0314",
+        "order": "314.00000000000000000000"
+      },
+      {
+        "id": 315,
+        "value": "hdr_carrier__0315",
+        "order": "315.00000000000000000000"
+      },
+      {
+        "id": 316,
+        "value": "hdr_carrier__0316",
+        "order": "316.00000000000000000000"
+      },
+      {
+        "id": 317,
+        "value": "hdr_carrier__0317",
+        "order": "317.00000000000000000000"
+      },
+      {
+        "id": 318,
+        "value": "hdr_carrier__0318",
+        "order": "318.00000000000000000000"
+      },
+      {
+        "id": 319,
+        "value": "hdr_carrier__0319",
+        "order": "319.00000000000000000000"
+      },
+      {
+        "id": 320,
+        "value": "hdr_carrier__0320",
+        "order": "320.00000000000000000000"
+      },
+      {
+        "id": 321,
+        "value": "hdr_carrier__0321",
+        "order": "321.00000000000000000000"
+      },
+      {
+        "id": 322,
+        "value": "hdr_carrier__0322",
+        "order": "322.00000000000000000000"
+      },
+      {
+        "id": 323,
+        "value": "hdr_carrier__0323",
+        "order": "323.00000000000000000000"
+      },
+      {
+        "id": 324,
+        "value": "hdr_carrier__0324",
+        "order": "324.00000000000000000000"
+      },
+      {
+        "id": 325,
+        "value": "hdr_carrier__0325",
+        "order": "325.00000000000000000000"
+      },
+      {
+        "id": 326,
+        "value": "hdr_carrier__0326",
+        "order": "326.00000000000000000000"
+      },
+      {
+        "id": 327,
+        "value": "hdr_carrier__0327",
+        "order": "327.00000000000000000000"
+      },
+      {
+        "id": 328,
+        "value": "hdr_carrier__0328",
+        "order": "328.00000000000000000000"
+      },
+      {
+        "id": 329,
+        "value": "hdr_carrier__0329",
+        "order": "329.00000000000000000000"
+      },
+      {
+        "id": 330,
+        "value": "hdr_carrier__0330",
+        "order": "330.00000000000000000000"
+      },
+      {
+        "id": 331,
+        "value": "hdr_carrier__0331",
+        "order": "331.00000000000000000000"
+      },
+      {
+        "id": 332,
+        "value": "hdr_carrier__0332",
+        "order": "332.00000000000000000000"
+      },
+      {
+        "id": 333,
+        "value": "hdr_carrier__0333",
+        "order": "333.00000000000000000000"
+      },
+      {
+        "id": 334,
+        "value": "hdr_carrier__0334",
+        "order": "334.00000000000000000000"
+      },
+      {
+        "id": 335,
+        "value": "hdr_carrier__0335",
+        "order": "335.00000000000000000000"
+      },
+      {
+        "id": 336,
+        "value": "hdr_carrier__0336",
+        "order": "336.00000000000000000000"
+      },
+      {
+        "id": 337,
+        "value": "hdr_carrier__0337",
+        "order": "337.00000000000000000000"
+      },
+      {
+        "id": 338,
+        "value": "hdr_carrier__0338",
+        "order": "338.00000000000000000000"
+      },
+      {
+        "id": 339,
+        "value": "hdr_carrier__0339",
+        "order": "339.00000000000000000000"
+      },
+      {
+        "id": 340,
+        "value": "hdr_carrier__0340",
+        "order": "340.00000000000000000000"
+      },
+      {
+        "id": 341,
+        "value": "hdr_carrier__0341",
+        "order": "341.00000000000000000000"
+      },
+      {
+        "id": 342,
+        "value": "hdr_carrier__0342",
+        "order": "342.00000000000000000000"
+      },
+      {
+        "id": 343,
+        "value": "hdr_carrier__0343",
+        "order": "343.00000000000000000000"
+      },
+      {
+        "id": 344,
+        "value": "hdr_carrier__0344",
+        "order": "344.00000000000000000000"
+      },
+      {
+        "id": 345,
+        "value": "hdr_carrier__0345",
+        "order": "345.00000000000000000000"
+      },
+      {
+        "id": 346,
+        "value": "hdr_carrier__0346",
+        "order": "346.00000000000000000000"
+      },
+      {
+        "id": 347,
+        "value": "hdr_carrier__0347",
+        "order": "347.00000000000000000000"
+      },
+      {
+        "id": 348,
+        "value": "hdr_carrier__0348",
+        "order": "348.00000000000000000000"
+      },
+      {
+        "id": 349,
+        "value": "hdr_carrier__0349",
+        "order": "349.00000000000000000000"
+      },
+      {
+        "id": 350,
+        "value": "hdr_carrier__0350",
+        "order": "350.00000000000000000000"
+      },
+      {
+        "id": 351,
+        "value": "hdr_carrier__0351",
+        "order": "351.00000000000000000000"
+      },
+      {
+        "id": 352,
+        "value": "hdr_carrier__0352",
+        "order": "352.00000000000000000000"
+      },
+      {
+        "id": 353,
+        "value": "hdr_carrier__0353",
+        "order": "353.00000000000000000000"
+      },
+      {
+        "id": 354,
+        "value": "hdr_carrier__0354",
+        "order": "354.00000000000000000000"
+      },
+      {
+        "id": 355,
+        "value": "hdr_carrier__0355",
+        "order": "355.00000000000000000000"
+      },
+      {
+        "id": 356,
+        "value": "hdr_carrier__0356",
+        "order": "356.00000000000000000000"
+      },
+      {
+        "id": 357,
+        "value": "hdr_carrier__0357",
+        "order": "357.00000000000000000000"
+      },
+      {
+        "id": 358,
+        "value": "hdr_carrier__0358",
+        "order": "358.00000000000000000000"
+      },
+      {
+        "id": 359,
+        "value": "hdr_carrier__0359",
+        "order": "359.00000000000000000000"
+      },
+      {
+        "id": 360,
+        "value": "hdr_carrier__0360",
+        "order": "360.00000000000000000000"
+      },
+      {
+        "id": 361,
+        "value": "hdr_carrier__0361",
+        "order": "361.00000000000000000000"
+      },
+      {
+        "id": 362,
+        "value": "hdr_carrier__0362",
+        "order": "362.00000000000000000000"
+      },
+      {
+        "id": 363,
+        "value": "hdr_carrier__0363",
+        "order": "363.00000000000000000000"
+      },
+      {
+        "id": 364,
+        "value": "hdr_carrier__0364",
+        "order": "364.00000000000000000000"
+      },
+      {
+        "id": 365,
+        "value": "hdr_carrier__0365",
+        "order": "365.00000000000000000000"
+      },
+      {
+        "id": 366,
+        "value": "hdr_carrier__0366",
+        "order": "366.00000000000000000000"
+      },
+      {
+        "id": 367,
+        "value": "hdr_carrier__0367",
+        "order": "367.00000000000000000000"
+      },
+      {
+        "id": 368,
+        "value": "hdr_carrier__0368",
+        "order": "368.00000000000000000000"
+      },
+      {
+        "id": 369,
+        "value": "hdr_carrier__0369",
+        "order": "369.00000000000000000000"
+      },
+      {
+        "id": 370,
+        "value": "hdr_carrier__0370",
+        "order": "370.00000000000000000000"
+      },
+      {
+        "id": 371,
+        "value": "hdr_carrier__0371",
+        "order": "371.00000000000000000000"
+      },
+      {
+        "id": 372,
+        "value": "hdr_carrier__0372",
+        "order": "372.00000000000000000000"
+      },
+      {
+        "id": 373,
+        "value": "hdr_carrier__0373",
+        "order": "373.00000000000000000000"
+      },
+      {
+        "id": 374,
+        "value": "hdr_carrier__0374",
+        "order": "374.00000000000000000000"
+      },
+      {
+        "id": 375,
+        "value": "hdr_carrier__0375",
+        "order": "375.00000000000000000000"
+      },
+      {
+        "id": 376,
+        "value": "hdr_carrier__0376",
+        "order": "376.00000000000000000000"
+      },
+      {
+        "id": 377,
+        "value": "hdr_carrier__0377",
+        "order": "377.00000000000000000000"
+      },
+      {
+        "id": 378,
+        "value": "hdr_carrier__0378",
+        "order": "378.00000000000000000000"
+      },
+      {
+        "id": 379,
+        "value": "hdr_carrier__0379",
+        "order": "379.00000000000000000000"
+      },
+      {
+        "id": 380,
+        "value": "hdr_carrier__0380",
+        "order": "380.00000000000000000000"
+      },
+      {
+        "id": 381,
+        "value": "hdr_carrier__0381",
+        "order": "381.00000000000000000000"
+      },
+      {
+        "id": 382,
+        "value": "hdr_carrier__0382",
+        "order": "382.00000000000000000000"
+      },
+      {
+        "id": 383,
+        "value": "hdr_carrier__0383",
+        "order": "383.00000000000000000000"
+      },
+      {
+        "id": 384,
+        "value": "hdr_carrier__0384",
+        "order": "384.00000000000000000000"
+      },
+      {
+        "id": 385,
+        "value": "hdr_carrier__0385",
+        "order": "385.00000000000000000000"
+      },
+      {
+        "id": 386,
+        "value": "hdr_carrier__0386",
+        "order": "386.00000000000000000000"
+      },
+      {
+        "id": 387,
+        "value": "hdr_carrier__0387",
+        "order": "387.00000000000000000000"
+      },
+      {
+        "id": 388,
+        "value": "hdr_carrier__0388",
+        "order": "388.00000000000000000000"
+      },
+      {
+        "id": 389,
+        "value": "hdr_carrier__0389",
+        "order": "389.00000000000000000000"
+      },
+      {
+        "id": 390,
+        "value": "hdr_carrier__0390",
+        "order": "390.00000000000000000000"
+      },
+      {
+        "id": 391,
+        "value": "hdr_carrier__0391",
+        "order": "391.00000000000000000000"
+      },
+      {
+        "id": 392,
+        "value": "hdr_carrier__0392",
+        "order": "392.00000000000000000000"
+      },
+      {
+        "id": 393,
+        "value": "hdr_carrier__0393",
+        "order": "393.00000000000000000000"
+      },
+      {
+        "id": 394,
+        "value": "hdr_carrier__0394",
+        "order": "394.00000000000000000000"
+      },
+      {
+        "id": 395,
+        "value": "hdr_carrier__0395",
+        "order": "395.00000000000000000000"
+      },
+      {
+        "id": 396,
+        "value": "hdr_carrier__0396",
+        "order": "396.00000000000000000000"
+      },
+      {
+        "id": 397,
+        "value": "hdr_carrier__0397",
+        "order": "397.00000000000000000000"
+      },
+      {
+        "id": 398,
+        "value": "hdr_carrier__0398",
+        "order": "398.00000000000000000000"
+      },
+      {
+        "id": 399,
+        "value": "hdr_carrier__0399",
+        "order": "399.00000000000000000000"
+      },
+      {
+        "id": 400,
+        "value": "hdr_carrier__0400",
+        "order": "400.00000000000000000000"
+      },
+      {
+        "id": 401,
+        "value": "hdr_carrier__0401",
+        "order": "401.00000000000000000000"
+      },
+      {
+        "id": 402,
+        "value": "hdr_carrier__0402",
+        "order": "402.00000000000000000000"
+      },
+      {
+        "id": 403,
+        "value": "hdr_carrier__0403",
+        "order": "403.00000000000000000000"
+      },
+      {
+        "id": 404,
+        "value": "hdr_carrier__0404",
+        "order": "404.00000000000000000000"
+      },
+      {
+        "id": 405,
+        "value": "hdr_carrier__0405",
+        "order": "405.00000000000000000000"
+      },
+      {
+        "id": 406,
+        "value": "hdr_carrier__0406",
+        "order": "406.00000000000000000000"
+      },
+      {
+        "id": 407,
+        "value": "hdr_carrier__0407",
+        "order": "407.00000000000000000000"
+      },
+      {
+        "id": 408,
+        "value": "hdr_carrier__0408",
+        "order": "408.00000000000000000000"
+      },
+      {
+        "id": 409,
+        "value": "hdr_carrier__0409",
+        "order": "409.00000000000000000000"
+      },
+      {
+        "id": 410,
+        "value": "hdr_carrier__0410",
+        "order": "410.00000000000000000000"
+      },
+      {
+        "id": 411,
+        "value": "hdr_carrier__0411",
+        "order": "411.00000000000000000000"
+      },
+      {
+        "id": 412,
+        "value": "hdr_carrier__0412",
+        "order": "412.00000000000000000000"
+      },
+      {
+        "id": 413,
+        "value": "hdr_carrier__0413",
+        "order": "413.00000000000000000000"
+      },
+      {
+        "id": 414,
+        "value": "hdr_carrier__0414",
+        "order": "414.00000000000000000000"
+      },
+      {
+        "id": 415,
+        "value": "hdr_carrier__0415",
+        "order": "415.00000000000000000000"
+      },
+      {
+        "id": 416,
+        "value": "hdr_carrier__0416",
+        "order": "416.00000000000000000000"
+      },
+      {
+        "id": 417,
+        "value": "hdr_carrier__0417",
+        "order": "417.00000000000000000000"
+      },
+      {
+        "id": 418,
+        "value": "hdr_carrier__0418",
+        "order": "418.00000000000000000000"
+      },
+      {
+        "id": 419,
+        "value": "hdr_carrier__0419",
+        "order": "419.00000000000000000000"
+      },
+      {
+        "id": 420,
+        "value": "hdr_carrier__0420",
+        "order": "420.00000000000000000000"
+      },
+      {
+        "id": 421,
+        "value": "hdr_carrier__0421",
+        "order": "421.00000000000000000000"
+      },
+      {
+        "id": 422,
+        "value": "hdr_carrier__0422",
+        "order": "422.00000000000000000000"
+      },
+      {
+        "id": 423,
+        "value": "hdr_carrier__0423",
+        "order": "423.00000000000000000000"
+      },
+      {
+        "id": 424,
+        "value": "hdr_carrier__0424",
+        "order": "424.00000000000000000000"
+      },
+      {
+        "id": 425,
+        "value": "hdr_carrier__0425",
+        "order": "425.00000000000000000000"
+      },
+      {
+        "id": 426,
+        "value": "hdr_carrier__0426",
+        "order": "426.00000000000000000000"
+      },
+      {
+        "id": 427,
+        "value": "hdr_carrier__0427",
+        "order": "427.00000000000000000000"
+      },
+      {
+        "id": 428,
+        "value": "hdr_carrier__0428",
+        "order": "428.00000000000000000000"
+      },
+      {
+        "id": 429,
+        "value": "hdr_carrier__0429",
+        "order": "429.00000000000000000000"
+      },
+      {
+        "id": 430,
+        "value": "hdr_carrier__0430",
+        "order": "430.00000000000000000000"
+      },
+      {
+        "id": 431,
+        "value": "hdr_carrier__0431",
+        "order": "431.00000000000000000000"
+      },
+      {
+        "id": 432,
+        "value": "hdr_carrier__0432",
+        "order": "432.00000000000000000000"
+      },
+      {
+        "id": 433,
+        "value": "hdr_carrier__0433",
+        "order": "433.00000000000000000000"
+      },
+      {
+        "id": 434,
+        "value": "hdr_carrier__0434",
+        "order": "434.00000000000000000000"
+      },
+      {
+        "id": 435,
+        "value": "hdr_carrier__0435",
+        "order": "435.00000000000000000000"
+      },
+      {
+        "id": 436,
+        "value": "hdr_carrier__0436",
+        "order": "436.00000000000000000000"
+      },
+      {
+        "id": 437,
+        "value": "hdr_carrier__0437",
+        "order": "437.00000000000000000000"
+      },
+      {
+        "id": 438,
+        "value": "hdr_carrier__0438",
+        "order": "438.00000000000000000000"
+      },
+      {
+        "id": 439,
+        "value": "hdr_carrier__0439",
+        "order": "439.00000000000000000000"
+      },
+      {
+        "id": 441,
+        "value": "hdr_carrier__0441",
+        "order": "441.00000000000000000000"
+      },
+      {
+        "id": 442,
+        "value": "hdr_carrier__0442",
+        "order": "442.00000000000000000000"
+      },
+      {
+        "id": 443,
+        "value": "hdr_carrier__0443",
+        "order": "443.00000000000000000000"
+      },
+      {
+        "id": 444,
+        "value": "hdr_carrier__0444",
+        "order": "444.00000000000000000000"
+      },
+      {
+        "id": 445,
+        "value": "hdr_carrier__0445",
+        "order": "445.00000000000000000000"
+      },
+      {
+        "id": 446,
+        "value": "hdr_carrier__0446",
+        "order": "446.00000000000000000000"
+      },
+      {
+        "id": 447,
+        "value": "hdr_carrier__0447",
+        "order": "447.00000000000000000000"
+      },
+      {
+        "id": 448,
+        "value": "hdr_carrier__0448",
+        "order": "448.00000000000000000000"
+      },
+      {
+        "id": 449,
+        "value": "hdr_carrier__0449",
+        "order": "449.00000000000000000000"
+      },
+      {
+        "id": 450,
+        "value": "hdr_carrier__0450",
+        "order": "450.00000000000000000000"
+      },
+      {
+        "id": 451,
+        "value": "hdr_carrier__0451",
+        "order": "451.00000000000000000000"
+      },
+      {
+        "id": 440,
+        "value": "hdr_carrier__0440",
+        "order": "452.00000000000000000000"
+      },
+      {
+        "id": 452,
+        "value": "hdr_carrier__0452",
+        "order": "453.00000000000000000000"
+      },
+      {
+        "id": 453,
+        "value": "hdr_carrier__0453",
+        "order": "454.00000000000000000000"
+      },
+      {
+        "id": 454,
+        "value": "hdr_carrier__0454",
+        "order": "455.00000000000000000000"
+      },
+      {
+        "id": 455,
+        "value": "hdr_carrier__0455",
+        "order": "456.00000000000000000000"
+      },
+      {
+        "id": 456,
+        "value": "hdr_carrier__0456",
+        "order": "457.00000000000000000000"
+      },
+      {
+        "id": 457,
+        "value": "hdr_carrier__0457",
+        "order": "458.00000000000000000000"
+      },
+      {
+        "id": 458,
+        "value": "hdr_carrier__0458",
+        "order": "459.00000000000000000000"
+      },
+      {
+        "id": 459,
+        "value": "hdr_carrier__0459",
+        "order": "460.00000000000000000000"
+      },
+      {
+        "id": 460,
+        "value": "hdr_carrier__0460",
+        "order": "461.00000000000000000000"
+      },
+      {
+        "id": 461,
+        "value": "hdr_carrier__0461",
+        "order": "462.00000000000000000000"
+      },
+      {
+        "id": 462,
+        "value": "hdr_carrier__0462",
+        "order": "463.00000000000000000000"
+      },
+      {
+        "id": 463,
+        "value": "hdr_carrier__0463",
+        "order": "464.00000000000000000000"
+      },
+      {
+        "id": 464,
+        "value": "hdr_carrier__0464",
+        "order": "465.00000000000000000000"
+      },
+      {
+        "id": 465,
+        "value": "hdr_carrier__0465",
+        "order": "466.00000000000000000000"
+      },
+      {
+        "id": 466,
+        "value": "hdr_carrier__0466",
+        "order": "467.00000000000000000000"
+      },
+      {
+        "id": 467,
+        "value": "hdr_carrier__0467",
+        "order": "468.00000000000000000000"
+      },
+      {
+        "id": 468,
+        "value": "hdr_carrier__0468",
+        "order": "469.00000000000000000000"
+      },
+      {
+        "id": 469,
+        "value": "hdr_carrier__0469",
+        "order": "470.00000000000000000000"
+      },
+      {
+        "id": 470,
+        "value": "hdr_carrier__0470",
+        "order": "471.00000000000000000000"
+      },
+      {
+        "id": 471,
+        "value": "hdr_carrier__0471",
+        "order": "472.00000000000000000000"
+      },
+      {
+        "id": 472,
+        "value": "hdr_carrier__0472",
+        "order": "473.00000000000000000000"
+      },
+      {
+        "id": 473,
+        "value": "hdr_carrier__0473",
+        "order": "474.00000000000000000000"
+      },
+      {
+        "id": 474,
+        "value": "hdr_carrier__0474",
+        "order": "475.00000000000000000000"
+      },
+      {
+        "id": 475,
+        "value": "hdr_carrier__0475",
+        "order": "476.00000000000000000000"
+      },
+      {
+        "id": 476,
+        "value": "hdr_carrier__0476",
+        "order": "477.00000000000000000000"
+      },
+      {
+        "id": 477,
+        "value": "hdr_carrier__0477",
+        "order": "478.00000000000000000000"
+      },
+      {
+        "id": 478,
+        "value": "hdr_carrier__0478",
+        "order": "479.00000000000000000000"
+      },
+      {
+        "id": 479,
+        "value": "hdr_carrier__0479",
+        "order": "480.00000000000000000000"
+      },
+      {
+        "id": 480,
+        "value": "hdr_carrier__0480",
+        "order": "481.00000000000000000000"
+      },
+      {
+        "id": 481,
+        "value": "hdr_carrier__0481",
+        "order": "482.00000000000000000000"
+      },
+      {
+        "id": 482,
+        "value": "hdr_carrier__0482",
+        "order": "483.00000000000000000000"
+      },
+      {
+        "id": 483,
+        "value": "hdr_carrier__0483",
+        "order": "484.00000000000000000000"
+      },
+      {
+        "id": 484,
+        "value": "hdr_carrier__0484",
+        "order": "485.00000000000000000000"
+      },
+      {
+        "id": 485,
+        "value": "hdr_carrier__0485",
+        "order": "486.00000000000000000000"
+      },
+      {
+        "id": 486,
+        "value": "hdr_carrier__0486",
+        "order": "487.00000000000000000000"
+      },
+      {
+        "id": 487,
+        "value": "hdr_carrier__0487",
+        "order": "488.00000000000000000000"
+      },
+      {
+        "id": 488,
+        "value": "hdr_carrier__0488",
+        "order": "489.00000000000000000000"
+      },
+      {
+        "id": 489,
+        "value": "hdr_carrier__0489",
+        "order": "490.00000000000000000000"
+      },
+      {
+        "id": 490,
+        "value": "hdr_carrier__0490",
+        "order": "491.00000000000000000000"
+      },
+      {
+        "id": 491,
+        "value": "hdr_carrier__0491",
+        "order": "492.00000000000000000000"
+      },
+      {
+        "id": 492,
+        "value": "hdr_carrier__0492",
+        "order": "493.00000000000000000000"
+      },
+      {
+        "id": 493,
+        "value": "hdr_carrier__0493",
+        "order": "494.00000000000000000000"
+      },
+      {
+        "id": 494,
+        "value": "hdr_carrier__0494",
+        "order": "495.00000000000000000000"
+      },
+      {
+        "id": 495,
+        "value": "hdr_carrier__0495",
+        "order": "496.00000000000000000000"
+      },
+      {
+        "id": 496,
+        "value": "hdr_carrier__0496",
+        "order": "497.00000000000000000000"
+      },
+      {
+        "id": 497,
+        "value": "hdr_carrier__0497",
+        "order": "498.00000000000000000000"
+      },
+      {
+        "id": 498,
+        "value": "hdr_carrier__0498",
+        "order": "499.00000000000000000000"
+      },
+      {
+        "id": 499,
+        "value": "hdr_carrier__0499",
+        "order": "500.00000000000000000000"
+      },
+      {
+        "id": 500,
+        "value": "hdr_carrier__0500",
+        "order": "501.00000000000000000000"
+      },
+      {
+        "id": 501,
+        "value": "hdr_carrier__0501",
+        "order": "502.00000000000000000000"
+      },
+      {
+        "id": 502,
+        "value": "hdr_carrier__0502",
+        "order": "503.00000000000000000000"
+      },
+      {
+        "id": 503,
+        "value": "hdr_carrier__0503",
+        "order": "504.00000000000000000000"
+      },
+      {
+        "id": 504,
+        "value": "hdr_carrier__0504",
+        "order": "505.00000000000000000000"
+      },
+      {
+        "id": 505,
+        "value": "hdr_carrier__0505",
+        "order": "506.00000000000000000000"
+      },
+      {
+        "id": 506,
+        "value": "hdr_carrier__0506",
+        "order": "507.00000000000000000000"
+      },
+      {
+        "id": 507,
+        "value": "hdr_carrier__0507",
+        "order": "508.00000000000000000000"
+      },
+      {
+        "id": 508,
+        "value": "hdr_carrier__0508",
+        "order": "509.00000000000000000000"
+      },
+      {
+        "id": 509,
+        "value": "hdr_carrier__0509",
+        "order": "510.00000000000000000000"
+      },
+      {
+        "id": 510,
+        "value": "hdr_carrier__0510",
+        "order": "511.00000000000000000000"
+      },
+      {
+        "id": 511,
+        "value": "hdr_carrier__0511",
+        "order": "512.00000000000000000000"
+      },
+      {
+        "id": 512,
+        "value": "hdr_carrier__0512",
+        "order": "513.00000000000000000000"
+      },
+      {
+        "id": 513,
+        "value": "hdr_carrier__0513",
+        "order": "514.00000000000000000000"
+      },
+      {
+        "id": 514,
+        "value": "hdr_carrier__0514",
+        "order": "515.00000000000000000000"
+      },
+      {
+        "id": 515,
+        "value": "hdr_carrier__0515",
+        "order": "516.00000000000000000000"
+      },
+      {
+        "id": 516,
+        "value": "hdr_carrier__0516",
+        "order": "517.00000000000000000000"
+      },
+      {
+        "id": 517,
+        "value": "hdr_carrier__0517",
+        "order": "518.00000000000000000000"
+      },
+      {
+        "id": 518,
+        "value": "hdr_carrier__0518",
+        "order": "519.00000000000000000000"
+      },
+      {
+        "id": 519,
+        "value": "hdr_carrier__0519",
+        "order": "520.00000000000000000000"
+      },
+      {
+        "id": 520,
+        "value": "hdr_carrier__0520",
+        "order": "521.00000000000000000000"
+      },
+      {
+        "id": 521,
+        "value": "hdr_carrier__0521",
+        "order": "522.00000000000000000000"
+      },
+      {
+        "id": 522,
+        "value": "hdr_carrier__0522",
+        "order": "523.00000000000000000000"
+      },
+      {
+        "id": 523,
+        "value": "hdr_carrier__0523",
+        "order": "524.00000000000000000000"
+      },
+      {
+        "id": 524,
+        "value": "hdr_carrier__0524",
+        "order": "525.00000000000000000000"
+      },
+      {
+        "id": 525,
+        "value": "hdr_carrier__0525",
+        "order": "526.00000000000000000000"
+      },
+      {
+        "id": 526,
+        "value": "hdr_carrier__0526",
+        "order": "527.00000000000000000000"
+      },
+      {
+        "id": 527,
+        "value": "hdr_carrier__0527",
+        "order": "528.00000000000000000000"
+      },
+      {
+        "id": 528,
+        "value": "hdr_carrier__0528",
+        "order": "529.00000000000000000000"
+      },
+      {
+        "id": 529,
+        "value": "hdr_carrier__0529",
+        "order": "530.00000000000000000000"
+      },
+      {
+        "id": 530,
+        "value": "hdr_carrier__0530",
+        "order": "531.00000000000000000000"
+      },
+      {
+        "id": 531,
+        "value": "hdr_carrier__0531",
+        "order": "532.00000000000000000000"
+      },
+      {
+        "id": 532,
+        "value": "hdr_carrier__0532",
+        "order": "533.00000000000000000000"
+      },
+      {
+        "id": 533,
+        "value": "hdr_carrier__0533",
+        "order": "534.00000000000000000000"
+      },
+      {
+        "id": 534,
+        "value": "hdr_carrier__0534",
+        "order": "535.00000000000000000000"
+      },
+      {
+        "id": 535,
+        "value": "hdr_carrier__0535",
+        "order": "536.00000000000000000000"
+      },
+      {
+        "id": 536,
+        "value": "hdr_carrier__0536",
+        "order": "537.00000000000000000000"
+      },
+      {
+        "id": 537,
+        "value": "hdr_carrier__0537",
+        "order": "538.00000000000000000000"
+      },
+      {
+        "id": 538,
+        "value": "hdr_carrier__0538",
+        "order": "539.00000000000000000000"
+      },
+      {
+        "id": 539,
+        "value": "hdr_carrier__0539",
+        "order": "540.00000000000000000000"
+      },
+      {
+        "id": 540,
+        "value": "hdr_carrier__0540",
+        "order": "541.00000000000000000000"
+      },
+      {
+        "id": 541,
+        "value": "hdr_carrier__0541",
+        "order": "542.00000000000000000000"
+      },
+      {
+        "id": 542,
+        "value": "hdr_carrier__0542",
+        "order": "543.00000000000000000000"
+      },
+      {
+        "id": 543,
+        "value": "hdr_carrier__0543",
+        "order": "544.00000000000000000000"
+      },
+      {
+        "id": 544,
+        "value": "hdr_carrier__0544",
+        "order": "545.00000000000000000000"
+      },
+      {
+        "id": 545,
+        "value": "hdr_carrier__0545",
+        "order": "546.00000000000000000000"
+      },
+      {
+        "id": 546,
+        "value": "hdr_carrier__0546",
+        "order": "547.00000000000000000000"
+      },
+      {
+        "id": 547,
+        "value": "hdr_carrier__0547",
+        "order": "548.00000000000000000000"
+      },
+      {
+        "id": 548,
+        "value": "hdr_carrier__0548",
+        "order": "549.00000000000000000000"
+      },
+      {
+        "id": 549,
+        "value": "hdr_carrier__0549",
+        "order": "550.00000000000000000000"
+      },
+      {
+        "id": 550,
+        "value": "hdr_carrier__0550",
+        "order": "551.00000000000000000000"
+      },
+      {
+        "id": 551,
+        "value": "hdr_carrier__0551",
+        "order": "552.00000000000000000000"
+      },
+      {
+        "id": 552,
+        "value": "hdr_carrier__0552",
+        "order": "553.00000000000000000000"
+      },
+      {
+        "id": 553,
+        "value": "hdr_carrier__0553",
+        "order": "554.00000000000000000000"
+      },
+      {
+        "id": 554,
+        "value": "hdr_carrier__0554",
+        "order": "555.00000000000000000000"
+      },
+      {
+        "id": 555,
+        "value": "hdr_carrier__0555",
+        "order": "556.00000000000000000000"
+      },
+      {
+        "id": 556,
+        "value": "hdr_carrier__0556",
+        "order": "557.00000000000000000000"
+      },
+      {
+        "id": 557,
+        "value": "hdr_carrier__0557",
+        "order": "558.00000000000000000000"
+      },
+      {
+        "id": 558,
+        "value": "hdr_carrier__0558",
+        "order": "559.00000000000000000000"
+      },
+      {
+        "id": 559,
+        "value": "hdr_carrier__0559",
+        "order": "560.00000000000000000000"
+      },
+      {
+        "id": 560,
+        "value": "hdr_carrier__0560",
+        "order": "561.00000000000000000000"
+      },
+      {
+        "id": 561,
+        "value": "hdr_carrier__0561",
+        "order": "562.00000000000000000000"
+      },
+      {
+        "id": 562,
+        "value": "hdr_carrier__0562",
+        "order": "563.00000000000000000000"
+      },
+      {
+        "id": 563,
+        "value": "hdr_carrier__0563",
+        "order": "564.00000000000000000000"
+      },
+      {
+        "id": 564,
+        "value": "hdr_carrier__0564",
+        "order": "565.00000000000000000000"
+      },
+      {
+        "id": 565,
+        "value": "hdr_carrier__0565",
+        "order": "566.00000000000000000000"
+      },
+      {
+        "id": 566,
+        "value": "hdr_carrier__0566",
+        "order": "567.00000000000000000000"
+      },
+      {
+        "id": 567,
+        "value": "hdr_carrier__0567",
+        "order": "568.00000000000000000000"
+      },
+      {
+        "id": 568,
+        "value": "hdr_carrier__0568",
+        "order": "569.00000000000000000000"
+      },
+      {
+        "id": 569,
+        "value": "hdr_carrier__0569",
+        "order": "570.00000000000000000000"
+      },
+      {
+        "id": 570,
+        "value": "hdr_carrier__0570",
+        "order": "571.00000000000000000000"
+      },
+      {
+        "id": 571,
+        "value": "hdr_carrier__0571",
+        "order": "572.00000000000000000000"
+      },
+      {
+        "id": 572,
+        "value": "hdr_carrier__0572",
+        "order": "573.00000000000000000000"
+      },
+      {
+        "id": 573,
+        "value": "hdr_carrier__0573",
+        "order": "574.00000000000000000000"
+      },
+      {
+        "id": 574,
+        "value": "hdr_carrier__0574",
+        "order": "575.00000000000000000000"
+      },
+      {
+        "id": 575,
+        "value": "hdr_carrier__0575",
+        "order": "576.00000000000000000000"
+      },
+      {
+        "id": 576,
+        "value": "hdr_carrier__0576",
+        "order": "577.00000000000000000000"
+      },
+      {
+        "id": 577,
+        "value": "hdr_carrier__0577",
+        "order": "578.00000000000000000000"
+      },
+      {
+        "id": 578,
+        "value": "hdr_carrier__0578",
+        "order": "579.00000000000000000000"
+      },
+      {
+        "id": 579,
+        "value": "hdr_carrier__0579",
+        "order": "580.00000000000000000000"
+      },
+      {
+        "id": 580,
+        "value": "hdr_carrier__0580",
+        "order": "581.00000000000000000000"
+      },
+      {
+        "id": 581,
+        "value": "hdr_carrier__0581",
+        "order": "582.00000000000000000000"
+      },
+      {
+        "id": 582,
+        "value": "hdr_carrier__0582",
+        "order": "583.00000000000000000000"
+      },
+      {
+        "id": 583,
+        "value": "hdr_carrier__0583",
+        "order": "584.00000000000000000000"
+      },
+      {
+        "id": 584,
+        "value": "hdr_carrier__0584",
+        "order": "585.00000000000000000000"
+      },
+      {
+        "id": 585,
+        "value": "hdr_carrier__0585",
+        "order": "586.00000000000000000000"
+      },
+      {
+        "id": 586,
+        "value": "hdr_carrier__0586",
+        "order": "587.00000000000000000000"
+      },
+      {
+        "id": 587,
+        "value": "hdr_carrier__0587",
+        "order": "588.00000000000000000000"
+      },
+      {
+        "id": 588,
+        "value": "hdr_carrier__0588",
+        "order": "589.00000000000000000000"
+      },
+      {
+        "id": 589,
+        "value": "hdr_carrier__0589",
+        "order": "590.00000000000000000000"
+      },
+      {
+        "id": 590,
+        "value": "hdr_carrier__0590",
+        "order": "591.00000000000000000000"
+      },
+      {
+        "id": 591,
+        "value": "hdr_carrier__0591",
+        "order": "592.00000000000000000000"
+      },
+      {
+        "id": 592,
+        "value": "hdr_carrier__0592",
+        "order": "593.00000000000000000000"
+      },
+      {
+        "id": 593,
+        "value": "hdr_carrier__0593",
+        "order": "594.00000000000000000000"
+      },
+      {
+        "id": 594,
+        "value": "hdr_carrier__0594",
+        "order": "595.00000000000000000000"
+      },
+      {
+        "id": 595,
+        "value": "hdr_carrier__0595",
+        "order": "596.00000000000000000000"
+      },
+      {
+        "id": 596,
+        "value": "hdr_carrier__0596",
+        "order": "597.00000000000000000000"
+      },
+      {
+        "id": 597,
+        "value": "hdr_carrier__0597",
+        "order": "598.00000000000000000000"
+      },
+      {
+        "id": 598,
+        "value": "hdr_carrier__0598",
+        "order": "599.00000000000000000000"
+      },
+      {
+        "id": 599,
+        "value": "hdr_carrier__0599",
+        "order": "600.00000000000000000000"
+      },
+      {
+        "id": 600,
+        "value": "hdr_carrier__0600",
+        "order": "601.00000000000000000000"
+      },
+      {
+        "id": 601,
+        "value": "hdr_carrier__0601",
+        "order": "602.00000000000000000000"
+      },
+      {
+        "id": 602,
+        "value": "hdr_carrier__0602",
+        "order": "603.00000000000000000000"
+      },
+      {
+        "id": 603,
+        "value": "hdr_carrier__0603",
+        "order": "604.00000000000000000000"
+      },
+      {
+        "id": 604,
+        "value": "hdr_carrier__0604",
+        "order": "605.00000000000000000000"
+      },
+      {
+        "id": 605,
+        "value": "hdr_carrier__0605",
+        "order": "606.00000000000000000000"
+      },
+      {
+        "id": 606,
+        "value": "hdr_carrier__0606",
+        "order": "607.00000000000000000000"
+      },
+      {
+        "id": 607,
+        "value": "hdr_carrier__0607",
+        "order": "608.00000000000000000000"
+      },
+      {
+        "id": 608,
+        "value": "hdr_carrier__0608",
+        "order": "609.00000000000000000000"
+      },
+      {
+        "id": 609,
+        "value": "hdr_carrier__0609",
+        "order": "610.00000000000000000000"
+      },
+      {
+        "id": 610,
+        "value": "hdr_carrier__0610",
+        "order": "611.00000000000000000000"
+      },
+      {
+        "id": 611,
+        "value": "hdr_carrier__0611",
+        "order": "612.00000000000000000000"
+      },
+      {
+        "id": 612,
+        "value": "hdr_carrier__0612",
+        "order": "613.00000000000000000000"
+      },
+      {
+        "id": 613,
+        "value": "hdr_carrier__0613",
+        "order": "614.00000000000000000000"
+      },
+      {
+        "id": 614,
+        "value": "hdr_carrier__0614",
+        "order": "615.00000000000000000000"
+      },
+      {
+        "id": 615,
+        "value": "hdr_carrier__0615",
+        "order": "616.00000000000000000000"
+      },
+      {
+        "id": 616,
+        "value": "hdr_carrier__0616",
+        "order": "617.00000000000000000000"
+      },
+      {
+        "id": 617,
+        "value": "hdr_carrier__0617",
+        "order": "618.00000000000000000000"
+      },
+      {
+        "id": 618,
+        "value": "hdr_carrier__0618",
+        "order": "619.00000000000000000000"
+      },
+      {
+        "id": 619,
+        "value": "hdr_carrier__0619",
+        "order": "620.00000000000000000000"
+      }
+    ],
+    "stages": [],
+    "sub_dossier_sometime_later": [],
+    "sub_dossier_group_en": {
+      "id": 23833,
+      "value": "Avant-texte of \"Der Hort der Republik\"",
+      "color": "light-brown"
+    },
+    "sub_dossier_provenance": [
+      {
+        "id": 1,
+        "value": "archive_material_onb",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "sub_dossier_condition": "",
+    "decription_de": "provisorisch - ausdifferenzieren",
+    "sub_dossier_group_de": {
+      "id": 24560,
+      "value": "Avant-texte von „Der Hort der Republik“",
+      "color": "light-brown"
+    },
     "carrier_order": null
   }
 }
