@@ -50045,9 +50045,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1260",
+    "facs_r": "hdr_facs__1259",
+    "next_facs_r": "hdr_facs__1261",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50121,9 +50121,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "3, 4",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1262",
+    "facs_r": "hdr_facs__1261",
+    "next_facs_r": "hdr_facs__1263",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50197,9 +50197,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "5, 6",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1264",
+    "facs_r": "hdr_facs__1263",
+    "next_facs_r": "hdr_facs__1265",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50273,9 +50273,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "7, 8",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1266",
+    "facs_r": "hdr_facs__1265",
+    "next_facs_r": "hdr_facs__1267",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50349,9 +50349,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "9, 10",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1268",
+    "facs_r": "hdr_facs__1267",
+    "next_facs_r": "hdr_facs__1269",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50425,9 +50425,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "11, 12",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1270",
+    "facs_r": "hdr_facs__1269",
+    "next_facs_r": "hdr_facs__1271",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50501,9 +50501,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "13, 14",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1272",
+    "facs_r": "hdr_facs__1271",
+    "next_facs_r": "hdr_facs__1273",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50577,9 +50577,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "15, 16",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1274",
+    "facs_r": "hdr_facs__1273",
+    "next_facs_r": "hdr_facs__1275",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50653,9 +50653,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "17, 18",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1276",
+    "facs_r": "hdr_facs__1275",
+    "next_facs_r": "hdr_facs__1277",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50729,9 +50729,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "19, 20",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1278",
+    "facs_r": "hdr_facs__1277",
+    "next_facs_r": "hdr_facs__1279",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50805,9 +50805,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "21, 22",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1280",
+    "facs_r": "hdr_facs__1279",
+    "next_facs_r": "hdr_facs__1281",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50881,9 +50881,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "23, 24",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1282",
+    "facs_r": "hdr_facs__1281",
+    "next_facs_r": "hdr_facs__1283",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -50957,9 +50957,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "25, 26",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1284",
+    "facs_r": "hdr_facs__1283",
+    "next_facs_r": "hdr_facs__1285",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51033,9 +51033,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "27, 28",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1286",
+    "facs_r": "hdr_facs__1285",
+    "next_facs_r": "hdr_facs__1287",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51109,9 +51109,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "29, 30",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1288",
+    "facs_r": "hdr_facs__1287",
+    "next_facs_r": "hdr_facs__1289",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51185,9 +51185,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "31, 32",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1290",
+    "facs_r": "hdr_facs__1289",
+    "next_facs_r": "hdr_facs__1291",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51261,9 +51261,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "33, 34",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1292",
+    "facs_r": "hdr_facs__1291",
+    "next_facs_r": "hdr_facs__1293",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51337,9 +51337,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "35, 36",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1294",
+    "facs_r": "hdr_facs__1293",
+    "next_facs_r": "hdr_facs__1295",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51413,9 +51413,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "37, 38",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1296",
+    "facs_r": "hdr_facs__1295",
+    "next_facs_r": "hdr_facs__1297",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51489,9 +51489,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "39, 40",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1298",
+    "facs_r": "hdr_facs__1297",
+    "next_facs_r": "hdr_facs__1299",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51565,9 +51565,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "41, 42",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1300",
+    "facs_r": "hdr_facs__1299",
+    "next_facs_r": "hdr_facs__1301",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51641,9 +51641,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "43, 44",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1302",
+    "facs_r": "hdr_facs__1301",
+    "next_facs_r": "hdr_facs__1303",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51717,9 +51717,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "45, 46",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1304",
+    "facs_r": "hdr_facs__1303",
+    "next_facs_r": "hdr_facs__1305",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51793,9 +51793,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "47, 48",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1306",
+    "facs_r": "hdr_facs__1305",
+    "next_facs_r": "hdr_facs__1307",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51869,9 +51869,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "49, 50",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1308",
+    "facs_r": "hdr_facs__1307",
+    "next_facs_r": "hdr_facs__1309",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -51945,9 +51945,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "51, 52",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1310",
+    "facs_r": "hdr_facs__1309",
+    "next_facs_r": "hdr_facs__1311",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52021,9 +52021,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "53, 54",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1312",
+    "facs_r": "hdr_facs__1311",
+    "next_facs_r": "hdr_facs__1313",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52097,9 +52097,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "55, 56",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1314",
+    "facs_r": "hdr_facs__1313",
+    "next_facs_r": "hdr_facs__1315",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52173,9 +52173,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "57, 58",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1316",
+    "facs_r": "hdr_facs__1315",
+    "next_facs_r": "hdr_facs__1317",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52249,9 +52249,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "59, 60",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1318",
+    "facs_r": "hdr_facs__1317",
+    "next_facs_r": "hdr_facs__1319",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52325,9 +52325,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "61, 62",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1320",
+    "facs_r": "hdr_facs__1319",
+    "next_facs_r": "hdr_facs__1321",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52401,9 +52401,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "63, 64",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1322",
+    "facs_r": "hdr_facs__1321",
+    "next_facs_r": "hdr_facs__1323",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52477,9 +52477,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "65, 66",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1324",
+    "facs_r": "hdr_facs__1323",
+    "next_facs_r": "hdr_facs__1325",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52553,9 +52553,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "67, 68",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1326",
+    "facs_r": "hdr_facs__1325",
+    "next_facs_r": "hdr_facs__1327",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52629,9 +52629,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "69, 70",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1328",
+    "facs_r": "hdr_facs__1327",
+    "next_facs_r": "hdr_facs__1329",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52705,9 +52705,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "71, 72",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1330",
+    "facs_r": "hdr_facs__1329",
+    "next_facs_r": "hdr_facs__1331",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52781,9 +52781,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "73, 74",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1332",
+    "facs_r": "hdr_facs__1331",
+    "next_facs_r": "hdr_facs__1333",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52857,9 +52857,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "75, 76",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1334",
+    "facs_r": "hdr_facs__1333",
+    "next_facs_r": "hdr_facs__1335",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -52933,9 +52933,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "77, 78",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1336",
+    "facs_r": "hdr_facs__1335",
+    "next_facs_r": "hdr_facs__1337",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -53009,9 +53009,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "79, 80",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1338",
+    "facs_r": "hdr_facs__1337",
+    "next_facs_r": "hdr_facs__1339",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -53085,9 +53085,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "81, 82",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1340",
+    "facs_r": "hdr_facs__1339",
+    "next_facs_r": "hdr_facs__1341",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -53161,9 +53161,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "83, 84",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1342",
+    "facs_r": "hdr_facs__1341",
+    "next_facs_r": "hdr_facs__1343",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -53237,9 +53237,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "85, 86",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1344",
+    "facs_r": "hdr_facs__1343",
+    "next_facs_r": "hdr_facs__1345",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -53313,9 +53313,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "87, 88",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1346",
+    "facs_r": "hdr_facs__1345",
+    "next_facs_r": "hdr_facs__1347",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -53389,9 +53389,9 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "89, 90",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
-    "next_facs_r": null,
+    "facs_v": "hdr_facs__1348",
+    "facs_r": "hdr_facs__1347",
+    "next_facs_r": "hdr_facs__1349",
     "archive_folder": null,
     "sub_dossier_provenance": [
       {
@@ -53459,8 +53459,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "91, 92",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1350",
+    "facs_r": "hdr_facs__1349",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -53521,7 +53521,7 @@
     "folio_or_doublepage": "7",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1351",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -53590,8 +53590,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "5, 6",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1353",
+    "facs_r": "hdr_facs__1352",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -53647,7 +53647,7 @@
     "folio_or_doublepage": "7",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1354",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -53711,8 +53711,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1356",
+    "facs_r": "hdr_facs__1355",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -53770,8 +53770,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1358",
+    "facs_r": "hdr_facs__1357",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -53845,8 +53845,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "3, 4",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1360",
+    "facs_r": "hdr_facs__1359",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -53915,8 +53915,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1362",
+    "facs_r": "hdr_facs__1361",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -53974,8 +53974,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "3, 4",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1364",
+    "facs_r": "hdr_facs__1363",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54033,8 +54033,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "5, 6",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1366",
+    "facs_r": "hdr_facs__1365",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54098,8 +54098,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "7, 8",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1368",
+    "facs_r": "hdr_facs__1367",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54155,7 +54155,7 @@
     "folio_or_doublepage": "9",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1369",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54219,8 +54219,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "3, 4",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1371",
+    "facs_r": "hdr_facs__1370",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54270,7 +54270,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1372",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54334,8 +54334,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "5, 6",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1374",
+    "facs_r": "hdr_facs__1373",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54385,7 +54385,7 @@
     "folio_or_doublepage": "7",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1375",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54449,8 +54449,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "3, 4",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1377",
+    "facs_r": "hdr_facs__1376",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54500,7 +54500,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1378",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54564,8 +54564,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1380",
+    "facs_r": "hdr_facs__1379",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54629,8 +54629,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1382",
+    "facs_r": "hdr_facs__1381",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54686,7 +54686,7 @@
     "folio_or_doublepage": "1",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1383",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54742,7 +54742,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1384",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54798,7 +54798,7 @@
     "folio_or_doublepage": "9",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1385",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54853,7 +54853,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "4",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1386",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -54915,7 +54915,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1387",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -54971,7 +54971,7 @@
     "folio_or_doublepage": "7",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1388",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55021,7 +55021,7 @@
     "folio_or_doublepage": "1",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1389",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55076,7 +55076,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "4",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1390",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -55132,7 +55132,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "10",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1391",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -55189,7 +55189,7 @@
     "folio_or_doublepage": "11",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1392",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55244,7 +55244,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "12",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1393",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -55300,7 +55300,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "8",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1394",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -55365,8 +55365,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "7, 8",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1396",
+    "facs_r": "hdr_facs__1395",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55422,7 +55422,7 @@
     "folio_or_doublepage": "1",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1397",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55486,8 +55486,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "7, 8",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1399",
+    "facs_r": "hdr_facs__1398",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55543,7 +55543,7 @@
     "folio_or_doublepage": "3",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1400",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55607,8 +55607,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1402",
+    "facs_r": "hdr_facs__1401",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55658,7 +55658,7 @@
     "folio_or_doublepage": "3",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1403",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55722,8 +55722,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "7, 8",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1405",
+    "facs_r": "hdr_facs__1404",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55779,7 +55779,7 @@
     "folio_or_doublepage": "7",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1406",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55828,7 +55828,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "4",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1407",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -55890,7 +55890,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1408",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -55946,7 +55946,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1409",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -56002,7 +56002,7 @@
     "folio_or_doublepage": "3",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1410",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -56058,7 +56058,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1411",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -56113,7 +56113,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "4",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1412",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -56169,7 +56169,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "4",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1413",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -56225,7 +56225,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "6",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1414",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -56290,8 +56290,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "7, 8",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1417",
+    "facs_r": "hdr_facs__1416",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -56346,7 +56346,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "2",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1415",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -56403,7 +56403,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1418",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -56458,7 +56458,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "6",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1419",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -56514,7 +56514,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "4",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1420",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -56579,8 +56579,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1422",
+    "facs_r": "hdr_facs__1421",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -56644,8 +56644,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1424",
+    "facs_r": "hdr_facs__1423",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -56709,8 +56709,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1426",
+    "facs_r": "hdr_facs__1425",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -56774,8 +56774,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1428",
+    "facs_r": "hdr_facs__1427",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -56831,7 +56831,7 @@
     "folio_or_doublepage": "7",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1429",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -56889,8 +56889,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "3, 4",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1431",
+    "facs_r": "hdr_facs__1430",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -56954,8 +56954,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "5, 6",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1433",
+    "facs_r": "hdr_facs__1432",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57013,8 +57013,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "7, 8",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1435",
+    "facs_r": "hdr_facs__1434",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57070,7 +57070,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1436",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57125,7 +57125,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "6",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1437",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -57182,7 +57182,7 @@
     "folio_or_doublepage": "1",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1438",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57238,7 +57238,7 @@
     "folio_or_doublepage": "7",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1439",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57294,7 +57294,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1440",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57358,8 +57358,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "9, 10",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1442",
+    "facs_r": "hdr_facs__1441",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57414,7 +57414,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "6",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1443",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -57471,7 +57471,7 @@
     "folio_or_doublepage": "1",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1444",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57526,7 +57526,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "4",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1445",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -57583,7 +57583,7 @@
     "folio_or_doublepage": "7",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1446",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57647,8 +57647,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "3, 4",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1448",
+    "facs_r": "hdr_facs__1447",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57712,8 +57712,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "3, 4",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1450",
+    "facs_r": "hdr_facs__1449",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57769,7 +57769,7 @@
     "folio_or_doublepage": "15",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1451",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57825,7 +57825,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1452",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57881,7 +57881,7 @@
     "folio_or_doublepage": "7",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1453",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -57945,8 +57945,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1455",
+    "facs_r": "hdr_facs__1454",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58002,7 +58002,7 @@
     "folio_or_doublepage": "9",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1456",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58066,8 +58066,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "9, 10",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1458",
+    "facs_r": "hdr_facs__1457",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58175,8 +58175,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "1, 2",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1461",
+    "facs_r": "hdr_facs__1460",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58240,8 +58240,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "3, 4",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1463",
+    "facs_r": "hdr_facs__1462",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58305,8 +58305,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "5, 6",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1465",
+    "facs_r": "hdr_facs__1464",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58362,7 +58362,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1466",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58417,7 +58417,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "6",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1467",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -58474,7 +58474,7 @@
     "folio_or_doublepage": "7",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1468",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58534,7 +58534,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "4",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1469",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -58596,7 +58596,7 @@
     "folio_or_doublepage": "1",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1470",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58645,7 +58645,7 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "2",
     "comment": null,
-    "facs_v": null,
+    "facs_v": "hdr_facs__1471",
     "facs_r": null,
     "next_facs_r": null,
     "archive_folder": null,
@@ -58710,8 +58710,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "3, 4",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1473",
+    "facs_r": "hdr_facs__1472",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58767,7 +58767,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1474",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58831,8 +58831,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "9, 10",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1476",
+    "facs_r": "hdr_facs__1475",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58888,7 +58888,7 @@
     "folio_or_doublepage": "1",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1477",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -58930,11 +58930,11 @@
     "helper_folio": [
       {
         "id": 1478,
-        "value": "2"
+        "value": "1"
       },
       {
         "id": 1479,
-        "value": "1"
+        "value": "2"
       }
     ],
     "facs": [
@@ -58957,8 +58957,8 @@
     "carrier_corresponding": [],
     "folio_or_doublepage": "2, 1",
     "comment": null,
-    "facs_v": null,
-    "facs_r": null,
+    "facs_v": "hdr_facs__1479",
+    "facs_r": "hdr_facs__1478",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -59014,7 +59014,7 @@
     "folio_or_doublepage": "5",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1480",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [
@@ -59122,7 +59122,7 @@
     "folio_or_doublepage": "1, 2",
     "comment": null,
     "facs_v": null,
-    "facs_r": null,
+    "facs_r": "hdr_facs__1481",
     "next_facs_r": null,
     "archive_folder": null,
     "sub_dossier_provenance": [

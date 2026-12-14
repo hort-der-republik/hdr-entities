@@ -2,42 +2,10 @@
   "1": {
     "id": 1,
     "order": "1.00000000000000000000",
-    "Name": "archive_material_onb",
+    "name": "archive_material_onb",
     "definition": "",
     "hdr_id": "hdr_set_source__0001",
-    "sets": [
-      {
-        "id": 2,
-        "value": "hdr_sub_dossier__0002",
-        "order": "2.00000000000000000000"
-      },
-      {
-        "id": 3,
-        "value": "hdr_sub_dossier__0003",
-        "order": "3.00000000000000000000"
-      },
-      {
-        "id": 5,
-        "value": "hdr_sub_dossier__0005",
-        "order": "5.00000000000000000000"
-      },
-      {
-        "id": 6,
-        "value": "hdr_sub_dossier__0006",
-        "order": "6.00000000000000000000"
-      },
-      {
-        "id": 7,
-        "value": "hdr_sub_dossier__0007",
-        "order": "7.00000000000000000000"
-      },
-      {
-        "id": 8,
-        "value": "hdr_sub_dossier__0008",
-        "order": "8.00000000000000000000"
-      }
-    ],
-    "signature": "Cod. Ser. n. 30530–30533",
+    "shelfmark": "Cod. Ser. n. 30530–30533",
     "link": "https://data.onb.ac.at/rec/AC13921506",
     "repository": "Österreichische Nationalbibliothek",
     "institution_gnd": "",
@@ -48,11 +16,10 @@
   "2": {
     "id": 2,
     "order": "2.00000000000000000000",
-    "Name": "archive_material_wbr",
+    "name": "archive_material_wbr",
     "definition": "",
     "hdr_id": "hdr_set_source__0002",
-    "sets": [],
-    "signature": null,
+    "shelfmark": null,
     "link": "",
     "repository": "Wienbibliothek im Rathaus",
     "institution_gnd": "",
@@ -63,17 +30,10 @@
   "3": {
     "id": 3,
     "order": "3.00000000000000000000",
-    "Name": "published_fackel",
+    "name": "published_fackel",
     "definition": "",
     "hdr_id": "hdr_set_source__0003",
-    "sets": [
-      {
-        "id": 1,
-        "value": "hdr_sub_dossier__0001",
-        "order": "1.00000000000000000000"
-      }
-    ],
-    "signature": null,
+    "shelfmark": null,
     "link": "https://fackel.oeaw.ac.at",
     "repository": "Österreichische Akademie der Wissenschaften",
     "institution_gnd": "",
@@ -84,17 +44,10 @@
   "4": {
     "id": 4,
     "order": "4.00000000000000000000",
-    "Name": "newspaper_anno",
+    "name": "newspaper_anno",
     "definition": "",
     "hdr_id": "hdr_set_source__0004",
-    "sets": [
-      {
-        "id": 4,
-        "value": "hdr_sub_dossier__0004",
-        "order": "4.00000000000000000000"
-      }
-    ],
-    "signature": null,
+    "shelfmark": null,
     "link": "https://anno.onb.ac.at",
     "repository": "Österreichische Nationalbibliothek",
     "institution_gnd": "",
