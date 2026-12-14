@@ -1,288 +1,360 @@
 {
-  "1": {
-    "id": 1,
-    "order": "1.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier__0001",
-    "label": "f766_set",
-    "description_en": "published issue of \"Die Fackel\"",
-    "sub_dossier_next": [],
-    "sub_dossier_later": [],
-    "stages": [],
-    "sub_dossier_sometime_later": [],
-    "sub_dossier_group_en": {
-      "id": 23832,
-      "value": "Published stage of \"Der Hort der Republik\"",
-      "color": "darker-red"
-    },
-    "sub_dossier_provenance": [
-      {
-        "id": 3,
-        "value": "published_fackel",
-        "order": "3.00000000000000000000"
-      }
-    ],
-    "sub_dossier_condition": null,
-    "decription_de": "publizierte Ausgabe von „Die Fackel“",
-    "sub_dossier_group_de": {
-      "id": 24561,
-      "value": "Publizierte Textstufe von „Der Hort der Republik“",
-      "color": "darker-red"
-    },
-    "carrier_order": {
-      "id": 25864,
-      "value": "yes",
-      "color": "orange"
-    }
-  },
-  "2": {
-    "id": 2,
-    "order": "2.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier__0002",
-    "label": "1st_qm_onb",
-    "description_en": "first carriers of the quotation montage",
-    "sub_dossier_next": [],
-    "sub_dossier_later": [],
-    "stages": [],
-    "sub_dossier_sometime_later": [
-      {
+    "1": {
         "id": 1,
-        "value": "hdr_sub_dossier__0001",
-        "order": "1.00000000000000000000"
-      }
-    ],
-    "sub_dossier_group_en": {
-      "id": 23833,
-      "value": "Avant-texte of \"Der Hort der Republik\"",
-      "color": "light-brown"
+        "order": "1.00000000000000000000",
+        "hdr_id": "hdr_sub_dossier__0001",
+        "label": "f766_set",
+        "description_en": "published issue of \"Die Fackel\"",
+        "sub_dossier_next": [],
+        "sub_dossier_later": [],
+        "stages": [],
+        "sub_dossier_sometime_later": [],
+        "sub_dossier_group_en": {
+            "id": 23832,
+            "value": "Published stage of \"Der Hort der Republik\"",
+            "color": "darker-red"
+        },
+        "sub_dossier_provenance": [
+            {
+                "id": 3,
+                "order": "3.00000000000000000000",
+                "name": "published_fackel",
+                "definition": "",
+                "hdr_id": "hdr_set_source__0003",
+                "shelfmark": null,
+                "link": "https://fackel.oeaw.ac.at",
+                "repository": "Österreichische Akademie der Wissenschaften",
+                "institution_gnd": "",
+                "country": "Österreich",
+                "collection": "Austrian Centre for Digital Humanities",
+                "settlement": "Wien"
+            }
+        ],
+        "sub_dossier_condition": null,
+        "decription_de": "publizierte Ausgabe von „Die Fackel“",
+        "sub_dossier_group_de": {
+            "id": 24561,
+            "value": "Publizierte Textstufe von „Der Hort der Republik“",
+            "color": "darker-red"
+        },
+        "carrier_order": {
+            "id": 25864,
+            "value": "yes",
+            "color": "orange"
+        }
     },
-    "sub_dossier_provenance": [
-      {
-        "id": 1,
-        "value": "archive_material_onb",
-        "order": "1.00000000000000000000"
-      }
-    ],
-    "sub_dossier_condition": null,
-    "decription_de": "erste Textträger der Zitatmontage",
-    "sub_dossier_group_de": {
-      "id": 24560,
-      "value": "Avant-texte von „Der Hort der Republik“",
-      "color": "light-brown"
-    },
-    "carrier_order": {
-      "id": 25865,
-      "value": "partial",
-      "color": "light-blue"
-    }
-  },
-  "3": {
-    "id": 3,
-    "order": "3.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier__0003",
-    "label": "1st_ct_onb",
-    "description_en": "first carriers of the continuous text, manuscript",
-    "sub_dossier_next": [
-      {
-        "id": 5,
-        "value": "hdr_sub_dossier__0005",
-        "order": "5.00000000000000000000"
-      }
-    ],
-    "sub_dossier_later": [],
-    "stages": [],
-    "sub_dossier_sometime_later": [],
-    "sub_dossier_group_en": {
-      "id": 23833,
-      "value": "Avant-texte of \"Der Hort der Republik\"",
-      "color": "light-brown"
-    },
-    "sub_dossier_provenance": [
-      {
-        "id": 1,
-        "value": "archive_material_onb",
-        "order": "1.00000000000000000000"
-      }
-    ],
-    "sub_dossier_condition": "Leichte Schäden: perforierte Abrisskante, vielfach kleine Löcher entlang der Oberkante, leichte Knickstellen. Leichte bis mittlere Verschmutzung durch Griffecken und Druckerschwärze. Gelegentlich leicht stockfleckig. Vielfach Durchbluten schwarzer Tinte von recto auf verso.",
-    "decription_de": "erste Textträger des kontinuierlichen Texts, Handschrift",
-    "sub_dossier_group_de": {
-      "id": 24560,
-      "value": "Avant-texte von „Der Hort der Republik“",
-      "color": "light-brown"
-    },
-    "carrier_order": {
-      "id": 25864,
-      "value": "yes",
-      "color": "orange"
-    }
-  },
-  "4": {
-    "id": 4,
-    "order": "4.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier__0004",
-    "label": "src_newsp",
-    "description_en": "newspapers as sources for \"Der Hort der Republik\"",
-    "sub_dossier_next": [
-      {
+    "2": {
         "id": 2,
-        "value": "hdr_sub_dossier__0002",
-        "order": "2.00000000000000000000"
-      }
-    ],
-    "sub_dossier_later": [],
-    "stages": [],
-    "sub_dossier_sometime_later": [],
-    "sub_dossier_group_en": {
-      "id": 23834,
-      "value": "Extended avant-texte of \"Der Hort der Republik\"",
-      "color": "gray"
+        "order": "2.00000000000000000000",
+        "hdr_id": "hdr_sub_dossier__0002",
+        "label": "1st_qm_onb",
+        "description_en": "first carriers of the quotation montage",
+        "sub_dossier_next": [],
+        "sub_dossier_later": [],
+        "stages": [],
+        "sub_dossier_sometime_later": [
+            {
+                "id": 1,
+                "value": "hdr_sub_dossier__0001",
+                "order": "1.00000000000000000000"
+            }
+        ],
+        "sub_dossier_group_en": {
+            "id": 23833,
+            "value": "Avant-texte of \"Der Hort der Republik\"",
+            "color": "light-brown"
+        },
+        "sub_dossier_provenance": [
+            {
+                "id": 1,
+                "order": "1.00000000000000000000",
+                "name": "archive_material_onb",
+                "definition": "",
+                "hdr_id": "hdr_set_source__0001",
+                "shelfmark": "Cod. Ser. n. 30530–30533",
+                "link": "https://data.onb.ac.at/rec/AC13921506",
+                "repository": "Österreichische Nationalbibliothek",
+                "institution_gnd": "",
+                "country": "Österreich",
+                "collection": "Literaturarchiv",
+                "settlement": "Wien"
+            }
+        ],
+        "sub_dossier_condition": null,
+        "decription_de": "erste Textträger der Zitatmontage",
+        "sub_dossier_group_de": {
+            "id": 24560,
+            "value": "Avant-texte von „Der Hort der Republik“",
+            "color": "light-brown"
+        },
+        "carrier_order": {
+            "id": 25865,
+            "value": "partial",
+            "color": "light-blue"
+        }
     },
-    "sub_dossier_provenance": [
-      {
+    "3": {
+        "id": 3,
+        "order": "3.00000000000000000000",
+        "hdr_id": "hdr_sub_dossier__0003",
+        "label": "1st_ct_onb",
+        "description_en": "first carriers of the continuous text, manuscript",
+        "sub_dossier_next": [
+            {
+                "id": 5,
+                "value": "hdr_sub_dossier__0005",
+                "order": "5.00000000000000000000"
+            }
+        ],
+        "sub_dossier_later": [],
+        "stages": [],
+        "sub_dossier_sometime_later": [],
+        "sub_dossier_group_en": {
+            "id": 23833,
+            "value": "Avant-texte of \"Der Hort der Republik\"",
+            "color": "light-brown"
+        },
+        "sub_dossier_provenance": [
+            {
+                "id": 1,
+                "order": "1.00000000000000000000",
+                "name": "archive_material_onb",
+                "definition": "",
+                "hdr_id": "hdr_set_source__0001",
+                "shelfmark": "Cod. Ser. n. 30530–30533",
+                "link": "https://data.onb.ac.at/rec/AC13921506",
+                "repository": "Österreichische Nationalbibliothek",
+                "institution_gnd": "",
+                "country": "Österreich",
+                "collection": "Literaturarchiv",
+                "settlement": "Wien"
+            }
+        ],
+        "sub_dossier_condition": "Leichte Schäden: perforierte Abrisskante, vielfach kleine Löcher entlang der Oberkante, leichte Knickstellen. Leichte bis mittlere Verschmutzung durch Griffecken und Druckerschwärze. Gelegentlich leicht stockfleckig. Vielfach Durchbluten schwarzer Tinte von recto auf verso.",
+        "decription_de": "erste Textträger des kontinuierlichen Texts, Handschrift",
+        "sub_dossier_group_de": {
+            "id": 24560,
+            "value": "Avant-texte von „Der Hort der Republik“",
+            "color": "light-brown"
+        },
+        "carrier_order": {
+            "id": 25864,
+            "value": "yes",
+            "color": "orange"
+        }
+    },
+    "4": {
         "id": 4,
-        "value": "newspaper_anno",
-        "order": "4.00000000000000000000"
-      }
-    ],
-    "sub_dossier_condition": null,
-    "decription_de": "Zeitungen als Quellen für „Der Hort der Republik“",
-    "sub_dossier_group_de": {
-      "id": 24564,
-      "value": "Erweiterter Avant-texte von „Der Hort der Republik“",
-      "color": "gray"
+        "order": "4.00000000000000000000",
+        "hdr_id": "hdr_sub_dossier__0004",
+        "label": "src_newsp",
+        "description_en": "newspapers as sources for \"Der Hort der Republik\"",
+        "sub_dossier_next": [
+            {
+                "id": 2,
+                "value": "hdr_sub_dossier__0002",
+                "order": "2.00000000000000000000"
+            }
+        ],
+        "sub_dossier_later": [],
+        "stages": [],
+        "sub_dossier_sometime_later": [],
+        "sub_dossier_group_en": {
+            "id": 23834,
+            "value": "Extended avant-texte of \"Der Hort der Republik\"",
+            "color": "gray"
+        },
+        "sub_dossier_provenance": [
+            {
+                "id": 4,
+                "order": "4.00000000000000000000",
+                "name": "newspaper_anno",
+                "definition": "",
+                "hdr_id": "hdr_set_source__0004",
+                "shelfmark": null,
+                "link": "https://anno.onb.ac.at",
+                "repository": "Österreichische Nationalbibliothek",
+                "institution_gnd": "",
+                "country": "Österreich",
+                "collection": "Austrian Newspapers Online",
+                "settlement": "Wien"
+            }
+        ],
+        "sub_dossier_condition": null,
+        "decription_de": "Zeitungen als Quellen für „Der Hort der Republik“",
+        "sub_dossier_group_de": {
+            "id": 24564,
+            "value": "Erweiterter Avant-texte von „Der Hort der Republik“",
+            "color": "gray"
+        },
+        "carrier_order": {
+            "id": 25865,
+            "value": "partial",
+            "color": "light-blue"
+        }
     },
-    "carrier_order": {
-      "id": 25865,
-      "value": "partial",
-      "color": "light-blue"
+    "5": {
+        "id": 5,
+        "order": "5.00000000000000000000",
+        "hdr_id": "hdr_sub_dossier__0005",
+        "label": "2nd_ct_onb",
+        "description_en": "second carriers of the continuous text, proof (pre layout)",
+        "sub_dossier_next": [],
+        "sub_dossier_later": [],
+        "stages": [],
+        "sub_dossier_sometime_later": [],
+        "sub_dossier_group_en": {
+            "id": 23833,
+            "value": "Avant-texte of \"Der Hort der Republik\"",
+            "color": "light-brown"
+        },
+        "sub_dossier_provenance": [
+            {
+                "id": 1,
+                "order": "1.00000000000000000000",
+                "name": "archive_material_onb",
+                "definition": "",
+                "hdr_id": "hdr_set_source__0001",
+                "shelfmark": "Cod. Ser. n. 30530–30533",
+                "link": "https://data.onb.ac.at/rec/AC13921506",
+                "repository": "Österreichische Nationalbibliothek",
+                "institution_gnd": "",
+                "country": "Österreich",
+                "collection": "Literaturarchiv",
+                "settlement": "Wien"
+            }
+        ],
+        "sub_dossier_condition": "",
+        "decription_de": "erste Textträger des kontinuierlichen Texts, Druckfahnen (vor dem Umbruch)",
+        "sub_dossier_group_de": {
+            "id": 24560,
+            "value": "Avant-texte von „Der Hort der Republik“",
+            "color": "light-brown"
+        },
+        "carrier_order": {
+            "id": 25864,
+            "value": "yes",
+            "color": "orange"
+        }
+    },
+    "6": {
+        "id": 6,
+        "order": "6.00000000000000000000",
+        "hdr_id": "hdr_sub_dossier__0006",
+        "label": "nth_ct_onb",
+        "description_en": "",
+        "sub_dossier_next": [],
+        "sub_dossier_later": [],
+        "stages": [],
+        "sub_dossier_sometime_later": [],
+        "sub_dossier_group_en": {
+            "id": 23833,
+            "value": "Avant-texte of \"Der Hort der Republik\"",
+            "color": "light-brown"
+        },
+        "sub_dossier_provenance": [
+            {
+                "id": 1,
+                "order": "1.00000000000000000000",
+                "name": "archive_material_onb",
+                "definition": "",
+                "hdr_id": "hdr_set_source__0001",
+                "shelfmark": "Cod. Ser. n. 30530–30533",
+                "link": "https://data.onb.ac.at/rec/AC13921506",
+                "repository": "Österreichische Nationalbibliothek",
+                "institution_gnd": "",
+                "country": "Österreich",
+                "collection": "Literaturarchiv",
+                "settlement": "Wien"
+            }
+        ],
+        "sub_dossier_condition": "",
+        "decription_de": "",
+        "sub_dossier_group_de": {
+            "id": 24560,
+            "value": "Avant-texte von „Der Hort der Republik“",
+            "color": "light-brown"
+        },
+        "carrier_order": null
+    },
+    "7": {
+        "id": 7,
+        "order": "7.00000000000000000000",
+        "hdr_id": "hdr_sub_dossier__0007",
+        "label": "nth_ct_onb",
+        "description_en": "",
+        "sub_dossier_next": [],
+        "sub_dossier_later": [],
+        "stages": [],
+        "sub_dossier_sometime_later": [],
+        "sub_dossier_group_en": {
+            "id": 23833,
+            "value": "Avant-texte of \"Der Hort der Republik\"",
+            "color": "light-brown"
+        },
+        "sub_dossier_provenance": [
+            {
+                "id": 1,
+                "order": "1.00000000000000000000",
+                "name": "archive_material_onb",
+                "definition": "",
+                "hdr_id": "hdr_set_source__0001",
+                "shelfmark": "Cod. Ser. n. 30530–30533",
+                "link": "https://data.onb.ac.at/rec/AC13921506",
+                "repository": "Österreichische Nationalbibliothek",
+                "institution_gnd": "",
+                "country": "Österreich",
+                "collection": "Literaturarchiv",
+                "settlement": "Wien"
+            }
+        ],
+        "sub_dossier_condition": "",
+        "decription_de": "",
+        "sub_dossier_group_de": {
+            "id": 24560,
+            "value": "Avant-texte von „Der Hort der Republik“",
+            "color": "light-brown"
+        },
+        "carrier_order": null
+    },
+    "8": {
+        "id": 8,
+        "order": "8.00000000000000000000",
+        "hdr_id": "hdr_sub_dossier__0008",
+        "label": "undetermined_onb",
+        "description_en": "provisional subdossier - disambiguate",
+        "sub_dossier_next": [],
+        "sub_dossier_later": [],
+        "stages": [],
+        "sub_dossier_sometime_later": [],
+        "sub_dossier_group_en": {
+            "id": 23833,
+            "value": "Avant-texte of \"Der Hort der Republik\"",
+            "color": "light-brown"
+        },
+        "sub_dossier_provenance": [
+            {
+                "id": 1,
+                "order": "1.00000000000000000000",
+                "name": "archive_material_onb",
+                "definition": "",
+                "hdr_id": "hdr_set_source__0001",
+                "shelfmark": "Cod. Ser. n. 30530–30533",
+                "link": "https://data.onb.ac.at/rec/AC13921506",
+                "repository": "Österreichische Nationalbibliothek",
+                "institution_gnd": "",
+                "country": "Österreich",
+                "collection": "Literaturarchiv",
+                "settlement": "Wien"
+            }
+        ],
+        "sub_dossier_condition": "",
+        "decription_de": "provisorisch - ausdifferenzieren",
+        "sub_dossier_group_de": {
+            "id": 24560,
+            "value": "Avant-texte von „Der Hort der Republik“",
+            "color": "light-brown"
+        },
+        "carrier_order": null
     }
-  },
-  "5": {
-    "id": 5,
-    "order": "5.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier__0005",
-    "label": "2nd_ct_onb",
-    "description_en": "second carriers of the continuous text, proof (pre layout)",
-    "sub_dossier_next": [],
-    "sub_dossier_later": [],
-    "stages": [],
-    "sub_dossier_sometime_later": [],
-    "sub_dossier_group_en": {
-      "id": 23833,
-      "value": "Avant-texte of \"Der Hort der Republik\"",
-      "color": "light-brown"
-    },
-    "sub_dossier_provenance": [
-      {
-        "id": 1,
-        "value": "archive_material_onb",
-        "order": "1.00000000000000000000"
-      }
-    ],
-    "sub_dossier_condition": "",
-    "decription_de": "erste Textträger des kontinuierlichen Texts, Druckfahnen (vor dem Umbruch)",
-    "sub_dossier_group_de": {
-      "id": 24560,
-      "value": "Avant-texte von „Der Hort der Republik“",
-      "color": "light-brown"
-    },
-    "carrier_order": {
-      "id": 25864,
-      "value": "yes",
-      "color": "orange"
-    }
-  },
-  "6": {
-    "id": 6,
-    "order": "6.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier__0006",
-    "label": "nth_ct_onb",
-    "description_en": "",
-    "sub_dossier_next": [],
-    "sub_dossier_later": [],
-    "stages": [],
-    "sub_dossier_sometime_later": [],
-    "sub_dossier_group_en": {
-      "id": 23833,
-      "value": "Avant-texte of \"Der Hort der Republik\"",
-      "color": "light-brown"
-    },
-    "sub_dossier_provenance": [
-      {
-        "id": 1,
-        "value": "archive_material_onb",
-        "order": "1.00000000000000000000"
-      }
-    ],
-    "sub_dossier_condition": "",
-    "decription_de": "",
-    "sub_dossier_group_de": {
-      "id": 24560,
-      "value": "Avant-texte von „Der Hort der Republik“",
-      "color": "light-brown"
-    },
-    "carrier_order": null
-  },
-  "7": {
-    "id": 7,
-    "order": "7.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier__0007",
-    "label": "nth_ct_onb",
-    "description_en": "",
-    "sub_dossier_next": [],
-    "sub_dossier_later": [],
-    "stages": [],
-    "sub_dossier_sometime_later": [],
-    "sub_dossier_group_en": {
-      "id": 23833,
-      "value": "Avant-texte of \"Der Hort der Republik\"",
-      "color": "light-brown"
-    },
-    "sub_dossier_provenance": [
-      {
-        "id": 1,
-        "value": "archive_material_onb",
-        "order": "1.00000000000000000000"
-      }
-    ],
-    "sub_dossier_condition": "",
-    "decription_de": "",
-    "sub_dossier_group_de": {
-      "id": 24560,
-      "value": "Avant-texte von „Der Hort der Republik“",
-      "color": "light-brown"
-    },
-    "carrier_order": null
-  },
-  "8": {
-    "id": 8,
-    "order": "8.00000000000000000000",
-    "hdr_id": "hdr_sub_dossier__0008",
-    "label": "undetermined_onb",
-    "description_en": "provisional subdossier - disambiguate",
-    "sub_dossier_next": [],
-    "sub_dossier_later": [],
-    "stages": [],
-    "sub_dossier_sometime_later": [],
-    "sub_dossier_group_en": {
-      "id": 23833,
-      "value": "Avant-texte of \"Der Hort der Republik\"",
-      "color": "light-brown"
-    },
-    "sub_dossier_provenance": [
-      {
-        "id": 1,
-        "value": "archive_material_onb",
-        "order": "1.00000000000000000000"
-      }
-    ],
-    "sub_dossier_condition": "",
-    "decription_de": "provisorisch - ausdifferenzieren",
-    "sub_dossier_group_de": {
-      "id": 24560,
-      "value": "Avant-texte von „Der Hort der Republik“",
-      "color": "light-brown"
-    },
-    "carrier_order": null
-  }
 }
